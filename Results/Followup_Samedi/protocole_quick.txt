@@ -1,0 +1,4 @@
+Prédictions figées vérifiées par SHA256. Pas d'Optuna, pas d'entraînement de détecteur.
+Tirages bootstrap : 1000, générateur 42. Bootstrap apparié sur groupes/blocs, rappel ROC empirique FPR <= 1 % recalculé dans chaque tirage.
+Ensemble 50/50 par graine des scores calibrés. OOF LOFO descriptif : calibrateurs 1D sur les deux autres folds, possible usage de périodes ultérieures. OOF temporel : calibrateurs sur les folds antérieurs seulement, indisponible au fold 1. Configurations déjà sélectionnées sur CV, pas une preuve indépendante.
+Groupes card1+addr1 = proxy client, pas identifiant réel ; valeurs manquantes groupées individuellement. ECE descriptif sur 5 graines regroupées, sans IC.

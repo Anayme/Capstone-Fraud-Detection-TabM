@@ -1,0 +1,6 @@
+seed,epochs,seconds,trainable_parameters,checkpoint
+42,15,291.46250639999926,697704,tabm_ple_full_seed_42.pt
+123,15,291.3002385,697704,tabm_ple_full_seed_123.pt
+2026,15,289.53057800000533,697704,tabm_ple_full_seed_2026.pt
+7,15,289.55745969999407,697704,tabm_ple_full_seed_7.pt
+100,15,289.77557160001015,697704,tabm_ple_full_seed_100.pt

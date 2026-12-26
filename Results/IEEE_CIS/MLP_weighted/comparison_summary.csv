@@ -1,0 +1,2 @@
+model,AP_CV,std_CV,AP_external,std_external,epochs,iterations
+MLP_weighted,0.4511787588022254,0.03920936829982574,0.4239411509205385,0.004102731991022817,8,

@@ -1,0 +1,3 @@
+﻿model,nom,mediane_ms_batch,mediane_ms_transaction,mediane_transactions_s,mesures
+CatBoost_Balanced_Full,CatBoost Full,3.05152500004624,0.005960009765715313,167784.95997648442,25
+TabM_PLE_Full,TabM PLE Full,41.24427500028105,0.08055522460992393,12413.844103127309,25

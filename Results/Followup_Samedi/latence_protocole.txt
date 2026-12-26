@@ -1,0 +1,3 @@
+CPU : Intel64 Family 6 Model 158 Stepping 9, GenuineIntel / AMD64
+OS : Windows-10-10.0.22631-SP0
+4 threads, 512 transactions par batch, 4096 au maximum issues de la même validation externe, 2 échauffements et 5 passages par graine. Mesure sur entrées déjà transformées (Pool/tensors préparés), inclut sortie probabilités et boucles, exclut chargement, prétraitement et Platt. Aucun entraînement.

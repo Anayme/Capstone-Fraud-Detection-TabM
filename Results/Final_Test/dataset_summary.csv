@@ -1,0 +1,3 @@
+dataset,transactions,frauds,fraud_rate,bootstrap_degenerate_draws
+ULB_Revised,42561,52,0.0012217758041399402,0
+IEEE_CIS,88581,3083,0.03480430340592226,0

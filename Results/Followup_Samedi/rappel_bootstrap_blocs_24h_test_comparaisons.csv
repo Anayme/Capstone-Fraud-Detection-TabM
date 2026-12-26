@@ -1,0 +1,4 @@
+﻿metric,reference,comparison,delta,CI_low,CI_high,includes_zero,replications,groups
+recall_FPR1pct,TabM_PLE_Full,CatBoost_Balanced_Full,0.002270515731430278,-0.012270835541218317,0.015079418995859108,True,1000,31
+recall_FPR1pct,Ensemble_TabM_CatBoost_Full,TabM_PLE_Full,0.009146934803762663,0.002173346729996334,0.01721302623550948,False,1000,31
+recall_FPR1pct,Ensemble_TabM_CatBoost_Full,CatBoost_Balanced_Full,0.011417450535192941,0.00214083148665553,0.02071318356585303,False,1000,31

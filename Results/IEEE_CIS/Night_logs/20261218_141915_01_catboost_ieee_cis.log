@@ -1,0 +1,24 @@
+
+--- 01_catboost_ieee_cis.ipynb | cellule 2 ---
+CatBoost_Balanced | dossier : D:\5IIR\Projet capstone\Results\IEEE_CIS\CatBoost_Balanced
+Fold 1: train=103346 (2615 fraudes), éval=103344 (3634 fraudes)
+Fold 2: train=206690 (6249 fraudes), éval=103344 (4227 fraudes)
+Fold 3: train=310034 (10476 fraudes), éval=103344 (4062 fraudes)
+[I 2026-12-18 14:19:27,738] Using an existing study with `study_name='CatBoost_Balanced_ieee_v1'` instead of creating a new one.
+CatBoost_Balanced meilleure configuration {'params': {'depth': 7, 'learning_rate': 0.016089013841944784, 'l2_leaf_reg': 9.681134859614872, 'random_strength': 3.0254524237392855, 'bagging_temperature': 1.3688191382394594}, 'iterations': 1990, 'mean_ap': 0.5379725095668838, 'std_ap': 0.025151698182005165, 'fold_ap': [0.5140940075108643, 0.5642285610792611, 0.5355949601105262], 'signature': 'bf537dfb21038b350e629d65ef3648e6f424dec610837c60bec354559f284e66'}
+CatBoost_Balanced 42 1019.6700685999967
+CatBoost_Balanced 123 1085.081260699997
+CatBoost_Balanced 2026 1034.0938563999953
+CatBoost_Balanced 7 1047.5275916999963
+CatBoost_Balanced 100 1031.1535235000047
+CatBoost_Balanced 42 AP externe = 0.523896
+CatBoost_Balanced 123 AP externe = 0.521857
+CatBoost_Balanced 2026 AP externe = 0.524831
+CatBoost_Balanced 7 AP externe = 0.525246
+CatBoost_Balanced 100 AP externe = 0.523527
+            model    AP_CV   std_CV  AP_external  std_external epochs  iterations
+CatBoost_Balanced 0.537973 0.025152     0.523871      0.001322   None        1990
+            AP   ROC_AUC  Brier_raw  LogLoss_raw  Brier_fraud_raw
+mean  0.523871  0.907810   0.079181     0.285061         0.178835
+std   0.001322  0.000536   0.000478     0.001328         0.000739
+Aucune prédiction sur le test final.

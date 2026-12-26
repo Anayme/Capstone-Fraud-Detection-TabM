@@ -1,0 +1,34 @@
+
+
+
+V1 : Borderline-SMOTE + BCE Loss, sans optimisation.
+
+V2 : Borderline-SMOTE + BCE Loss, avec optimisation.
+
+V3 : BCE Loss sans oversampling ni optimisation.
+
+V4 : BCE Loss sans oversampling, avec optimisation.
+
+V5 : Weighted BCE Loss sans oversampling, avec optimisation.
+
+V6 : Focal Loss sans oversampling, avec optimisation.
+
+Version	        SMOTE	Loss	                Nouvelle optimisation	        AP
+V3	            Non	    BCE	                    Non	                            75,85 %
+V4	            Non	    BCE	                    Oui	                            75,96 %
+V5	            Non	    Weighted BCE	        Oui	                            77,05 %
+V6	            Non	    Focal Loss	            Oui	                            76,48 %
+SMOTE_control	35 %	BCE	                    Oui	                            75,00 %
+
+
+
+
+Version	SMOTE	Loss	Optuna	Calibration
+V2 Enhanced	Oui	BCE	Oui	Oui
+V2 Weighted	Oui	Weighted BCE	Oui	Oui
+V4 Enhanced	Oui	BCE	Oui	Oui
+V5 Enhanced	Oui	Weighted BCE	Oui	Oui
+V6 Enhanced	Oui	Focal Loss	Oui	Oui
+V7 Enhanced	Oui	Adaptive Loss	Oui	Oui
+
+

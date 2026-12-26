@@ -1,0 +1,18 @@
+model,source,alignment
+V1,D:\5IIR\Projet capstone\Results\Revised\Calibration_Complete\validation_predictions.csv,"meme table, ordre des lignes + labels"
+V2,D:\5IIR\Projet capstone\Results\Revised\Calibration_Complete\validation_predictions.csv,"meme table, ordre des lignes + labels"
+V3,D:\5IIR\Projet capstone\Results\Revised\Calibration_Complete\validation_predictions.csv,"meme table, ordre des lignes + labels"
+V4,D:\5IIR\Projet capstone\Results\Revised\Calibration_Complete\validation_predictions.csv,"meme table, ordre des lignes + labels"
+V5,D:\5IIR\Projet capstone\Results\Revised\Calibration_Complete\validation_predictions.csv,"meme table, ordre des lignes + labels"
+V6,D:\5IIR\Projet capstone\Results\Revised\Calibration_Complete\validation_predictions.csv,"meme table, ordre des lignes + labels"
+V7,D:\5IIR\Projet capstone\Results\Revised\Calibration_Complete\validation_predictions.csv,"meme table, ordre des lignes + labels"
+SMOTE_control,D:\5IIR\Projet capstone\Results\Revised\Calibration_Complete\validation_predictions.csv,"meme table, ordre des lignes + labels"
+MLP,D:\5IIR\Projet capstone\Results\Revised\Calibration_Complete\validation_predictions.csv,"meme table, ordre des lignes + labels"
+CatBoost,D:\5IIR\Projet capstone\Results\Revised\Calibration_Complete\validation_predictions.csv,"meme table, ordre des lignes + labels"
+CatBoost_Balanced,D:\5IIR\Projet capstone\Results\Revised\Calibration_Complete\validation_predictions.csv,"meme table, ordre des lignes + labels"
+LR_standard,D:\5IIR\Projet capstone\Results\Revised\Calibration_Complete\validation_predictions.csv,"meme table, ordre des lignes + labels"
+LR_balanced,D:\5IIR\Projet capstone\Results\Revised\Calibration_Complete\validation_predictions.csv,"meme table, ordre des lignes + labels"
+LR_balanced_audit,D:\5IIR\Projet capstone\Results\Revised\Calibration_Complete\validation_predictions.csv,"meme table, ordre des lignes + labels"
+TabM_PLE,D:\5IIR\Projet capstone\Results\Revised\TabM_Embeddings\Calibration\validation_predictions.csv,ordre + labels + ancres V4/V5
+TabM_Periodic,D:\5IIR\Projet capstone\Results\Revised\TabM_Embeddings\Calibration\validation_predictions.csv,ordre + labels + ancres V4/V5
+V7_Ablation,D:\5IIR\Projet capstone\Results\Revised\Contribution\V7_Ablation\validation_predictions.csv,row + labels + ancre V7

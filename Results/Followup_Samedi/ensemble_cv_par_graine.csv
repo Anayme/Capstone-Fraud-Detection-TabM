@@ -1,0 +1,76 @@
+﻿protocole,fold,seed,model,nom,transactions,fraudes,AP,folds_calibration
+LOFO_diagnostic,1,42,TabM_PLE_Full,TabM PLE Full,103344,3634,0.5079825211382585,2+3
+LOFO_diagnostic,1,42,CatBoost_Balanced_Full,CatBoost Full,103344,3634,0.5112921002781647,2+3
+LOFO_diagnostic,1,42,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,103344,3634,0.5285933985886206,2+3
+LOFO_diagnostic,2,42,TabM_PLE_Full,TabM PLE Full,103344,4227,0.6015771098822327,1+3
+LOFO_diagnostic,2,42,CatBoost_Balanced_Full,CatBoost Full,103344,4227,0.5707048602950493,1+3
+LOFO_diagnostic,2,42,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,103344,4227,0.6015318345769041,1+3
+temporel_passes,2,42,TabM_PLE_Full,TabM PLE Full,103344,4227,0.6015771098822327,1
+temporel_passes,2,42,CatBoost_Balanced_Full,CatBoost Full,103344,4227,0.5707048602950493,1
+temporel_passes,2,42,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,103344,4227,0.6004986439043555,1
+LOFO_diagnostic,3,42,TabM_PLE_Full,TabM PLE Full,103344,4062,0.5369122839783564,1+2
+LOFO_diagnostic,3,42,CatBoost_Balanced_Full,CatBoost Full,103344,4062,0.5409447414585716,1+2
+LOFO_diagnostic,3,42,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,103344,4062,0.5579693058912762,1+2
+temporel_passes,3,42,TabM_PLE_Full,TabM PLE Full,103344,4062,0.5369122839783564,1+2
+temporel_passes,3,42,CatBoost_Balanced_Full,CatBoost Full,103344,4062,0.5409447414585716,1+2
+temporel_passes,3,42,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,103344,4062,0.5579693058912762,1+2
+LOFO_diagnostic,1,123,TabM_PLE_Full,TabM PLE Full,103344,3634,0.5136454185090834,2+3
+LOFO_diagnostic,1,123,CatBoost_Balanced_Full,CatBoost Full,103344,3634,0.5104359597784462,2+3
+LOFO_diagnostic,1,123,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,103344,3634,0.529090663989658,2+3
+LOFO_diagnostic,2,123,TabM_PLE_Full,TabM PLE Full,103344,4227,0.5836735008375361,1+3
+LOFO_diagnostic,2,123,CatBoost_Balanced_Full,CatBoost Full,103344,4227,0.5707071352620854,1+3
+LOFO_diagnostic,2,123,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,103344,4227,0.5928461544990337,1+3
+temporel_passes,2,123,TabM_PLE_Full,TabM PLE Full,103344,4227,0.5836735008375361,1
+temporel_passes,2,123,CatBoost_Balanced_Full,CatBoost Full,103344,4227,0.5707071352620854,1
+temporel_passes,2,123,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,103344,4227,0.5923102121975552,1
+LOFO_diagnostic,3,123,TabM_PLE_Full,TabM PLE Full,103344,4062,0.5375121242228964,1+2
+LOFO_diagnostic,3,123,CatBoost_Balanced_Full,CatBoost Full,103344,4062,0.5374981434046533,1+2
+LOFO_diagnostic,3,123,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,103344,4062,0.5622274494952544,1+2
+temporel_passes,3,123,TabM_PLE_Full,TabM PLE Full,103344,4062,0.5375121242228964,1+2
+temporel_passes,3,123,CatBoost_Balanced_Full,CatBoost Full,103344,4062,0.5374981434046533,1+2
+temporel_passes,3,123,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,103344,4062,0.5622274494952544,1+2
+LOFO_diagnostic,1,2026,TabM_PLE_Full,TabM PLE Full,103344,3634,0.5007337032137951,2+3
+LOFO_diagnostic,1,2026,CatBoost_Balanced_Full,CatBoost Full,103344,3634,0.5143989130710257,2+3
+LOFO_diagnostic,1,2026,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,103344,3634,0.524136680566345,2+3
+LOFO_diagnostic,2,2026,TabM_PLE_Full,TabM PLE Full,103344,4227,0.5901907538138634,1+3
+LOFO_diagnostic,2,2026,CatBoost_Balanced_Full,CatBoost Full,103344,4227,0.5731846717910718,1+3
+LOFO_diagnostic,2,2026,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,103344,4227,0.59790242729477,1+3
+temporel_passes,2,2026,TabM_PLE_Full,TabM PLE Full,103344,4227,0.5901907538138634,1
+temporel_passes,2,2026,CatBoost_Balanced_Full,CatBoost Full,103344,4227,0.5731846717910718,1
+temporel_passes,2,2026,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,103344,4227,0.5976253340087206,1
+LOFO_diagnostic,3,2026,TabM_PLE_Full,TabM PLE Full,103344,4062,0.54285894031302,1+2
+LOFO_diagnostic,3,2026,CatBoost_Balanced_Full,CatBoost Full,103344,4062,0.5399234976278192,1+2
+LOFO_diagnostic,3,2026,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,103344,4062,0.5641521831036741,1+2
+temporel_passes,3,2026,TabM_PLE_Full,TabM PLE Full,103344,4062,0.54285894031302,1+2
+temporel_passes,3,2026,CatBoost_Balanced_Full,CatBoost Full,103344,4062,0.5399234976278192,1+2
+temporel_passes,3,2026,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,103344,4062,0.5641521831036741,1+2
+LOFO_diagnostic,1,7,TabM_PLE_Full,TabM PLE Full,103344,3634,0.5023075106425418,2+3
+LOFO_diagnostic,1,7,CatBoost_Balanced_Full,CatBoost Full,103344,3634,0.5158682523499576,2+3
+LOFO_diagnostic,1,7,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,103344,3634,0.5288299473138225,2+3
+LOFO_diagnostic,2,7,TabM_PLE_Full,TabM PLE Full,103344,4227,0.5762942015162402,1+3
+LOFO_diagnostic,2,7,CatBoost_Balanced_Full,CatBoost Full,103344,4227,0.5730350436893406,1+3
+LOFO_diagnostic,2,7,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,103344,4227,0.5896664013604676,1+3
+temporel_passes,2,7,TabM_PLE_Full,TabM PLE Full,103344,4227,0.5762942015162402,1
+temporel_passes,2,7,CatBoost_Balanced_Full,CatBoost Full,103344,4227,0.5730350436893406,1
+temporel_passes,2,7,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,103344,4227,0.5897476453677141,1
+LOFO_diagnostic,3,7,TabM_PLE_Full,TabM PLE Full,103344,4062,0.5361541660196134,1+2
+LOFO_diagnostic,3,7,CatBoost_Balanced_Full,CatBoost Full,103344,4062,0.5378913775920761,1+2
+LOFO_diagnostic,3,7,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,103344,4062,0.5578727371059512,1+2
+temporel_passes,3,7,TabM_PLE_Full,TabM PLE Full,103344,4062,0.5361541660196134,1+2
+temporel_passes,3,7,CatBoost_Balanced_Full,CatBoost Full,103344,4062,0.5378913775920761,1+2
+temporel_passes,3,7,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,103344,4062,0.5578727371059512,1+2
+LOFO_diagnostic,1,100,TabM_PLE_Full,TabM PLE Full,103344,3634,0.5115832367776522,2+3
+LOFO_diagnostic,1,100,CatBoost_Balanced_Full,CatBoost Full,103344,3634,0.5214774143244905,2+3
+LOFO_diagnostic,1,100,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,103344,3634,0.5371222220967898,2+3
+LOFO_diagnostic,2,100,TabM_PLE_Full,TabM PLE Full,103344,4227,0.5788126809783584,1+3
+LOFO_diagnostic,2,100,CatBoost_Balanced_Full,CatBoost Full,103344,4227,0.5735883443834643,1+3
+LOFO_diagnostic,2,100,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,103344,4227,0.5904509533195307,1+3
+temporel_passes,2,100,TabM_PLE_Full,TabM PLE Full,103344,4227,0.5788126809783584,1
+temporel_passes,2,100,CatBoost_Balanced_Full,CatBoost Full,103344,4227,0.5735883443834643,1
+temporel_passes,2,100,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,103344,4227,0.590274573959306,1
+LOFO_diagnostic,3,100,TabM_PLE_Full,TabM PLE Full,103344,4062,0.5383951956460791,1+2
+LOFO_diagnostic,3,100,CatBoost_Balanced_Full,CatBoost Full,103344,4062,0.5409818717255315,1+2
+LOFO_diagnostic,3,100,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,103344,4062,0.5586685219890603,1+2
+temporel_passes,3,100,TabM_PLE_Full,TabM PLE Full,103344,4062,0.5383951956460791,1+2
+temporel_passes,3,100,CatBoost_Balanced_Full,CatBoost Full,103344,4062,0.5409818717255315,1+2
+temporel_passes,3,100,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,103344,4062,0.5586685219890603,1+2

@@ -1,0 +1,45 @@
+﻿partition,bins,score,model,nom,ECE,nb_intervalles,part_premier
+external,fixes,raw,TabM_PLE_Full,TabM PLE Full,0.005887864601162328,10,0.951183662410675
+external,fixes,raw,CatBoost_Balanced_Full,CatBoost Full,0.179812506398525,10,0.36191282554949705
+external,fixes,raw,CatBoost_Balanced,CatBoost équilibré initial,0.18994362099594844,10,0.3246226617446179
+external,fixes,raw,MLP_weighted,MLP pondéré,0.004864512524306578,10,0.9500750725324844
+external,fixes,raw,LR_standard,Régression logistique,0.0025712161734624734,10,0.9514568586943024
+external,fixes,platt_cv,TabM_PLE_Full,TabM PLE Full,0.005670950798610432,10,0.9382237725923166
+external,fixes,platt_cv,CatBoost_Balanced_Full,CatBoost Full,0.007032517388715135,10,0.921299149930572
+external,fixes,platt_cv,CatBoost_Balanced,CatBoost équilibré initial,0.0058923787390086114,10,0.9228954290423454
+external,fixes,platt_cv,MLP_weighted,MLP pondéré,0.0109909163479773,10,0.925503211749698
+external,fixes,platt_cv,LR_standard,Régression logistique,0.0070835241308186,10,0.943215813774963
+external,fixes,platt_cv,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,0.00731083022049754,10,0.9299172508777277
+external,quantiles,raw,TabM_PLE_Full,TabM PLE Full,0.005019991868084279,10,0.10000112891026293
+external,quantiles,raw,CatBoost_Balanced_Full,CatBoost Full,0.17981250639852503,10,0.10000112891026293
+external,quantiles,raw,CatBoost_Balanced,CatBoost équilibré initial,0.18994362099594844,10,0.10000112891026293
+external,quantiles,raw,MLP_weighted,MLP pondéré,0.003745859714017892,10,0.10000112891026293
+external,quantiles,raw,LR_standard,Régression logistique,0.004397105270546244,10,0.09999887108973708
+external,quantiles,platt_cv,TabM_PLE_Full,TabM PLE Full,0.00487222758228143,10,0.10000112891026293
+external,quantiles,platt_cv,CatBoost_Balanced_Full,CatBoost Full,0.007042847827985025,10,0.10000112891026293
+external,quantiles,platt_cv,CatBoost_Balanced,CatBoost équilibré initial,0.005883259370633698,10,0.10000112891026293
+external,quantiles,platt_cv,MLP_weighted,MLP pondéré,0.012558772665310436,10,0.10000112891026293
+external,quantiles,platt_cv,LR_standard,Régression logistique,0.006983339338876218,10,0.09999887108973708
+external,quantiles,platt_cv,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,0.0047081658989569924,10,0.10000112891026293
+test,fixes,raw,TabM_PLE_Full,TabM PLE Full,0.007584679982561864,10,0.9433716033912465
+test,fixes,raw,CatBoost_Balanced,CatBoost équilibré initial,0.19585770019352286,10,0.323769205585848
+test,fixes,raw,MLP_weighted,MLP pondéré,0.005680217382031518,10,0.9431232431334033
+test,fixes,raw,LR_standard,Régression logistique,0.002385088605014109,10,0.9445140605773247
+test,fixes,raw,CatBoost_Balanced_Full,CatBoost Full,0.18580710956520155,10,0.35938632438107493
+test,fixes,platt_cv,TabM_PLE_Full,TabM PLE Full,0.004387750715897934,10,0.9283187139454285
+test,fixes,platt_cv,CatBoost_Balanced,CatBoost équilibré initial,0.008625953350036433,10,0.9129248936002077
+test,fixes,platt_cv,MLP_weighted,MLP pondéré,0.012807922079821102,10,0.9156500829749044
+test,fixes,platt_cv,LR_standard,Régression logistique,0.008291205762794063,10,0.9358101624501869
+test,fixes,platt_cv,CatBoost_Balanced_Full,CatBoost Full,0.009657891734170775,10,0.9110734807690136
+test,fixes,platt_cv,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,0.007142655009430919,10,0.9198699495377113
+test,quantiles,raw,TabM_PLE_Full,TabM PLE Full,0.006547206627020742,10,0.10000112891026293
+test,quantiles,raw,CatBoost_Balanced,CatBoost équilibré initial,0.19585770019352286,10,0.10000112891026293
+test,quantiles,raw,MLP_weighted,MLP pondéré,0.004488986537320805,10,0.10000112891026293
+test,quantiles,raw,LR_standard,Régression logistique,0.0035304085400805906,10,0.09999887108973708
+test,quantiles,raw,CatBoost_Balanced_Full,CatBoost Full,0.18580710956520155,10,0.10000112891026293
+test,quantiles,platt_cv,TabM_PLE_Full,TabM PLE Full,0.0056468489514759305,10,0.10000112891026293
+test,quantiles,platt_cv,CatBoost_Balanced,CatBoost équilibré initial,0.008920696264123142,10,0.10000112891026293
+test,quantiles,platt_cv,MLP_weighted,MLP pondéré,0.01436478361975812,10,0.10000112891026293
+test,quantiles,platt_cv,LR_standard,Régression logistique,0.00766124339561375,10,0.09999887108973708
+test,quantiles,platt_cv,CatBoost_Balanced_Full,CatBoost Full,0.009873562675399105,10,0.10000112891026293
+test,quantiles,platt_cv,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,0.007125813046260531,10,0.10000112891026293

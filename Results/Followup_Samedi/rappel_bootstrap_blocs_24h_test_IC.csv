@@ -1,0 +1,4 @@
+﻿metric,model,nom,estimate,CI_low,CI_high,replications,groups,skipped
+recall_FPR1pct,TabM_PLE_Full,TabM PLE Full,0.41706130392474855,0.37595872306206135,0.4584974121439607,1000,31,0
+recall_FPR1pct,CatBoost_Balanced_Full,CatBoost Full,0.41479078819331827,0.37011766111937294,0.4579367271055579,1000,31,0
+recall_FPR1pct,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,0.4262082387285112,0.38623004308433845,0.46645489583333327,1000,31,0

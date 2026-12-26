@@ -1,0 +1,24 @@
+CAPSTONE — Suite aux remarques de l'encadrante
+
+Extraire ces cinq fichiers directement dans D:\5IIR\Projet capstone\IEEE_CIS_Nuit.
+Conserver tous les fichiers historiques, notamment ieee_common.py, ieee_common_v2.py,
+ieee_cv_calibration.py et run_ieee_night.py. Aucun fichier existant n'est remplacé.
+
+21_catboost_full_ieee_cis.ipynb : priorité. 20 essais, 4 000 arbres max, puis 5 graines
+et calibration Platt CV. Résultats : Results\IEEE_CIS\CatBoost_Balanced_Full.
+Reprise : relancer la même commande. Les folds terminés et checkpoints sont conservés ;
+un fold CatBoost interrompu doit être recalculé. Le plafond est fixé à l'avance.
+
+22_metriques_predictions_initiales.ipynb : rapide ; lecture seule des prédictions historiques.
+Résultats : Results\Final_Test_Complements_Initial. Rappel à FPR <= 1 %, et ensemble 50/50
+sur scores Platt CV, par graine. Pas de réentraînement. Pas d'accès aux données test brutes.
+Les anciens résultats restent inchangés.
+
+Lancer 21 d'abord puis 22 (ou 22 seul avant 21 si souhaité). Utiliser l'environnement
+capstone_gpu existant. Ne pas exécuter plusieurs entraînements simultanément.
+À la fin de 21, vérifier AP CV, nombre d'essais, itérations et calibration avant la nouvelle
+évaluation du test déjà figé. Celle-ci sera une analyse complémentaire post-test ; aucune
+sélection ni optimisation selon les anciens scores de test. Le notebook 20 n'est pas à relancer.
+
+Le bootstrap par blocs, la nouvelle comparaison CatBoost/TabM sur test et les courbes de
+calibration de la comparaison actualisée seront traités après 21.

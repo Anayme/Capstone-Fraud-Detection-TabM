@@ -1,0 +1,20 @@
+Suite du Capstone : notebooks 23, 24, 25.
+Décompresser dans IEEE_CIS_Nuit (les noms de fichiers sont nouveaux).
+Conserver tous les modules précédents, notamment final_test_evaluation.py,
+final_selection.py, ieee_common.py, ieee_common_v2.py, ieee_cv_calibration.py,
+bootstrap_ap.py, catboost_followup.py et saved_predictions_followup.py.
+Les notebooks 21 et 22 doivent être terminés avant de commencer.
+
+23 : prévol validation externe, puis inférence uniquement du nouveau CatBoost
+sur le test déjà figé. Réutilise les prédictions historiques des autres modèles.
+Résultats dans Results/Final_Test_Followup, sans écraser Results/Final_Test.
+Aucune optimisation sur test ; analyse complémentaire post-test.
+24 : IC par blocs IEEE-CIS, 24h primaire, 12h et 48h sensibilité.
+1 000 tirages par durée et partition ; cache par analyse terminée.
+25 : courbes de calibration et durées de calcul enregistrées.
+
+Après exécution, transmettre comparison_summary.csv,
+Block_Bootstrap/tabm_vs_catboost_full.csv, Block_Bootstrap/ap_confidence_intervals.csv,
+et Calibration_Costs/compute_costs.csv, avec les courbes calibration_external.png
+et calibration_test.png. Conserver aussi les sorties de 22 pour ULB.
+Ne pas relancer d'optimisation sur la base des résultats du test.

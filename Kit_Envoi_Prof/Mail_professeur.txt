@@ -1,0 +1,19 @@
+Objet : Résultats des nouvelles expérimentations – Projet Capstone
+
+Bonjour Madame,
+
+Suite à vos remarques, nous avons terminé les nouvelles expérimentations
+sur ULB et IEEE-CIS, notamment la recherche complète de l'architecture
+TabM, la calibration et l'évaluation sur les jeux de test finaux.
+
+Je vous transmets en pièce jointe le bilan des résultats, les notebooks
+et les CSV correspondants, ainsi que le code commun et une proposition
+pour rendre le module historique compatible CPU/GPU.
+
+Nous avons conservé les résultats tels qu'ils sont, y compris lorsque
+l'écart entre les modèles n'est pas significatif. Nous aimerions avoir
+votre retour avant de mettre à jour l'article sur Overleaf.
+
+Merci pour vos conseils et votre accompagnement.
+
+Cordialement,

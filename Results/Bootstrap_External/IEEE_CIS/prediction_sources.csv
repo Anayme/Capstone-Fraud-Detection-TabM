@@ -1,0 +1,14 @@
+model,source,alignment
+TabM_PLE_Full,D:\5IIR\Projet capstone\Results\IEEE_CIS\TabM_PLE_Full\validation_predictions.csv,transaction_id + labels
+CatBoost_Balanced,D:\5IIR\Projet capstone\Results\IEEE_CIS\CatBoost_Balanced\validation_predictions.csv,transaction_id + labels
+TabM_PLE,D:\5IIR\Projet capstone\Results\IEEE_CIS\TabM_PLE\validation_predictions.csv,transaction_id + labels
+TabM_Periodic,D:\5IIR\Projet capstone\Results\IEEE_CIS\TabM_Periodic\validation_predictions.csv,transaction_id + labels
+TabM_V4,D:\5IIR\Projet capstone\Results\IEEE_CIS\TabM_V4\validation_predictions.csv,transaction_id + labels
+TabM_V5,D:\5IIR\Projet capstone\Results\IEEE_CIS\TabM_V5\validation_predictions.csv,transaction_id + labels
+TabM_V6,D:\5IIR\Projet capstone\Results\IEEE_CIS\TabM_V6\validation_predictions.csv,transaction_id + labels
+TabM_V7,D:\5IIR\Projet capstone\Results\IEEE_CIS\TabM_V7\validation_predictions.csv,transaction_id + labels
+TabM_V7_Ablation,D:\5IIR\Projet capstone\Results\IEEE_CIS\TabM_V7_Ablation\validation_predictions.csv,transaction_id + labels
+TabM_V3,D:\5IIR\Projet capstone\Results\IEEE_CIS\TabM_V3\validation_predictions.csv,transaction_id + labels
+MLP_weighted,D:\5IIR\Projet capstone\Results\IEEE_CIS\MLP_weighted\validation_predictions.csv,transaction_id + labels
+LR_standard,D:\5IIR\Projet capstone\Results\IEEE_CIS\LogisticRegression\validation_predictions.csv,transaction_id + labels
+LR_balanced,D:\5IIR\Projet capstone\Results\IEEE_CIS\LogisticRegression\validation_predictions.csv,transaction_id + labels

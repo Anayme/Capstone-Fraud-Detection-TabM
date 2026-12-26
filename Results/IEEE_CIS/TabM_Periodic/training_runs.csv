@@ -1,0 +1,6 @@
+seed,epochs,seconds,trainable_parameters,checkpoint
+42,31,369.85570500000176,67131,tabm_periodic_seed_42.pt
+123,31,367.7809488000057,67131,tabm_periodic_seed_123.pt
+2026,31,369.1202578000011,67131,tabm_periodic_seed_2026.pt
+7,31,368.55175299999974,67131,tabm_periodic_seed_7.pt
+100,31,368.7237390999944,67131,tabm_periodic_seed_100.pt

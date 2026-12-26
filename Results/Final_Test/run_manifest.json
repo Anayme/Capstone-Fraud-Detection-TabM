@@ -1,0 +1,66 @@
+{
+  "code_sha256": "e1061725b95684974513bcb7e931038fdb15ee1a6e5f43e3654d1d0165824f78",
+  "environment": {
+    "device": "cuda:0",
+    "gpu": "NVIDIA GeForce GTX 1050",
+    "versions": {
+      "catboost": "1.2.10",
+      "joblib": "1.6.0",
+      "numpy": "2.4.6",
+      "pandas": "3.1.2",
+      "rtdl-num-embeddings": "0.0.12",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.17.1",
+      "tabm": "0.0.3",
+      "torch": "2.9.1+cu126"
+    }
+  },
+  "evaluation": {
+    "aggregation": "moyenne et ecart-type (ddof=1) des cinq graines; pas un ensemble",
+    "alert_budgets": [
+      0.001,
+      0.005
+    ],
+    "alert_count_rule": "max(1,floor(n*budget))",
+    "alert_tie_break": "identifiant transaction croissant IEEE; ordre chronologique original ULB",
+    "bootstrap": {
+      "ci": 0.95,
+      "paired": true,
+      "replications": 1000,
+      "seed": 42,
+      "statistic": "AP brute moyenne sur les cinq graines; memes transactions reechantillonnees entre modeles"
+    },
+    "calibration_source": "temporal_cv_oof",
+    "metrics": [
+      "AP",
+      "ROC_AUC",
+      "Brier",
+      "LogLoss",
+      "Brier_fraud"
+    ],
+    "refit": false,
+    "scores": [
+      "raw",
+      "platt_cv"
+    ],
+    "seeds": [
+      42,
+      123,
+      2026,
+      7,
+      100
+    ],
+    "test_policy": "une evaluation finale des seuls modeles selectionnes; aucune optimisation ou reselection sur test"
+  },
+  "preflight_sha256": "509028dc804a731a1036b121d17634270f2e9485c74b5fbd654acf0a28d76b56",
+  "schema": "final_test_v1",
+  "selection_sha256": "8af2a903d29485db7e708afce56fa2375a870c9dc27fb74c4e9e8f83eede4473",
+  "test_input_sha256": {
+    "Preprocessing/IEEE_CIS/data_no_smote.pkl": "405ab5318828ff5dbb2f8dce77ec878526fface7fb739f10e9766306bf0f0511",
+    "Preprocessing/IEEE_CIS/test_final_raw.pkl": "e0f29dd0915b49b5404c6ab4f5283d83a0b85196aac85fff94133ea8568c69db",
+    "Preprocessing/IEEE_CIS/unscaled_data.pkl": "d9db2c9da0060720c8825d9b5c1f0ad687ede86cbe5621b3434718304e27f97e",
+    "Preprocessing/Revised/data_no_smote.pkl": "20a71fdbaa72e77498670151eecf303e09837bbbc9a0364e1db93495df62a261",
+    "Preprocessing/Revised/unscaled_data.pkl": "24d83ae3d3e10741a0ee45a13b3330f8bc0a4f238c42ea48df3c46224e8feec7",
+    "ULB/creditcard.csv": "76274b691b16a6c49d3f159c883398e03ccd6d1ee12d9d8ee38f4b4b98551a89"
+  }
+}

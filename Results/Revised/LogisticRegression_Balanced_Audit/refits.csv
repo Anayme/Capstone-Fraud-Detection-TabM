@@ -1,0 +1,6 @@
+model,seed,C,seconds,iterations,checkpoint
+balanced_audit,42,1e-05,0.34916749999956664,11,lr_balanced_audit_seed_42.pkl
+balanced_audit,123,1e-05,0.3588918999994348,11,lr_balanced_audit_seed_123.pkl
+balanced_audit,2026,1e-05,0.36988620000010997,11,lr_balanced_audit_seed_2026.pkl
+balanced_audit,7,1e-05,0.3936735999996017,11,lr_balanced_audit_seed_7.pkl
+balanced_audit,100,1e-05,0.3455253000001903,11,lr_balanced_audit_seed_100.pkl

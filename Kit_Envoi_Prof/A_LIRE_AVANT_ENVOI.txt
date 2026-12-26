@@ -1,0 +1,30 @@
+PRÉPARER L'ENVOI AU PROFESSEUR
+=============================
+Ce ZIP est un kit de préparation, pas le dossier final à transmettre.
+
+1. Extraire le ZIP dans le dossier D:\5IIR\Projet capstone\Kit_Envoi_Prof
+   (les fichiers du kit doivent être directement dans ce dossier).
+2. Dans le terminal PowerShell du projet, lancer :
+
+cd "D:\5IIR\Projet capstone"
+.\capstone_gpu\Scripts\python.exe -X utf8 ".\Kit_Envoi_Prof\preparer_dossier_prof.py"
+
+3. Si le terminal affiche TERMINÉ, ouvrir et vérifier :
+   D:\5IIR\Projet capstone\Dossier_Capstone_Prof.zip
+
+4. Envoyer seulement Dossier_Capstone_Prof.zip au professeur, avec le mail
+   proposé dans Mail_professeur.txt.
+
+Le script vérifie les CSV et les empreintes des agrégats du test, copie les
+notebooks et leurs outputs réels, ajoute un notebook de lecture des CSV
+avec des outputs générés directement depuis ces fichiers, le bilan Word
+et les modules communs. Aucun entraînement ni test ne sera exécuté.
+Les fichiers d'origine ne sont pas modifiés.
+
+Si une pièce manque, le script s'arrête sans produire de ZIP final.
+Copier le message STOP et demander de l'aide.
+Si le ZIP existe déjà, utiliser --output avec un autre chemin.
+
+Une correction de portabilité historique est fournie séparément, sans
+prétendre qu'elle a été testée sur CPU. Les preuves des anciennes
+expériences sont conservées à l'identique.

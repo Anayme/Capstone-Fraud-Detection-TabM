@@ -1,0 +1,45 @@
+ULB REVISED — Calibration Platt sur CV temporelle
+================================================
+
+1. Extraire les fichiers dans D:\5IIR\Projet capstone\IEEE_CIS_Nuit.
+   Ne remplacer aucun des scripts historiques.
+   Dépendances locales déjà utilisées aux étapes précédentes :
+   ieee_common.py, ieee_common_v2.py, ieee_cv_calibration.py,
+   run_ieee_night.py, bootstrap_ap.py, ulb_stratified.py.
+2. Activer capstone_gpu et lancer dans PowerShell depuis le dossier du projet :
+   python -m nbconvert --to notebook --execute --inplace ".\IEEE_CIS_Nuit\16_calibration_cv_ulb.ipynb" --ExecutePreprocessor.timeout=-1 --ExecutePreprocessor.kernel_name=capstone_gpu
+
+3. Dans un deuxième terminal, vérifier la progression :
+   $p = ".\Results\Revised\Calibration_CV"
+   @(Get-ChildItem $p -Recurse -File -Filter "fold_*.pkl").Count
+   @(Get-ChildItem $p -Recurse -File -Filter "calibration.pkl").Count
+   Get-ChildItem $p -Recurse -File | Sort-Object LastWriteTime -Descending | Select-Object -First 5 FullName,LastWriteTime | Format-List
+
+   255 folds (17 modèles × 5 graines × 3 folds), 85 calibrations.
+   Plusieurs heures de calcul possibles ; aucune nouvelle recherche Optuna.
+   Ctrl+C dans le terminal d'exécution, attendre l'arrêt complet, puis
+   relancer exactement la même commande. Checkpoints par époque pour les
+   modèles neuronaux ; le fold classique interrompu est refait.
+   Ne pas modifier le protocole ou le device lors de la reprise.
+
+4. À la fin :
+   Import-Csv "$p\global_summary.csv" | Format-Table model, AP_CV, AP_raw_mean, AP_cal_mean, Brier_raw_mean, Brier_cal_mean, LogLoss_raw_mean, LogLoss_cal_mean -AutoSize
+   Import-Csv "$p\global_summary.csv" | Format-Table model, Brier_fraud_raw_mean, Brier_fraud_cal_mean, seeds_completed -AutoSize
+   Test-Path "$p\completed.pkl"
+
+Le calibrateur est ajusté sur 148 955 transactions OOF de l'ancien TRAIN
+(218 fraudes). Évaluation sur les anciennes prédictions externes (42 558,
+55 fraudes). On n'utilise pas les scores de CV stratifiée, car celle-ci
+incluait la validation externe. Les 17 modèles Revised sont calibrés
+avec leurs paramètres et durées historiques, un calibrateur par graine.
+
+Le Brier est une erreur de probabilité ; une AP élevée n'implique pas
+une bonne calibration. La calibration de Platt est monotone si la pente
+est positive : elle préserve en principe le classement, sous réserve
+des égalités générées par clipping ou précision numérique. On rapporte
+les métriques avant et après, même si la calibration dégrade certaines.
+
+Le test chronologique final est exclu de tout apprentissage et de toute
+évaluation. Les paramètres historiques sélectionnés sur les folds
+temporels restent fixés ; l'AP CV historique n'est pas une mesure finale
+indépendante. La règle de choix final ne change pas.

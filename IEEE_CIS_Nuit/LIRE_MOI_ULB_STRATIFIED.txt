@@ -1,0 +1,37 @@
+ULB - validation croisée stratifiée (analyse de sensibilité)
+===========================================================
+
+1. Extraire le notebook et ulb_stratified.py dans :
+   D:\5IIR\Projet capstone\IEEE_CIS_Nuit
+   Ne pas remplacer les modules existants ieee_common.py, ieee_common_v2.py
+   et run_ieee_night.py : la nouvelle étape les importe.
+2. Ouvrir PowerShell dans le projet, avec capstone_gpu activé.
+3. Lancer (une seule exécution à la fois) :
+   python -m nbconvert --to notebook --execute --inplace ".\IEEE_CIS_Nuit\15_ulb_stratified_cv.ipynb" --ExecutePreprocessor.timeout=-1 --ExecutePreprocessor.kernel_name=capstone_gpu
+
+Pour suivre dans un deuxième terminal :
+   $p = ".\Results\Revised\Stratified_CV"
+   @(Get-ChildItem $p -Recurse -File -Filter "fold_*.pkl").Count
+   Get-ChildItem $p -Recurse -File | Sort-Object LastWriteTime -Descending | Select-Object -First 5 FullName,LastWriteTime | Format-List
+   Import-Csv "$p\comparison_summary.csv" | Format-Table -AutoSize
+
+225 fits (9 modèles x 5 graines x 5 folds). Si nécessaire, Ctrl+C dans le
+terminal qui exécute nbconvert, attendre l'arrêt complet puis relancer
+la même commande. Les checkpoints neuronaux sont écrits à chaque époque ;
+les modèles classiques reprennent au début du fold interrompu. Les folds
+terminés sont réutilisés. Le notebook est enregistré à la fin par nbconvert.
+Ne pas modifier les hyperparamètres, versions ou device durant une reprise.
+
+Résultats : Results/Revised/Stratified_CV (nouveau dossier)
+- fold_metrics.csv : mesures par fold
+- metrics_by_seed.csv : mesures par graine sur les 241165 exemples OOF
+- comparison_summary.csv : synthèse (voir seeds_completed ; 5 = terminé)
+- oof_predictions.csv : prédictions par modèle, ligne et graine.
+- completed.pkl : marqueur créé seulement à la fin de l'expérience.
+
+Les 421 fraudes du développement sont toutes évaluées une fois par graine.
+Le jeu de test chronologique n'est jamais évalué ni utilisé pour apprendre.
+Le découpage stratifié mélange les dates : ce n'est pas une simulation
+de déploiement. Les paramètres sont issus de la CV temporelle historique
+(non imbriquée), donc ces résultats ne sont pas des estimations confirmatoires.
+Aucune sélection finale de modèles ni calibration n'est faite ici.

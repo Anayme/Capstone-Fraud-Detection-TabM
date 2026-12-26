@@ -1,0 +1,50 @@
+IEEE-CIS — CHAÎNE D'ENTRAÎNEMENT SÉQUENTIELLE
+
+INSTALLATION
+Décompresser le dossier IEEE_CIS_Nuit à la racine de D:\5IIR\Projet capstone.
+Les fichiers du prétraitement doivent déjà être présents dans Preprocessing\IEEE_CIS.
+Ne rien supprimer. Tous les nouveaux résultats iront dans Results\IEEE_CIS.
+Ne pas renommer/séparer les notebooks et ieee_common.py.
+
+IMPORTANT : si le notebook LR est encore en cours dans VS Code, l'interrompre proprement
+et attendre l'arrêt de sa cellule avant le lancement de la chaîne. Le même cache sera repris.
+Ne pas exécuter une autre instance d'un notebook ou un autre entraînement GPU en parallèle.
+
+Depuis un terminal PowerShell ouvert dans D:\5IIR\Projet capstone :
+.\capstone_gpu\Scripts\python.exe -X utf8 .\IEEE_CIS_Nuit\run_ieee_night.py
+
+Pour commencer seulement à CatBoost si la LR est terminée :
+.\capstone_gpu\Scripts\python.exe -X utf8 .\IEEE_CIS_Nuit\run_ieee_night.py --skip-lr
+
+Pour afficher la liste des étapes :
+.\capstone_gpu\Scripts\python.exe -X utf8 .\IEEE_CIS_Nuit\run_ieee_night.py --list
+
+Les options --from-stage 4 --to-stage 5 lancent uniquement V4 et V5 (indices inclusifs).
+La chaîne s'arrête à la première erreur. Les logs sont dans Results\IEEE_CIS\Night_logs.
+Relancer la même commande pour reprendre. Les états GPU sont sauvegardés après chaque
+époque, les folds et checkpoints finaux terminés sont réutilisés. CatBoost sauvegarde à la
+fin de chaque fold ; LR après chaque fit. Ne pas modifier les paramètres ou les fichiers
+sources entre deux reprises. Un essai interrompu est repris ou reprogrammé sans compter
+comme essai réussi.
+
+PROTOCOLE
+3 folds temporels, 20 configurations par recherche, 5 graines, AP CV pour la sélection.
+TabM V3 et l'ablation V7 n'ont PAS de nouvelle optimisation.
+50 époques maximum, batch 512 pour les réseaux (adaptation mémoire GTX 1050).
+CatBoost 2000 arbres maximum avec arrêt anticipé sur PRAUC non pondérée, sélection finale
+sur AP sklearn à nombre commun d'arbres. Les six catégories sont utilisées comme codes
+catégoriels natifs pour CatBoost et TabM. MLP utilise one-hot des mêmes six catégories.
+Les indicateurs de manque restent binaires.
+LR standard et pondérée : grille, comme l'audit ULB.
+MLP pondéré sans SMOTE : adaptation explicite au jeu mixte.
+La référence Borderline-SMOTE 35 % est reportée : cette méthode ne respecte pas les
+catégories si elle est appliquée naïvement aux codes/one-hot. On doit définir/valider
+une adaptation (p. ex. SMOTENC) avant de l'ajouter. Pas d'assimilation de SMOTENC à BSMOTE.
+Platt OOF stratifié 5 folds et budgets d'alertes pour toutes les variantes à la fin.
+Le bootstrap apparié, la CV stratifiée ULB et l'évaluation finale restent à faire.
+Aucun notebook du pack ne charge test_final_raw.pkl.
+
+DURÉE
+La chaîne entière peut dépasser une nuit et prendre plusieurs dizaines d'heures sur GTX 1050.
+Aucun budget expérimental n'est réduit automatiquement. Laisser l'ordinateur branché,
+ventilé, désactiver la veille automatique pendant l'exécution. On peut interrompre et reprendre.

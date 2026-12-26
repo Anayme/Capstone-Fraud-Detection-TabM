@@ -1,0 +1,6 @@
+seed,iterations,seconds,checkpoint
+42,490,45.92107929999838,catboost_seed_42.cbm
+123,490,43.13532440000199,catboost_seed_123.cbm
+2026,490,43.74504860000161,catboost_seed_2026.cbm
+7,490,44.2064919000004,catboost_seed_7.cbm
+100,490,42.996853399999964,catboost_seed_100.cbm

@@ -1,0 +1,6 @@
+seed,epochs,seconds,trainable_parameters,checkpoint
+42,46,452.00671919999877,34608,tabm_v7_ablation_seed_42.pt
+123,46,457.2716145000013,34608,tabm_v7_ablation_seed_123.pt
+2026,46,461.56456009999965,34608,tabm_v7_ablation_seed_2026.pt
+7,46,455.17250860000786,34608,tabm_v7_ablation_seed_7.pt
+100,46,455.4961798000004,34608,tabm_v7_ablation_seed_100.pt

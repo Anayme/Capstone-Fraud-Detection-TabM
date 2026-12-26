@@ -1,0 +1,6 @@
+seed,epochs,seconds,checkpoint
+42,45,213.10475040000165,tabm_v2_full_seed_42.pt
+123,45,211.85266409999895,tabm_v2_full_seed_123.pt
+2026,45,207.19602630000009,tabm_v2_full_seed_2026.pt
+7,45,207.58481100000063,tabm_v2_full_seed_7.pt
+100,45,206.0787902000011,tabm_v2_full_seed_100.pt

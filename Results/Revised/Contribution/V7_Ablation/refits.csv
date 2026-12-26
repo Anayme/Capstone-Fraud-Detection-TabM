@@ -1,0 +1,6 @@
+seed,epochs,seconds,checkpoint
+42,46,175.3803196000008,tabm_v7_ablation_seed_42.pt
+123,46,172.9572120999983,tabm_v7_ablation_seed_123.pt
+2026,46,173.80257110000093,tabm_v7_ablation_seed_2026.pt
+7,46,171.55881890000092,tabm_v7_ablation_seed_7.pt
+100,46,173.8813897,tabm_v7_ablation_seed_100.pt

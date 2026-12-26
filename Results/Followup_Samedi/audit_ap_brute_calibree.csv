@@ -1,0 +1,23 @@
+﻿partition,model,nom,score,AP_mean,AP_std
+external,TabM_PLE_Full,TabM PLE Full,raw,0.5709157393720831,0.002666739273391368
+external,CatBoost_Balanced_Full,CatBoost Full,raw,0.5361730560356491,0.001471850905286613
+external,CatBoost_Balanced,CatBoost équilibré initial,raw,0.5238712514058956,0.001321848650077765
+external,MLP_weighted,MLP pondéré,raw,0.4239411509205385,0.004102731991022817
+external,LR_standard,Régression logistique,raw,0.38600934669672143,0.0
+external,TabM_PLE_Full,TabM PLE Full,platt_cv,0.5709157393720831,0.0026667392733913725
+external,CatBoost_Balanced_Full,CatBoost Full,platt_cv,0.5361730560356491,0.001471850905286613
+external,CatBoost_Balanced,CatBoost équilibré initial,platt_cv,0.5238712514058956,0.001321848650077765
+external,MLP_weighted,MLP pondéré,platt_cv,0.4239411509205384,0.004102731991022835
+external,LR_standard,Régression logistique,platt_cv,0.38690928660224916,0.0
+external,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,platt_cv,0.5725486571417248,0.0013833955174146872
+test,TabM_PLE_Full,TabM PLE Full,raw,0.49153942926949235,0.006365826453134554
+test,CatBoost_Balanced,CatBoost équilibré initial,raw,0.48694715079176143,0.0006111326034963286
+test,MLP_weighted,MLP pondéré,raw,0.40947234149173395,0.00902360986664992
+test,LR_standard,Régression logistique,raw,0.3556286800691789,0.0
+test,CatBoost_Balanced_Full,CatBoost Full,raw,0.4941580742604727,0.001483655915613111
+test,TabM_PLE_Full,TabM PLE Full,platt_cv,0.4915391095497107,0.006365775810732739
+test,CatBoost_Balanced,CatBoost équilibré initial,platt_cv,0.48694715079176143,0.0006111326034963286
+test,MLP_weighted,MLP pondéré,platt_cv,0.40947167086585506,0.009023654459259442
+test,LR_standard,Régression logistique,platt_cv,0.3556286800691789,0.0
+test,CatBoost_Balanced_Full,CatBoost Full,platt_cv,0.4941580742604727,0.001483655915613111
+test,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,platt_cv,0.5112364677472925,0.0030281338380705584

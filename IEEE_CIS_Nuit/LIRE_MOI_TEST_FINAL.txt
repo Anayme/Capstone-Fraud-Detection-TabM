@@ -1,0 +1,44 @@
+NOTEBOOK 20 — EVALUATION FINALE (une seule evaluation figee)
+Extraire les trois fichiers dans D:\5IIR\Projet capstone\IEEE_CIS_Nuit.
+Ne remplacer aucun module historique, surtout final_selection.py du notebook 19.
+Ne modifier aucun checkpoint ni calibrateur. Ne pas relancer Optuna.
+
+Dans PowerShell (capstone_gpu) :
+cd "D:\5IIR\Projet capstone"
+python -m nbconvert --to notebook --execute --inplace ".\IEEE_CIS_Nuit\20_final_test_evaluation.ipynb" --ExecutePreprocessor.timeout=-1 --ExecutePreprocessor.kernel_name=capstone_gpu
+
+Le notebook verifie le manifeste fige du 19, puis reproduit les predictions
+de validation externe des 40 checkpoints. Les tests ne sont evalues que si
+les 40 verifications reussissent. Il ne recalcule ni bins ni scaler ni calibrateur.
+L'execution confirme que vous ouvrez maintenant les tests finaux.
+La duree varie selon le GPU/CPU et le bootstrap : prevoir environ 10 a 35 minutes,
+eventuellement davantage sur un PC lent.
+
+Pour suivre dans un autre terminal :
+$p = ".\Results\Final_Test"
+@(Get-ChildItem "$p\Predictions" -Recurse -File -Filter "seed_*.pkl" -ErrorAction SilentlyContinue).Count
+Test-Path "$p\completed.json"
+
+40 caches de predictions = inference terminee; le bootstrap peut rester en cours.
+Ne pas ouvrir ni editer les caches. Laisser terminer.
+Les predictions sont sauvegardees graine par graine : en cas d'interruption,
+attendre l'arret puis relancer la meme commande sans changer de code, de device,
+de bibliotheques ou de sources. Si le prevol echoue, transmettre l'erreur;
+ne pas contourner les verifications. Si un marqueur de fin existe, le notebook
+ne calcule pas de nouvelles predictions et relit les tableaux existants.
+
+Resultats a transmettre ensuite :
+Results\Final_Test\final_comparison.csv
+Results\Final_Test\ap_confidence_intervals.csv
+Results\Final_Test\paired_comparisons.csv
+Results\Final_Test\alert_summary.csv
+Results\Final_Test\dataset_summary.csv
+Results\Final_Test\validation_replay.csv
+Results\Final_Test\completed.json
+
+Le bootstrap utilise 1000 tirages apparies (AP brute moyenne des cinq graines,
+IC percentile 95 %). Les ecarts-types entre graines ne sont pas des IC.
+Les alertes utilisent les budgets relatifs fixes 0,1 % et 0,5 %, avec le meme
+departage par identifiant/ordre de transaction. Les scores bruts et Platt-CV
+sont rapportes sans choisir l'un apres avoir vu le test. Les tests ne servent
+ni a selectionner un autre modele ni a ajuster les seuils ou les calibrateurs.

@@ -1,0 +1,7 @@
+﻿etape,statut,seconds,detail
+1. Vérification AP et tableau,OK,3.7200806999971974,
+2. AP par semaine,OK,2.0640043999992486,
+3. Complémentarité,OK,0.9455358999985037,
+4. Calibration et ECE,OK,4.770851600002061,
+5. Ensemble sur OOF,OK,16.83666660000017,
+6. IC rappel FPR 1 %,OK,37.23930570000084,

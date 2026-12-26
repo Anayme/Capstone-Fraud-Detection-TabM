@@ -1,0 +1,2 @@
+model,AP_CV,std_CV,AP_external,std_external,epochs,iterations
+CatBoost_Balanced_Full,0.5409805673439285,0.029706396210690475,0.5361730560356491,0.001471850905286613,,1200

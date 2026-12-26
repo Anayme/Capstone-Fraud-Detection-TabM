@@ -1,0 +1,16 @@
+﻿protocole,fold,model,nom,mean,std
+LOFO_diagnostic,1,TabM_PLE_Full,TabM PLE Full,0.5072504780562662,0.005637047760293557
+LOFO_diagnostic,1,CatBoost_Balanced_Full,CatBoost Full,0.5146945279604169,0.004392734957484183
+LOFO_diagnostic,1,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,0.5295545825110473,0.004698058680944277
+LOFO_diagnostic,2,TabM_PLE_Full,TabM PLE Full,0.5861096494056461,0.010141761830790557
+LOFO_diagnostic,2,CatBoost_Balanced_Full,CatBoost Full,0.5722440110842022,0.0014185185592460773
+LOFO_diagnostic,2,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,0.5944795542101412,0.005087110639432314
+temporel_passes,2,TabM_PLE_Full,TabM PLE Full,0.5861096494056461,0.010141761830790557
+temporel_passes,2,CatBoost_Balanced_Full,CatBoost Full,0.5722440110842022,0.0014185185592460773
+temporel_passes,2,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,0.5940912818875302,0.004747379784579682
+LOFO_diagnostic,3,TabM_PLE_Full,TabM PLE Full,0.5383665420359931,0.0026420620376987184
+LOFO_diagnostic,3,CatBoost_Balanced_Full,CatBoost Full,0.5394479263617303,0.0016616339469336008
+LOFO_diagnostic,3,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,0.5601780395170433,0.0028489237050778773
+temporel_passes,3,TabM_PLE_Full,TabM PLE Full,0.5383665420359931,0.0026420620376987184
+temporel_passes,3,CatBoost_Balanced_Full,CatBoost Full,0.5394479263617303,0.0016616339469336008
+temporel_passes,3,Ensemble_TabM_CatBoost_Full,Ensemble TabM + CatBoost,0.5601780395170433,0.0028489237050778773

@@ -1,0 +1,32 @@
+1. Extraire TOUS les fichiers dans D:\5IIR\Projet capstone\IEEE_CIS_Nuit.
+   Conserver les modules des étapes précédentes, ils sont nécessaires.
+2. Sans arrêter le notebook 16, ouvrir un DEUXIEME terminal PowerShell :
+   cd "D:\5IIR\Projet capstone"
+   Unblock-File ".\IEEE_CIS_Nuit\run_v2_after_ulb_calibration.ps1"
+   & ".\IEEE_CIS_Nuit\run_v2_after_ulb_calibration.ps1"
+
+Le script attend la fin de la calibration ULB (255 folds/85 calibrateurs),
+lance le notebook 17, puis le notebook 18 SEULEMENT si 17 réussit.
+Ils seront sauvegardés avec leurs outputs à la fin de chaque exécution.
+Laisser le PC branché et désactiver sa mise en veille automatique.
+Ne pas lancer les mêmes notebooks manuellement en parallèle.
+
+17 : V2 Full Revised, 20 essais Optuna réussis x 3 folds x 50 époques max,
+puis refit 5 graines. BCE, Borderline-SMOTE 35 %, 29 variables.
+18 : 15 folds de calibration, 5 calibrateurs de Platt, bootstrap apparié
+de 1 000 tirages sur la validation externe. Pas de test final.
+La durée est variable ; plusieurs heures supplémentaires sont probables.
+
+Suivre la recherche :
+   $p = ".\Results\Revised\TabM_V2_Full"
+   Import-Csv "$p\cv_results.csv" | Group-Object state | Select-Object Name, Count
+   Get-ChildItem $p -Recurse -File | Sort-Object LastWriteTime -Descending | Select-Object -First 5 FullName,LastWriteTime | Format-List
+
+Demain, envoyer comparison_summary.csv, validation_metrics.csv,
+Calibration_CV/global_summary.csv et Bootstrap_External/paired_comparisons_focus.csv.
+
+Pour reprendre après interruption, attendre l'arrêt du processus actif,
+puis relancer le même script. Ne pas effacer les résultats, modifier
+les modules, changer de device ou de version pendant une reprise.
+Le test chronologique final ne doit pas être ouvert avant la décision
+formelle de sélection par famille sur l'AP CV.

@@ -1,0 +1,6 @@
+seed,epochs,seconds,trainable_parameters,checkpoint
+42,8,33.5284529999999,57729,mlp_weighted_seed_42.pt
+123,8,33.79605879999963,57729,mlp_weighted_seed_123.pt
+2026,8,34.214769199999864,57729,mlp_weighted_seed_2026.pt
+7,8,33.990019900000334,57729,mlp_weighted_seed_7.pt
+100,8,33.78925439999966,57729,mlp_weighted_seed_100.pt

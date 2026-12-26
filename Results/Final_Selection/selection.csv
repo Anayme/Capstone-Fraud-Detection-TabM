@@ -1,0 +1,9 @@
+dataset,family,model,AP_CV,std_CV,seeds_completed,rank_in_family,selected,summary_file,config_file
+ULB_Revised,TabM,TabM_PLE,0.7815141647955031,0.07670788810797043,5,1,True,Results/Revised/Calibration_CV/global_summary.csv,Results/Revised/TabM_Embeddings/TabM_PLE/best_config.pkl
+ULB_Revised,CatBoost,CatBoost_Balanced,0.7636507197185646,0.05888648284440962,5,1,True,Results/Revised/Calibration_CV/global_summary.csv,Results/Revised/CatBoost_Balanced/best_config.pkl
+ULB_Revised,MLP,MLP,0.7144436059027153,0.060780512636487476,5,1,True,Results/Revised/Calibration_CV/global_summary.csv,Results/Revised/MLP/best_config.pkl
+ULB_Revised,LogisticRegression,LR_balanced_audit,0.743619173133857,0.09202298130374305,5,1,True,Results/Revised/Calibration_CV/global_summary.csv,Results/Revised/LogisticRegression_Balanced_Audit/best_config.pkl
+IEEE_CIS,TabM,TabM_PLE_Full,0.5488353925804185,0.0479165922087581,5,1,True,Results/IEEE_CIS/Calibration_CV/global_summary.csv,Results/IEEE_CIS/TabM_PLE_Full/best_config.pkl
+IEEE_CIS,CatBoost,CatBoost_Balanced,0.5379725095668838,0.025151698182005165,5,1,True,Results/IEEE_CIS/Calibration_CV/global_summary.csv,Results/IEEE_CIS/CatBoost_Balanced/best_config.pkl
+IEEE_CIS,MLP,MLP_weighted,0.4511787588022254,0.03920936829982574,5,1,True,Results/IEEE_CIS/Calibration_CV/global_summary.csv,Results/IEEE_CIS/MLP_weighted/best_config.pkl
+IEEE_CIS,LogisticRegression,LR_standard,0.3915113584901695,0.03556060706556231,5,1,True,Results/IEEE_CIS/Calibration_CV/global_summary.csv,Results/IEEE_CIS/LogisticRegression/best_config.pkl

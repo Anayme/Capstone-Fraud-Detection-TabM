@@ -1,0 +1,19 @@
+Adaptation CPU/GPU du module IEEE-CIS historique
+================================================
+
+Le module ieee_common.py d'origine doit rester avec les notebooks exécutés :
+ses résultats et les manifestes ont été produits avec cette version.
+
+La proposition ieee_common_portable.py remplace les transferts .cuda() par
+.to(device), protège les opérations CUDA et accepte un device CPU ou GPU.
+Les nouvelles expériences neuronales qu'elle lancerait seraient enregistrées
+dans Results_Portables, distinct de Results. Pour l'ablation, V7 devrait
+d'abord être entraîné dans ce dossier distinct.
+
+La syntaxe Python a été contrôlée, mais cette proposition n'a pas été
+exécutée sur CPU dans l'environnement d'entraînement. Elle ne représente
+pas une nouvelle expérience mesurée et ne règle pas à elle seule toutes les
+anciennes cellules ULB. Les résultats déjà obtenus restent inchangés.
+
+La comparaison des versions figure dans modifications.diff.
+Ne pas remplacer ieee_common.py ni réexécuter le test final.

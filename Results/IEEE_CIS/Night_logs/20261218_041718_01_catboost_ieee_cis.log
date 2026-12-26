@@ -1,0 +1,1406 @@
+
+--- 01_catboost_ieee_cis.ipynb | cellule 2 ---
+CatBoost_Balanced | dossier : D:\5IIR\Projet capstone\Results\IEEE_CIS\CatBoost_Balanced
+Fold 1: train=103346 (2615 fraudes), éval=103344 (3634 fraudes)
+Fold 2: train=206690 (6249 fraudes), éval=103344 (4227 fraudes)
+Fold 3: train=310034 (10476 fraudes), éval=103344 (4062 fraudes)
+[I 2026-12-18 04:52:48,340] A new study created in RDB with name: CatBoost_Balanced_ieee_v1
+CatBoost_Balanced essai 0 {'depth': 7, 'learning_rate': 0.014854822, 'l2_leaf_reg': 0.8912768, 'random_strength': 4.42082, 'bagging_temperature': 0.69527}
+CatBoost_Balanced essai 0 | fold 1/3
+0:	learn: 0.1707522	test: 0.2036036	best: 0.2036036 (0)	total: 344ms	remaining: 11m 28s
+100:	learn: 0.3456100	test: 0.3673798	best: 0.3680550 (98)	total: 20s	remaining: 6m 16s
+200:	learn: 0.4092800	test: 0.4146859	best: 0.4147738 (198)	total: 38.9s	remaining: 5m 48s
+300:	learn: 0.4421170	test: 0.4294009	best: 0.4294548 (298)	total: 57s	remaining: 5m 21s
+400:	learn: 0.4672093	test: 0.4357023	best: 0.4357023 (400)	total: 1m 14s	remaining: 4m 57s
+500:	learn: 0.4841068	test: 0.4381322	best: 0.4383878 (499)	total: 1m 32s	remaining: 4m 35s
+600:	learn: 0.4952728	test: 0.4412976	best: 0.4413772 (596)	total: 1m 49s	remaining: 4m 14s
+700:	learn: 0.5068683	test: 0.4452855	best: 0.4452855 (700)	total: 2m 7s	remaining: 3m 55s
+800:	learn: 0.5256928	test: 0.4495471	best: 0.4495471 (800)	total: 2m 25s	remaining: 3m 38s
+900:	learn: 0.5637075	test: 0.4651213	best: 0.4651213 (900)	total: 2m 45s	remaining: 3m 21s
+1000:	learn: 0.6160210	test: 0.4850649	best: 0.4850649 (1000)	total: 3m 7s	remaining: 3m 6s
+1100:	learn: 0.6556515	test: 0.4939240	best: 0.4939240 (1100)	total: 3m 28s	remaining: 2m 50s
+1200:	learn: 0.6853736	test: 0.5001594	best: 0.5001594 (1200)	total: 3m 50s	remaining: 2m 33s
+1300:	learn: 0.7108747	test: 0.5049150	best: 0.5049150 (1300)	total: 4m 12s	remaining: 2m 15s
+1400:	learn: 0.7335915	test: 0.5053212	best: 0.5059512 (1379)	total: 4m 33s	remaining: 1m 56s
+1500:	learn: 0.7568786	test: 0.5074588	best: 0.5074765 (1485)	total: 4m 55s	remaining: 1m 38s
+1600:	learn: 0.7767169	test: 0.5082597	best: 0.5082597 (1600)	total: 5m 17s	remaining: 1m 19s
+1700:	learn: 0.7950416	test: 0.5095795	best: 0.5097134 (1669)	total: 5m 38s	remaining: 59.5s
+1800:	learn: 0.8131070	test: 0.5103182	best: 0.5103481 (1789)	total: 6m	remaining: 39.8s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.5103480635
+bestIteration = 1789
+
+Fold 1 | AP max=0.510393 | arbres=1890 | 386.3s
+CatBoost_Balanced essai 0 | fold 2/3
+0:	learn: 0.2200984	test: 0.2907765	best: 0.2907765 (0)	total: 381ms	remaining: 12m 41s
+100:	learn: 0.4075820	test: 0.4481192	best: 0.4481192 (100)	total: 30.8s	remaining: 9m 38s
+200:	learn: 0.4443442	test: 0.4689292	best: 0.4689292 (200)	total: 59.6s	remaining: 8m 53s
+300:	learn: 0.4680873	test: 0.4775061	best: 0.4779692 (286)	total: 1m 25s	remaining: 8m 4s
+400:	learn: 0.4836575	test: 0.4848857	best: 0.4848857 (400)	total: 1m 51s	remaining: 7m 25s
+500:	learn: 0.4947854	test: 0.4916240	best: 0.4916240 (499)	total: 2m 19s	remaining: 6m 56s
+600:	learn: 0.5057286	test: 0.4968764	best: 0.4968764 (599)	total: 2m 44s	remaining: 6m 22s
+700:	learn: 0.5129418	test: 0.4997638	best: 0.4998391 (696)	total: 3m 10s	remaining: 5m 52s
+800:	learn: 0.5215644	test: 0.5034430	best: 0.5034430 (800)	total: 3m 37s	remaining: 5m 24s
+900:	learn: 0.5392587	test: 0.5126630	best: 0.5127724 (899)	total: 4m 5s	remaining: 4m 58s
+1000:	learn: 0.5782698	test: 0.5293691	best: 0.5293691 (1000)	total: 4m 37s	remaining: 4m 37s
+1100:	learn: 0.6090222	test: 0.5374440	best: 0.5374440 (1100)	total: 5m 9s	remaining: 4m 12s
+1200:	learn: 0.6330561	test: 0.5430468	best: 0.5430500 (1197)	total: 5m 42s	remaining: 3m 47s
+1300:	learn: 0.6518375	test: 0.5478732	best: 0.5478732 (1300)	total: 6m 14s	remaining: 3m 21s
+1400:	learn: 0.6695179	test: 0.5510447	best: 0.5514964 (1383)	total: 6m 46s	remaining: 2m 53s
+1500:	learn: 0.6855900	test: 0.5540566	best: 0.5543273 (1497)	total: 7m 19s	remaining: 2m 26s
+1600:	learn: 0.6992760	test: 0.5568268	best: 0.5568268 (1600)	total: 7m 52s	remaining: 1m 57s
+1700:	learn: 0.7118423	test: 0.5597219	best: 0.5597219 (1700)	total: 8m 24s	remaining: 1m 28s
+1800:	learn: 0.7238623	test: 0.5607718	best: 0.5608122 (1791)	total: 8m 56s	remaining: 59.3s
+1900:	learn: 0.7352336	test: 0.5615765	best: 0.5615765 (1900)	total: 9m 28s	remaining: 29.6s
+1999:	learn: 0.7461211	test: 0.5629936	best: 0.5629959 (1998)	total: 10m	remaining: 0us
+
+bestTest = 0.5629958861
+bestIteration = 1998
+
+Fold 2 | AP max=0.563027 | arbres=2000 | 608.3s
+CatBoost_Balanced essai 0 | fold 3/3
+0:	learn: 0.2854659	test: 0.3184681	best: 0.3184681 (0)	total: 479ms	remaining: 15m 57s
+100:	learn: 0.4345002	test: 0.4208609	best: 0.4208609 (100)	total: 42s	remaining: 13m 9s
+200:	learn: 0.4855452	test: 0.4457768	best: 0.4457768 (200)	total: 1m 23s	remaining: 12m 23s
+300:	learn: 0.5062602	test: 0.4570687	best: 0.4570687 (300)	total: 2m 1s	remaining: 11m 27s
+400:	learn: 0.5195693	test: 0.4658634	best: 0.4658634 (400)	total: 2m 40s	remaining: 10m 38s
+500:	learn: 0.5294471	test: 0.4711780	best: 0.4711780 (500)	total: 3m 19s	remaining: 9m 55s
+600:	learn: 0.5368555	test: 0.4759094	best: 0.4759254 (599)	total: 3m 56s	remaining: 9m 10s
+700:	learn: 0.5442953	test: 0.4799722	best: 0.4799722 (700)	total: 4m 34s	remaining: 8m 28s
+800:	learn: 0.5519649	test: 0.4833567	best: 0.4833567 (800)	total: 5m 12s	remaining: 7m 47s
+900:	learn: 0.5666213	test: 0.4905895	best: 0.4905895 (900)	total: 5m 52s	remaining: 7m 10s
+1000:	learn: 0.5924072	test: 0.5033852	best: 0.5034322 (999)	total: 6m 37s	remaining: 6m 36s
+1100:	learn: 0.6155247	test: 0.5143520	best: 0.5143520 (1100)	total: 7m 22s	remaining: 6m 1s
+1200:	learn: 0.6331507	test: 0.5198797	best: 0.5198797 (1200)	total: 8m 7s	remaining: 5m 24s
+1300:	learn: 0.6487359	test: 0.5231430	best: 0.5231430 (1300)	total: 8m 57s	remaining: 4m 48s
+1400:	learn: 0.6622791	test: 0.5263708	best: 0.5263863 (1399)	total: 9m 46s	remaining: 4m 10s
+1500:	learn: 0.6743962	test: 0.5286623	best: 0.5286623 (1500)	total: 10m 34s	remaining: 3m 30s
+1600:	learn: 0.6848173	test: 0.5307383	best: 0.5307423 (1598)	total: 11m 22s	remaining: 2m 49s
+1700:	learn: 0.6947694	test: 0.5324924	best: 0.5324989 (1699)	total: 12m 9s	remaining: 2m 8s
+1800:	learn: 0.7048953	test: 0.5339966	best: 0.5339966 (1800)	total: 12m 55s	remaining: 1m 25s
+1900:	learn: 0.7133299	test: 0.5356271	best: 0.5357861 (1895)	total: 13m 43s	remaining: 42.9s
+1999:	learn: 0.7216324	test: 0.5367629	best: 0.5367679 (1990)	total: 14m 27s	remaining: 0us
+
+bestTest = 0.5367678911
+bestIteration = 1990
+
+Fold 3 | AP max=0.536843 | arbres=2000 | 876.4s
+[I 2026-12-18 05:24:00,813] Trial 0 finished with value: 0.5353698800352644 and parameters: {'depth': 7, 'learning_rate': 0.014854822, 'l2_leaf_reg': 0.8912768, 'random_strength': 4.42082, 'bagging_temperature': 0.69527}. Best is trial 0 with value: 0.5353698800352644.
+CatBoost_Balanced: 1/20 essais réussis
+CatBoost_Balanced essai 1 {'depth': 5, 'learning_rate': 0.17254716573280354, 'l2_leaf_reg': 2.9106359131330697, 'random_strength': 0.16383993835282307, 'bagging_temperature': 0.31203728088487304}
+CatBoost_Balanced essai 1 | fold 1/3
+0:	learn: 0.1908800	test: 0.2394711	best: 0.2394711 (0)	total: 154ms	remaining: 5m 6s
+100:	learn: 0.6320612	test: 0.4838937	best: 0.4838937 (100)	total: 16.3s	remaining: 5m 5s
+200:	learn: 0.7302963	test: 0.4868791	best: 0.4874449 (170)	total: 31.6s	remaining: 4m 42s
+300:	learn: 0.7974058	test: 0.4905170	best: 0.4914572 (267)	total: 47.5s	remaining: 4m 28s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.4914571533
+bestIteration = 267
+
+Fold 1 | AP max=0.491358 | arbres=368 | 59.6s
+CatBoost_Balanced essai 1 | fold 2/3
+0:	learn: 0.2396097	test: 0.3289934	best: 0.3289934 (0)	total: 217ms	remaining: 7m 14s
+100:	learn: 0.5958050	test: 0.5294209	best: 0.5296636 (99)	total: 23.8s	remaining: 7m 28s
+200:	learn: 0.6683134	test: 0.5325024	best: 0.5371918 (145)	total: 47.5s	remaining: 7m 5s
+300:	learn: 0.7175322	test: 0.5384350	best: 0.5393782 (298)	total: 1m 10s	remaining: 6m 38s
+400:	learn: 0.7596455	test: 0.5429766	best: 0.5430412 (397)	total: 1m 34s	remaining: 6m 18s
+500:	learn: 0.7886680	test: 0.5436187	best: 0.5442898 (497)	total: 1m 58s	remaining: 5m 55s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.5442897836
+bestIteration = 497
+
+Fold 2 | AP max=0.543858 | arbres=598 | 144.3s
+CatBoost_Balanced essai 1 | fold 3/3
+0:	learn: 0.2772343	test: 0.3169048	best: 0.3169048 (0)	total: 327ms	remaining: 10m 53s
+100:	learn: 0.6114022	test: 0.5028130	best: 0.5030473 (99)	total: 31.8s	remaining: 9m 58s
+200:	learn: 0.6676031	test: 0.5148204	best: 0.5148517 (199)	total: 1m 3s	remaining: 9m 30s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.5148517417
+bestIteration = 199
+
+Fold 3 | AP max=0.514989 | arbres=300 | 98.6s
+[I 2026-12-18 05:29:04,890] Trial 1 finished with value: 0.5142816770279781 and parameters: {'depth': 5, 'learning_rate': 0.17254716573280354, 'l2_leaf_reg': 2.9106359131330697, 'random_strength': 0.16383993835282307, 'bagging_temperature': 0.31203728088487304}. Best is trial 0 with value: 0.5353698800352644.
+CatBoost_Balanced: 2/20 essais réussis
+CatBoost_Balanced essai 2 {'depth': 4, 'learning_rate': 0.011900590783184251, 'l2_leaf_reg': 5.3994844097874335, 'random_strength': 0.16730402817820234, 'bagging_temperature': 1.416145155592091}
+CatBoost_Balanced essai 2 | fold 1/3
+0:	learn: 0.1742034	test: 0.2292995	best: 0.2292995 (0)	total: 119ms	remaining: 3m 58s
+100:	learn: 0.3324095	test: 0.3807209	best: 0.3807209 (100)	total: 11.9s	remaining: 3m 42s
+200:	learn: 0.3886225	test: 0.4140814	best: 0.4141376 (199)	total: 24.3s	remaining: 3m 37s
+300:	learn: 0.4235379	test: 0.4377063	best: 0.4377063 (300)	total: 36.7s	remaining: 3m 26s
+400:	learn: 0.4455685	test: 0.4484808	best: 0.4484808 (400)	total: 49.1s	remaining: 3m 15s
+500:	learn: 0.4613637	test: 0.4554269	best: 0.4554269 (500)	total: 1m 1s	remaining: 3m 4s
+600:	learn: 0.4723706	test: 0.4598490	best: 0.4598490 (600)	total: 1m 13s	remaining: 2m 52s
+700:	learn: 0.4828107	test: 0.4641397	best: 0.4641397 (700)	total: 1m 26s	remaining: 2m 40s
+800:	learn: 0.4932336	test: 0.4673732	best: 0.4673732 (800)	total: 1m 38s	remaining: 2m 27s
+900:	learn: 0.5025081	test: 0.4704018	best: 0.4704018 (900)	total: 1m 51s	remaining: 2m 16s
+1000:	learn: 0.5101816	test: 0.4728285	best: 0.4728562 (995)	total: 2m 3s	remaining: 2m 3s
+1100:	learn: 0.5177897	test: 0.4751329	best: 0.4751702 (1095)	total: 2m 16s	remaining: 1m 51s
+1200:	learn: 0.5244307	test: 0.4768507	best: 0.4768991 (1198)	total: 2m 28s	remaining: 1m 38s
+1300:	learn: 0.5304153	test: 0.4783594	best: 0.4783594 (1300)	total: 2m 41s	remaining: 1m 26s
+1400:	learn: 0.5375089	test: 0.4799665	best: 0.4801607 (1395)	total: 2m 53s	remaining: 1m 14s
+1500:	learn: 0.5431235	test: 0.4819669	best: 0.4819781 (1499)	total: 3m 6s	remaining: 1m 1s
+1600:	learn: 0.5489976	test: 0.4834108	best: 0.4834289 (1597)	total: 3m 18s	remaining: 49.5s
+1700:	learn: 0.5547975	test: 0.4846835	best: 0.4846835 (1700)	total: 3m 31s	remaining: 37.1s
+1800:	learn: 0.5597073	test: 0.4865706	best: 0.4865706 (1800)	total: 3m 43s	remaining: 24.7s
+1900:	learn: 0.5647013	test: 0.4878202	best: 0.4878202 (1900)	total: 3m 55s	remaining: 12.3s
+1999:	learn: 0.5698882	test: 0.4887612	best: 0.4888736 (1986)	total: 4m 8s	remaining: 0us
+
+bestTest = 0.4888736284
+bestIteration = 1986
+
+Fold 1 | AP max=0.488844 | arbres=2000 | 254.3s
+CatBoost_Balanced essai 2 | fold 2/3
+0:	learn: 0.2368773	test: 0.3183283	best: 0.3183283 (0)	total: 220ms	remaining: 7m 18s
+100:	learn: 0.3616776	test: 0.4311220	best: 0.4315213 (99)	total: 19.2s	remaining: 6m 1s
+200:	learn: 0.4112597	test: 0.4618022	best: 0.4618022 (200)	total: 37.7s	remaining: 5m 37s
+300:	learn: 0.4386543	test: 0.4756563	best: 0.4756563 (300)	total: 57.1s	remaining: 5m 22s
+400:	learn: 0.4605253	test: 0.4865939	best: 0.4865939 (400)	total: 1m 16s	remaining: 5m 5s
+500:	learn: 0.4749607	test: 0.4947015	best: 0.4947015 (500)	total: 1m 35s	remaining: 4m 47s
+600:	learn: 0.4862470	test: 0.5007518	best: 0.5007518 (600)	total: 1m 55s	remaining: 4m 29s
+700:	learn: 0.4965436	test: 0.5056725	best: 0.5056725 (700)	total: 2m 15s	remaining: 4m 10s
+800:	learn: 0.5062758	test: 0.5088961	best: 0.5088961 (800)	total: 2m 34s	remaining: 3m 51s
+900:	learn: 0.5142737	test: 0.5128725	best: 0.5128725 (900)	total: 2m 53s	remaining: 3m 32s
+1000:	learn: 0.5216233	test: 0.5159350	best: 0.5159350 (1000)	total: 3m 13s	remaining: 3m 12s
+1100:	learn: 0.5276411	test: 0.5182983	best: 0.5182989 (1092)	total: 3m 32s	remaining: 2m 53s
+1200:	learn: 0.5325392	test: 0.5209139	best: 0.5209139 (1200)	total: 3m 51s	remaining: 2m 33s
+1300:	learn: 0.5377490	test: 0.5233764	best: 0.5234595 (1299)	total: 4m 10s	remaining: 2m 14s
+1400:	learn: 0.5425506	test: 0.5252136	best: 0.5252291 (1399)	total: 4m 30s	remaining: 1m 55s
+1500:	learn: 0.5471167	test: 0.5271338	best: 0.5271338 (1500)	total: 4m 49s	remaining: 1m 36s
+1600:	learn: 0.5507712	test: 0.5284273	best: 0.5284273 (1600)	total: 5m 8s	remaining: 1m 16s
+1700:	learn: 0.5546409	test: 0.5300322	best: 0.5300322 (1700)	total: 5m 28s	remaining: 57.7s
+1800:	learn: 0.5578076	test: 0.5316346	best: 0.5316346 (1800)	total: 5m 47s	remaining: 38.4s
+1900:	learn: 0.5614750	test: 0.5325694	best: 0.5325694 (1900)	total: 6m 7s	remaining: 19.1s
+1999:	learn: 0.5648156	test: 0.5331974	best: 0.5332165 (1996)	total: 6m 26s	remaining: 0us
+
+bestTest = 0.5332165244
+bestIteration = 1996
+
+Fold 2 | AP max=0.533235 | arbres=2000 | 393.4s
+CatBoost_Balanced essai 2 | fold 3/3
+0:	learn: 0.2749989	test: 0.3140152	best: 0.3140152 (0)	total: 241ms	remaining: 8m 1s
+100:	learn: 0.3972527	test: 0.4069246	best: 0.4069246 (100)	total: 25.2s	remaining: 7m 53s
+200:	learn: 0.4328136	test: 0.4242106	best: 0.4242106 (200)	total: 50.8s	remaining: 7m 34s
+300:	learn: 0.4733836	test: 0.4473609	best: 0.4473609 (300)	total: 1m 15s	remaining: 7m 8s
+400:	learn: 0.4931744	test: 0.4576726	best: 0.4576726 (400)	total: 1m 42s	remaining: 6m 47s
+500:	learn: 0.5083893	test: 0.4640961	best: 0.4640961 (500)	total: 2m 9s	remaining: 6m 27s
+600:	learn: 0.5208876	test: 0.4710840	best: 0.4711499 (599)	total: 2m 36s	remaining: 6m 3s
+700:	learn: 0.5303961	test: 0.4765659	best: 0.4765659 (700)	total: 3m 2s	remaining: 5m 37s
+800:	learn: 0.5380643	test: 0.4807294	best: 0.4807750 (798)	total: 3m 28s	remaining: 5m 12s
+900:	learn: 0.5445927	test: 0.4841764	best: 0.4841764 (900)	total: 3m 54s	remaining: 4m 46s
+1000:	learn: 0.5498983	test: 0.4863601	best: 0.4863730 (998)	total: 4m 21s	remaining: 4m 21s
+1100:	learn: 0.5549290	test: 0.4880574	best: 0.4881927 (1093)	total: 4m 48s	remaining: 3m 55s
+1200:	learn: 0.5591603	test: 0.4900116	best: 0.4900116 (1200)	total: 5m 15s	remaining: 3m 29s
+1300:	learn: 0.5633893	test: 0.4915756	best: 0.4915876 (1298)	total: 5m 41s	remaining: 3m 3s
+1400:	learn: 0.5668428	test: 0.4935084	best: 0.4935084 (1400)	total: 6m 8s	remaining: 2m 37s
+1500:	learn: 0.5706970	test: 0.4952341	best: 0.4952341 (1500)	total: 6m 35s	remaining: 2m 11s
+1600:	learn: 0.5741165	test: 0.4970291	best: 0.4970312 (1598)	total: 7m 2s	remaining: 1m 45s
+1700:	learn: 0.5773862	test: 0.4980721	best: 0.4980721 (1700)	total: 7m 29s	remaining: 1m 19s
+1800:	learn: 0.5806602	test: 0.4995869	best: 0.4995869 (1800)	total: 7m 56s	remaining: 52.6s
+1900:	learn: 0.5837011	test: 0.5010916	best: 0.5010916 (1900)	total: 8m 22s	remaining: 26.2s
+1999:	learn: 0.5865206	test: 0.5016187	best: 0.5016187 (1999)	total: 8m 48s	remaining: 0us
+
+bestTest = 0.501618687
+bestIteration = 1999
+
+Fold 3 | AP max=0.501733 | arbres=2000 | 536.7s
+[I 2026-12-18 05:48:50,653] Trial 2 finished with value: 0.5079264921447794 and parameters: {'depth': 4, 'learning_rate': 0.011900590783184251, 'l2_leaf_reg': 5.3994844097874335, 'random_strength': 0.16730402817820234, 'bagging_temperature': 1.416145155592091}. Best is trial 0 with value: 0.5353698800352644.
+CatBoost_Balanced: 3/20 essais réussis
+CatBoost_Balanced essai 3 {'depth': 4, 'learning_rate': 0.18276027831785724, 'l2_leaf_reg': 4.622589001020832, 'random_strength': 0.00610149136730271, 'bagging_temperature': 0.36364993441420124}
+CatBoost_Balanced essai 3 | fold 1/3
+0:	learn: 0.1736735	test: 0.2344053	best: 0.2344053 (0)	total: 137ms	remaining: 4m 34s
+100:	learn: 0.5705439	test: 0.4701523	best: 0.4707771 (89)	total: 12.4s	remaining: 3m 53s
+200:	learn: 0.6439321	test: 0.4777229	best: 0.4791805 (193)	total: 24.5s	remaining: 3m 39s
+300:	learn: 0.7049934	test: 0.4796630	best: 0.4829136 (237)	total: 37.4s	remaining: 3m 31s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.4829135787
+bestIteration = 237
+
+Fold 1 | AP max=0.482810 | arbres=338 | 43.9s
+CatBoost_Balanced essai 3 | fold 2/3
+0:	learn: 0.2399464	test: 0.3318823	best: 0.3318823 (0)	total: 174ms	remaining: 5m 47s
+100:	learn: 0.5606381	test: 0.5324887	best: 0.5324887 (100)	total: 19.5s	remaining: 6m 6s
+200:	learn: 0.6206758	test: 0.5400337	best: 0.5401870 (199)	total: 38.9s	remaining: 5m 47s
+300:	learn: 0.6606906	test: 0.5437029	best: 0.5446684 (286)	total: 58.2s	remaining: 5m 28s
+400:	learn: 0.6923430	test: 0.5469707	best: 0.5473511 (392)	total: 1m 17s	remaining: 5m 8s
+500:	learn: 0.7173138	test: 0.5498634	best: 0.5498634 (500)	total: 1m 36s	remaining: 4m 49s
+600:	learn: 0.7397243	test: 0.5505584	best: 0.5509642 (588)	total: 1m 55s	remaining: 4m 29s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.5509642399
+bestIteration = 588
+
+Fold 2 | AP max=0.550543 | arbres=689 | 136.5s
+CatBoost_Balanced essai 3 | fold 3/3
+0:	learn: 0.2670842	test: 0.3026458	best: 0.3026458 (0)	total: 244ms	remaining: 8m 6s
+100:	learn: 0.5800081	test: 0.4913080	best: 0.4913080 (100)	total: 26.3s	remaining: 8m 14s
+200:	learn: 0.6267316	test: 0.5008132	best: 0.5013439 (185)	total: 52.2s	remaining: 7m 47s
+300:	learn: 0.6562781	test: 0.5033608	best: 0.5039705 (293)	total: 1m 19s	remaining: 7m 26s
+400:	learn: 0.6827277	test: 0.5080661	best: 0.5082030 (398)	total: 1m 45s	remaining: 7m
+500:	learn: 0.7030708	test: 0.5123941	best: 0.5126707 (494)	total: 2m 12s	remaining: 6m 34s
+600:	learn: 0.7209434	test: 0.5140094	best: 0.5140094 (600)	total: 2m 38s	remaining: 6m 9s
+700:	learn: 0.7374096	test: 0.5153815	best: 0.5164895 (687)	total: 3m 5s	remaining: 5m 43s
+800:	learn: 0.7522866	test: 0.5208824	best: 0.5209469 (799)	total: 3m 32s	remaining: 5m 18s
+900:	learn: 0.7650772	test: 0.5219376	best: 0.5219376 (900)	total: 3m 59s	remaining: 4m 52s
+1000:	learn: 0.7761849	test: 0.5205515	best: 0.5224875 (923)	total: 4m 26s	remaining: 4m 26s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.522487533
+bestIteration = 923
+
+Fold 3 | AP max=0.522263 | arbres=1024 | 277.7s
+[I 2026-12-18 05:56:30,145] Trial 3 finished with value: 0.5093836253672711 and parameters: {'depth': 4, 'learning_rate': 0.18276027831785724, 'l2_leaf_reg': 4.622589001020832, 'random_strength': 0.00610149136730271, 'bagging_temperature': 0.36364993441420124}. Best is trial 0 with value: 0.5353698800352644.
+CatBoost_Balanced: 4/20 essais réussis
+CatBoost_Balanced essai 4 {'depth': 4, 'learning_rate': 0.024878734419814436, 'l2_leaf_reg': 1.1207606211860568, 'random_strength': 0.039605150456850806, 'bagging_temperature': 0.5824582803960838}
+CatBoost_Balanced essai 4 | fold 1/3
+0:	learn: 0.1746680	test: 0.2296865	best: 0.2296865 (0)	total: 127ms	remaining: 4m 14s
+100:	learn: 0.3982873	test: 0.4142892	best: 0.4146248 (95)	total: 12.3s	remaining: 3m 51s
+200:	learn: 0.4568129	test: 0.4492700	best: 0.4492700 (200)	total: 24.6s	remaining: 3m 40s
+300:	learn: 0.4946339	test: 0.4670254	best: 0.4670254 (300)	total: 37.2s	remaining: 3m 29s
+400:	learn: 0.5269247	test: 0.4752490	best: 0.4752817 (399)	total: 49.8s	remaining: 3m 18s
+500:	learn: 0.5507498	test: 0.4829604	best: 0.4830562 (498)	total: 1m 2s	remaining: 3m 7s
+600:	learn: 0.5704487	test: 0.4873916	best: 0.4874961 (599)	total: 1m 15s	remaining: 2m 54s
+700:	learn: 0.5877895	test: 0.4902968	best: 0.4905164 (698)	total: 1m 27s	remaining: 2m 42s
+800:	learn: 0.6012314	test: 0.4924390	best: 0.4924390 (800)	total: 1m 39s	remaining: 2m 29s
+900:	learn: 0.6131916	test: 0.4949732	best: 0.4949732 (900)	total: 1m 52s	remaining: 2m 17s
+1000:	learn: 0.6250459	test: 0.4951828	best: 0.4957918 (974)	total: 2m 5s	remaining: 2m 4s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.4957917513
+bestIteration = 974
+
+Fold 1 | AP max=0.495757 | arbres=1075 | 138.3s
+CatBoost_Balanced essai 4 | fold 2/3
+0:	learn: 0.2399464	test: 0.3318823	best: 0.3318823 (0)	total: 179ms	remaining: 5m 58s
+100:	learn: 0.4175291	test: 0.4648171	best: 0.4648171 (100)	total: 18.2s	remaining: 5m 41s
+200:	learn: 0.4691574	test: 0.4901215	best: 0.4901215 (200)	total: 37.9s	remaining: 5m 39s
+300:	learn: 0.5017816	test: 0.5023990	best: 0.5023990 (300)	total: 58s	remaining: 5m 27s
+400:	learn: 0.5244483	test: 0.5108142	best: 0.5108652 (398)	total: 1m 16s	remaining: 5m 4s
+500:	learn: 0.5401148	test: 0.5162470	best: 0.5162470 (500)	total: 1m 35s	remaining: 4m 46s
+600:	learn: 0.5541224	test: 0.5221251	best: 0.5221251 (600)	total: 1m 55s	remaining: 4m 28s
+700:	learn: 0.5651182	test: 0.5260424	best: 0.5262089 (695)	total: 2m 14s	remaining: 4m 9s
+800:	learn: 0.5765871	test: 0.5310300	best: 0.5311466 (797)	total: 2m 33s	remaining: 3m 50s
+900:	learn: 0.5860808	test: 0.5335263	best: 0.5336637 (896)	total: 2m 53s	remaining: 3m 31s
+1000:	learn: 0.5943538	test: 0.5355806	best: 0.5355806 (1000)	total: 3m 12s	remaining: 3m 12s
+1100:	learn: 0.6025148	test: 0.5382627	best: 0.5382627 (1100)	total: 3m 31s	remaining: 2m 52s
+1200:	learn: 0.6092137	test: 0.5404375	best: 0.5404585 (1199)	total: 3m 51s	remaining: 2m 33s
+1300:	learn: 0.6159014	test: 0.5412522	best: 0.5412743 (1296)	total: 4m 10s	remaining: 2m 14s
+1400:	learn: 0.6229250	test: 0.5431493	best: 0.5431911 (1393)	total: 4m 30s	remaining: 1m 55s
+1500:	learn: 0.6296604	test: 0.5452608	best: 0.5452608 (1500)	total: 4m 49s	remaining: 1m 36s
+1600:	learn: 0.6354685	test: 0.5457361	best: 0.5462591 (1591)	total: 5m 8s	remaining: 1m 16s
+1700:	learn: 0.6421551	test: 0.5481442	best: 0.5481601 (1698)	total: 5m 28s	remaining: 57.7s
+1800:	learn: 0.6467550	test: 0.5494053	best: 0.5494610 (1793)	total: 5m 47s	remaining: 38.4s
+1900:	learn: 0.6519965	test: 0.5505556	best: 0.5505556 (1900)	total: 6m 7s	remaining: 19.1s
+1999:	learn: 0.6572155	test: 0.5503671	best: 0.5505919 (1901)	total: 6m 27s	remaining: 0us
+
+bestTest = 0.5505919264
+bestIteration = 1901
+
+Fold 2 | AP max=0.550562 | arbres=2000 | 393.9s
+CatBoost_Balanced essai 4 | fold 3/3
+0:	learn: 0.2749989	test: 0.3140152	best: 0.3140152 (0)	total: 264ms	remaining: 8m 47s
+100:	learn: 0.4381978	test: 0.4272845	best: 0.4272845 (100)	total: 25.2s	remaining: 7m 53s
+200:	learn: 0.5006420	test: 0.4582541	best: 0.4582541 (200)	total: 51.4s	remaining: 7m 39s
+300:	learn: 0.5263351	test: 0.4721357	best: 0.4721357 (300)	total: 1m 17s	remaining: 7m 16s
+400:	learn: 0.5457358	test: 0.4813414	best: 0.4813414 (400)	total: 1m 44s	remaining: 6m 56s
+500:	learn: 0.5591849	test: 0.4866672	best: 0.4866884 (493)	total: 2m 11s	remaining: 6m 32s
+600:	learn: 0.5704614	test: 0.4905595	best: 0.4905595 (600)	total: 2m 37s	remaining: 6m 5s
+700:	learn: 0.5816249	test: 0.4942333	best: 0.4943232 (692)	total: 3m 3s	remaining: 5m 40s
+800:	learn: 0.5898443	test: 0.4966274	best: 0.4966274 (800)	total: 3m 30s	remaining: 5m 14s
+900:	learn: 0.5976685	test: 0.4988616	best: 0.4988616 (900)	total: 3m 57s	remaining: 4m 49s
+1000:	learn: 0.6058672	test: 0.5013654	best: 0.5013654 (1000)	total: 4m 24s	remaining: 4m 23s
+1100:	learn: 0.6122480	test: 0.5019699	best: 0.5023023 (1087)	total: 4m 53s	remaining: 3m 59s
+1200:	learn: 0.6183374	test: 0.5032548	best: 0.5033055 (1196)	total: 5m 21s	remaining: 3m 33s
+1300:	learn: 0.6247690	test: 0.5046515	best: 0.5046855 (1293)	total: 5m 48s	remaining: 3m 7s
+1400:	learn: 0.6300501	test: 0.5053588	best: 0.5053981 (1397)	total: 6m 16s	remaining: 2m 40s
+1500:	learn: 0.6349706	test: 0.5062987	best: 0.5063865 (1497)	total: 6m 44s	remaining: 2m 14s
+1600:	learn: 0.6398421	test: 0.5065157	best: 0.5066241 (1559)	total: 7m 12s	remaining: 1m 47s
+1700:	learn: 0.6446437	test: 0.5079635	best: 0.5079635 (1700)	total: 7m 40s	remaining: 1m 20s
+1800:	learn: 0.6492105	test: 0.5088087	best: 0.5088087 (1800)	total: 8m 7s	remaining: 53.9s
+1900:	learn: 0.6534532	test: 0.5094502	best: 0.5094775 (1892)	total: 8m 34s	remaining: 26.8s
+1999:	learn: 0.6571883	test: 0.5099462	best: 0.5099645 (1978)	total: 9m 2s	remaining: 0us
+
+bestTest = 0.5099644699
+bestIteration = 1978
+
+Fold 3 | AP max=0.510060 | arbres=2000 | 550.2s
+[I 2026-12-18 06:14:34,089] Trial 4 finished with value: 0.5115584198243699 and parameters: {'depth': 4, 'learning_rate': 0.024878734419814436, 'l2_leaf_reg': 1.1207606211860568, 'random_strength': 0.039605150456850806, 'bagging_temperature': 0.5824582803960838}. Best is trial 0 with value: 0.5353698800352644.
+CatBoost_Balanced: 5/20 essais réussis
+CatBoost_Balanced essai 5 {'depth': 7, 'learning_rate': 0.01518747922672247, 'l2_leaf_reg': 0.3839629299804172, 'random_strength': 0.022654864504851786, 'bagging_temperature': 0.9121399684340719}
+CatBoost_Balanced essai 5 | fold 1/3
+0:	learn: 0.2496038	test: 0.2995085	best: 0.2995085 (0)	total: 230ms	remaining: 7m 40s
+100:	learn: 0.4982546	test: 0.4484476	best: 0.4486299 (98)	total: 23.2s	remaining: 7m 15s
+200:	learn: 0.5664835	test: 0.4667429	best: 0.4669590 (199)	total: 45.4s	remaining: 6m 46s
+300:	learn: 0.6160012	test: 0.4771255	best: 0.4771255 (300)	total: 1m 6s	remaining: 6m 15s
+400:	learn: 0.6524144	test: 0.4821002	best: 0.4821002 (400)	total: 1m 27s	remaining: 5m 50s
+500:	learn: 0.6870074	test: 0.4868223	best: 0.4868375 (499)	total: 1m 48s	remaining: 5m 26s
+600:	learn: 0.7117351	test: 0.4886310	best: 0.4886310 (600)	total: 2m 10s	remaining: 5m 4s
+700:	learn: 0.7343649	test: 0.4915704	best: 0.4917610 (683)	total: 2m 32s	remaining: 4m 42s
+800:	learn: 0.7554706	test: 0.4926462	best: 0.4929512 (786)	total: 2m 54s	remaining: 4m 20s
+900:	learn: 0.7758656	test: 0.4927010	best: 0.4931465 (827)	total: 3m 15s	remaining: 3m 57s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.4931464707
+bestIteration = 827
+
+Fold 1 | AP max=0.493058 | arbres=928 | 204.5s
+CatBoost_Balanced essai 5 | fold 2/3
+0:	learn: 0.3097123	test: 0.4043921	best: 0.4043921 (0)	total: 357ms	remaining: 11m 52s
+100:	learn: 0.4843423	test: 0.4890273	best: 0.4890273 (100)	total: 33.1s	remaining: 10m 22s
+200:	learn: 0.5404901	test: 0.5071460	best: 0.5071460 (200)	total: 1m 5s	remaining: 9m 50s
+300:	learn: 0.5794327	test: 0.5162837	best: 0.5162837 (300)	total: 1m 39s	remaining: 9m 20s
+400:	learn: 0.6052186	test: 0.5249422	best: 0.5249422 (400)	total: 2m 11s	remaining: 8m 45s
+500:	learn: 0.6270236	test: 0.5306013	best: 0.5306013 (500)	total: 2m 44s	remaining: 8m 13s
+600:	learn: 0.6448878	test: 0.5347927	best: 0.5347927 (600)	total: 3m 17s	remaining: 7m 38s
+700:	learn: 0.6613303	test: 0.5378778	best: 0.5379950 (695)	total: 3m 50s	remaining: 7m 6s
+800:	learn: 0.6759448	test: 0.5408936	best: 0.5409337 (798)	total: 4m 22s	remaining: 6m 32s
+900:	learn: 0.6904101	test: 0.5434931	best: 0.5435927 (896)	total: 4m 55s	remaining: 6m
+1000:	learn: 0.7036369	test: 0.5453411	best: 0.5453411 (1000)	total: 5m 26s	remaining: 5m 26s
+1100:	learn: 0.7159261	test: 0.5469923	best: 0.5469923 (1100)	total: 6m	remaining: 4m 54s
+1200:	learn: 0.7282985	test: 0.5483739	best: 0.5483739 (1200)	total: 6m 32s	remaining: 4m 20s
+1300:	learn: 0.7388612	test: 0.5496343	best: 0.5496343 (1300)	total: 7m 5s	remaining: 3m 48s
+1400:	learn: 0.7491129	test: 0.5502585	best: 0.5502585 (1400)	total: 7m 37s	remaining: 3m 15s
+1500:	learn: 0.7591192	test: 0.5517040	best: 0.5517040 (1500)	total: 8m 10s	remaining: 2m 43s
+1600:	learn: 0.7682181	test: 0.5523668	best: 0.5524033 (1596)	total: 8m 43s	remaining: 2m 10s
+1700:	learn: 0.7774624	test: 0.5527059	best: 0.5527500 (1699)	total: 9m 16s	remaining: 1m 37s
+1800:	learn: 0.7852963	test: 0.5527767	best: 0.5532291 (1759)	total: 9m 49s	remaining: 1m 5s
+1900:	learn: 0.7933233	test: 0.5537440	best: 0.5537440 (1900)	total: 10m 23s	remaining: 32.5s
+1999:	learn: 0.8015175	test: 0.5547111	best: 0.5547146 (1998)	total: 10m 55s	remaining: 0us
+
+bestTest = 0.5547146037
+bestIteration = 1998
+
+Fold 2 | AP max=0.554749 | arbres=2000 | 663.1s
+CatBoost_Balanced essai 5 | fold 3/3
+0:	learn: 0.3542161	test: 0.3643612	best: 0.3643612 (0)	total: 459ms	remaining: 15m 17s
+100:	learn: 0.4891185	test: 0.4512858	best: 0.4512858 (100)	total: 44.5s	remaining: 13m 56s
+200:	learn: 0.5494958	test: 0.4785104	best: 0.4785104 (200)	total: 1m 28s	remaining: 13m 8s
+300:	learn: 0.5839294	test: 0.4918228	best: 0.4918343 (299)	total: 2m 11s	remaining: 12m 23s
+400:	learn: 0.6056762	test: 0.4986378	best: 0.4986378 (400)	total: 2m 55s	remaining: 11m 39s
+500:	learn: 0.6230584	test: 0.5032746	best: 0.5032746 (500)	total: 3m 39s	remaining: 10m 57s
+600:	learn: 0.6382151	test: 0.5076402	best: 0.5076402 (600)	total: 4m 23s	remaining: 10m 13s
+700:	learn: 0.6517485	test: 0.5117840	best: 0.5117882 (699)	total: 5m 7s	remaining: 9m 30s
+800:	learn: 0.6647258	test: 0.5150934	best: 0.5150934 (800)	total: 5m 52s	remaining: 8m 47s
+900:	learn: 0.6759938	test: 0.5175140	best: 0.5175140 (900)	total: 6m 36s	remaining: 8m 3s
+1000:	learn: 0.6866401	test: 0.5187981	best: 0.5187981 (1000)	total: 7m 20s	remaining: 7m 19s
+1100:	learn: 0.6978517	test: 0.5214606	best: 0.5214606 (1100)	total: 8m 4s	remaining: 6m 35s
+1200:	learn: 0.7074256	test: 0.5228525	best: 0.5230350 (1198)	total: 8m 48s	remaining: 5m 51s
+1300:	learn: 0.7165232	test: 0.5244751	best: 0.5246440 (1272)	total: 9m 32s	remaining: 5m 7s
+1400:	learn: 0.7244235	test: 0.5255091	best: 0.5257298 (1396)	total: 10m 16s	remaining: 4m 23s
+1500:	learn: 0.7324490	test: 0.5258971	best: 0.5262035 (1458)	total: 11m	remaining: 3m 39s
+1600:	learn: 0.7402748	test: 0.5269579	best: 0.5270180 (1597)	total: 11m 44s	remaining: 2m 55s
+1700:	learn: 0.7473623	test: 0.5279656	best: 0.5281928 (1688)	total: 12m 28s	remaining: 2m 11s
+1800:	learn: 0.7543941	test: 0.5286455	best: 0.5286657 (1799)	total: 13m 12s	remaining: 1m 27s
+1900:	learn: 0.7608617	test: 0.5298057	best: 0.5298057 (1900)	total: 13m 56s	remaining: 43.6s
+1999:	learn: 0.7672096	test: 0.5299783	best: 0.5300660 (1914)	total: 14m 40s	remaining: 0us
+
+bestTest = 0.5300660429
+bestIteration = 1914
+
+Fold 3 | AP max=0.530092 | arbres=2000 | 888.1s
+[I 2026-12-18 06:43:52,868] Trial 5 finished with value: 0.5179634448663436 and parameters: {'depth': 7, 'learning_rate': 0.01518747922672247, 'l2_leaf_reg': 0.3839629299804172, 'random_strength': 0.022654864504851786, 'bagging_temperature': 0.9121399684340719}. Best is trial 0 with value: 0.5353698800352644.
+CatBoost_Balanced: 6/20 essais réussis
+CatBoost_Balanced essai 6 {'depth': 7, 'learning_rate': 0.018187859051288217, 'l2_leaf_reg': 1.0677482709481354, 'random_strength': 0.15535445807588452, 'bagging_temperature': 0.09290082543999545}
+CatBoost_Balanced essai 6 | fold 1/3
+0:	learn: 0.2504177	test: 0.2945829	best: 0.2945829 (0)	total: 242ms	remaining: 8m 3s
+100:	learn: 0.4995848	test: 0.4494759	best: 0.4494759 (100)	total: 21.6s	remaining: 6m 45s
+200:	learn: 0.5873170	test: 0.4756586	best: 0.4756586 (200)	total: 43s	remaining: 6m 24s
+300:	learn: 0.6438080	test: 0.4846474	best: 0.4846474 (300)	total: 1m 4s	remaining: 6m 3s
+400:	learn: 0.6846211	test: 0.4884330	best: 0.4886933 (386)	total: 1m 25s	remaining: 5m 42s
+500:	learn: 0.7163100	test: 0.4914868	best: 0.4915584 (490)	total: 1m 47s	remaining: 5m 22s
+600:	learn: 0.7440080	test: 0.4930274	best: 0.4933718 (563)	total: 2m 9s	remaining: 5m 1s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.4933718148
+bestIteration = 563
+
+Fold 1 | AP max=0.493173 | arbres=664 | 145.9s
+CatBoost_Balanced essai 6 | fold 2/3
+0:	learn: 0.3052744	test: 0.4080618	best: 0.4080618 (0)	total: 354ms	remaining: 11m 48s
+100:	learn: 0.4979967	test: 0.4986513	best: 0.4986513 (100)	total: 34s	remaining: 10m 40s
+200:	learn: 0.5556228	test: 0.5178318	best: 0.5178318 (200)	total: 1m 6s	remaining: 9m 58s
+300:	learn: 0.5922544	test: 0.5271673	best: 0.5271673 (300)	total: 1m 38s	remaining: 9m 17s
+400:	learn: 0.6223865	test: 0.5362973	best: 0.5363374 (399)	total: 2m 11s	remaining: 8m 42s
+500:	learn: 0.6469311	test: 0.5412937	best: 0.5413258 (495)	total: 2m 44s	remaining: 8m 12s
+600:	learn: 0.6681376	test: 0.5451462	best: 0.5451462 (600)	total: 3m 16s	remaining: 7m 38s
+700:	learn: 0.6864096	test: 0.5480107	best: 0.5481139 (697)	total: 3m 49s	remaining: 7m 5s
+800:	learn: 0.7035412	test: 0.5506203	best: 0.5506203 (800)	total: 4m 22s	remaining: 6m 32s
+900:	learn: 0.7182387	test: 0.5523414	best: 0.5524690 (880)	total: 4m 54s	remaining: 5m 58s
+1000:	learn: 0.7326034	test: 0.5540954	best: 0.5540954 (1000)	total: 5m 27s	remaining: 5m 26s
+1100:	learn: 0.7474400	test: 0.5553707	best: 0.5556895 (1092)	total: 5m 59s	remaining: 4m 53s
+1200:	learn: 0.7613279	test: 0.5580081	best: 0.5580081 (1200)	total: 6m 32s	remaining: 4m 21s
+1300:	learn: 0.7738720	test: 0.5590886	best: 0.5595585 (1238)	total: 7m 4s	remaining: 3m 48s
+1400:	learn: 0.7852660	test: 0.5604213	best: 0.5604428 (1399)	total: 7m 37s	remaining: 3m 15s
+1500:	learn: 0.7949452	test: 0.5607858	best: 0.5607858 (1500)	total: 8m 9s	remaining: 2m 42s
+1600:	learn: 0.8059650	test: 0.5610823	best: 0.5613088 (1517)	total: 8m 42s	remaining: 2m 10s
+1700:	learn: 0.8148270	test: 0.5613047	best: 0.5614840 (1691)	total: 9m 15s	remaining: 1m 37s
+1800:	learn: 0.8240098	test: 0.5621412	best: 0.5621412 (1800)	total: 9m 47s	remaining: 1m 4s
+1900:	learn: 0.8324643	test: 0.5632061	best: 0.5632061 (1900)	total: 10m 20s	remaining: 32.3s
+1999:	learn: 0.8404274	test: 0.5634440	best: 0.5634687 (1997)	total: 10m 52s	remaining: 0us
+
+bestTest = 0.5634686692
+bestIteration = 1997
+
+Fold 2 | AP max=0.563478 | arbres=2000 | 660.1s
+CatBoost_Balanced essai 6 | fold 3/3
+0:	learn: 0.3207051	test: 0.3420204	best: 0.3420204 (0)	total: 433ms	remaining: 14m 24s
+100:	learn: 0.5013414	test: 0.4562978	best: 0.4562978 (100)	total: 44.5s	remaining: 13m 56s
+200:	learn: 0.5633855	test: 0.4831109	best: 0.4831109 (200)	total: 1m 27s	remaining: 13m 6s
+300:	learn: 0.5976917	test: 0.4979185	best: 0.4981226 (295)	total: 2m 10s	remaining: 12m 16s
+400:	learn: 0.6198907	test: 0.5061217	best: 0.5061217 (400)	total: 2m 55s	remaining: 11m 41s
+500:	learn: 0.6406581	test: 0.5131118	best: 0.5132674 (496)	total: 3m 40s	remaining: 11m 1s
+600:	learn: 0.6567728	test: 0.5166623	best: 0.5166623 (600)	total: 4m 25s	remaining: 10m 17s
+700:	learn: 0.6713906	test: 0.5194501	best: 0.5194501 (700)	total: 5m 10s	remaining: 9m 34s
+800:	learn: 0.6848843	test: 0.5221051	best: 0.5221472 (798)	total: 5m 54s	remaining: 8m 50s
+900:	learn: 0.6983305	test: 0.5255366	best: 0.5255536 (899)	total: 6m 38s	remaining: 8m 5s
+1000:	learn: 0.7106318	test: 0.5270204	best: 0.5272674 (979)	total: 7m 21s	remaining: 7m 21s
+1100:	learn: 0.7215509	test: 0.5290777	best: 0.5290777 (1100)	total: 8m 5s	remaining: 6m 36s
+1200:	learn: 0.7324072	test: 0.5305039	best: 0.5305089 (1190)	total: 8m 50s	remaining: 5m 52s
+1300:	learn: 0.7429330	test: 0.5313896	best: 0.5315427 (1287)	total: 9m 34s	remaining: 5m 8s
+1400:	learn: 0.7523810	test: 0.5327610	best: 0.5329720 (1387)	total: 10m 19s	remaining: 4m 24s
+1500:	learn: 0.7610550	test: 0.5333675	best: 0.5336230 (1468)	total: 11m 2s	remaining: 3m 40s
+1600:	learn: 0.7697375	test: 0.5345958	best: 0.5347715 (1582)	total: 11m 46s	remaining: 2m 56s
+1700:	learn: 0.7773565	test: 0.5350584	best: 0.5351011 (1699)	total: 12m 30s	remaining: 2m 11s
+1800:	learn: 0.7846509	test: 0.5357132	best: 0.5357253 (1797)	total: 13m 14s	remaining: 1m 27s
+1900:	learn: 0.7919326	test: 0.5362046	best: 0.5363136 (1869)	total: 13m 58s	remaining: 43.7s
+1999:	learn: 0.7983330	test: 0.5362254	best: 0.5364213 (1937)	total: 14m 41s	remaining: 0us
+
+bestTest = 0.5364212863
+bestIteration = 1937
+
+Fold 3 | AP max=0.536475 | arbres=2000 | 889.6s
+[I 2026-12-18 07:12:09,695] Trial 6 finished with value: 0.5194303434483333 and parameters: {'depth': 7, 'learning_rate': 0.018187859051288217, 'l2_leaf_reg': 1.0677482709481354, 'random_strength': 0.15535445807588452, 'bagging_temperature': 0.09290082543999545}. Best is trial 0 with value: 0.5353698800352644.
+CatBoost_Balanced: 7/20 essais réussis
+CatBoost_Balanced essai 7 {'depth': 7, 'learning_rate': 0.016666983286066417, 'l2_leaf_reg': 0.1349283426801325, 'random_strength': 3.235185145617431, 'bagging_temperature': 1.9312640661491187}
+CatBoost_Balanced essai 7 | fold 1/3
+0:	learn: 0.2178034	test: 0.2455174	best: 0.2455174 (0)	total: 151ms	remaining: 5m 1s
+100:	learn: 0.4279653	test: 0.4260889	best: 0.4261784 (98)	total: 20.1s	remaining: 6m 17s
+200:	learn: 0.4844931	test: 0.4403671	best: 0.4403671 (200)	total: 39.4s	remaining: 5m 52s
+300:	learn: 0.5171186	test: 0.4477291	best: 0.4477291 (300)	total: 58.5s	remaining: 5m 30s
+400:	learn: 0.5411403	test: 0.4513522	best: 0.4516548 (389)	total: 1m 17s	remaining: 5m 10s
+500:	learn: 0.5550081	test: 0.4527743	best: 0.4528314 (499)	total: 1m 36s	remaining: 4m 49s
+600:	learn: 0.5707302	test: 0.4549663	best: 0.4555652 (595)	total: 1m 55s	remaining: 4m 29s
+700:	learn: 0.5921359	test: 0.4587927	best: 0.4587927 (700)	total: 2m 15s	remaining: 4m 10s
+800:	learn: 0.6264307	test: 0.4689427	best: 0.4689427 (800)	total: 2m 36s	remaining: 3m 54s
+900:	learn: 0.6577294	test: 0.4754233	best: 0.4754703 (898)	total: 2m 58s	remaining: 3m 37s
+1000:	learn: 0.6856428	test: 0.4805365	best: 0.4809977 (993)	total: 3m 20s	remaining: 3m 19s
+1100:	learn: 0.7095122	test: 0.4841663	best: 0.4843022 (1098)	total: 3m 42s	remaining: 3m 1s
+1200:	learn: 0.7324030	test: 0.4862159	best: 0.4867057 (1179)	total: 4m 3s	remaining: 2m 42s
+1300:	learn: 0.7524575	test: 0.4879017	best: 0.4880288 (1295)	total: 4m 25s	remaining: 2m 22s
+1400:	learn: 0.7711094	test: 0.4875137	best: 0.4884240 (1303)	total: 4m 48s	remaining: 2m 3s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.4884240371
+bestIteration = 1303
+
+Fold 1 | AP max=0.488114 | arbres=1404 | 294.2s
+CatBoost_Balanced essai 7 | fold 2/3
+0:	learn: 0.2578220	test: 0.2958211	best: 0.2958211 (0)	total: 338ms	remaining: 11m 16s
+100:	learn: 0.4457225	test: 0.4709639	best: 0.4709639 (100)	total: 31.3s	remaining: 9m 48s
+200:	learn: 0.4912231	test: 0.4897201	best: 0.4899145 (197)	total: 1m 2s	remaining: 9m 21s
+300:	learn: 0.5173533	test: 0.5009538	best: 0.5009749 (299)	total: 1m 33s	remaining: 8m 49s
+400:	learn: 0.5326693	test: 0.5062511	best: 0.5062511 (400)	total: 2m 6s	remaining: 8m 24s
+500:	learn: 0.5490042	test: 0.5125654	best: 0.5125657 (499)	total: 2m 38s	remaining: 7m 53s
+600:	learn: 0.5602836	test: 0.5168593	best: 0.5169490 (596)	total: 3m 8s	remaining: 7m 19s
+700:	learn: 0.5751587	test: 0.5215088	best: 0.5216814 (698)	total: 3m 42s	remaining: 6m 51s
+800:	learn: 0.5970904	test: 0.5292438	best: 0.5292506 (799)	total: 4m 15s	remaining: 6m 23s
+900:	learn: 0.6183683	test: 0.5343332	best: 0.5346710 (894)	total: 4m 51s	remaining: 5m 55s
+1000:	learn: 0.6373472	test: 0.5390680	best: 0.5390680 (1000)	total: 5m 26s	remaining: 5m 25s
+1100:	learn: 0.6525962	test: 0.5411694	best: 0.5412037 (1094)	total: 6m 2s	remaining: 4m 55s
+1200:	learn: 0.6662498	test: 0.5437607	best: 0.5437607 (1200)	total: 6m 37s	remaining: 4m 24s
+1300:	learn: 0.6791886	test: 0.5451489	best: 0.5454213 (1295)	total: 7m 12s	remaining: 3m 52s
+1400:	learn: 0.6916051	test: 0.5467932	best: 0.5468154 (1393)	total: 7m 46s	remaining: 3m 19s
+1500:	learn: 0.7027907	test: 0.5480257	best: 0.5480257 (1500)	total: 8m 19s	remaining: 2m 46s
+1600:	learn: 0.7141258	test: 0.5483288	best: 0.5485147 (1577)	total: 8m 52s	remaining: 2m 12s
+1700:	learn: 0.7241302	test: 0.5492586	best: 0.5492586 (1700)	total: 9m 24s	remaining: 1m 39s
+1800:	learn: 0.7336789	test: 0.5496393	best: 0.5496393 (1800)	total: 9m 58s	remaining: 1m 6s
+1900:	learn: 0.7437572	test: 0.5508649	best: 0.5508669 (1899)	total: 10m 31s	remaining: 32.9s
+1999:	learn: 0.7521946	test: 0.5504550	best: 0.5508909 (1901)	total: 11m 3s	remaining: 0us
+
+bestTest = 0.550890912
+bestIteration = 1901
+
+Fold 2 | AP max=0.550901 | arbres=2000 | 671.0s
+CatBoost_Balanced essai 7 | fold 3/3
+0:	learn: 0.2638664	test: 0.3064225	best: 0.3064225 (0)	total: 430ms	remaining: 14m 19s
+100:	learn: 0.4791861	test: 0.4471642	best: 0.4471642 (100)	total: 43.9s	remaining: 13m 44s
+200:	learn: 0.5183604	test: 0.4665324	best: 0.4665324 (200)	total: 1m 25s	remaining: 12m 45s
+300:	learn: 0.5435925	test: 0.4788980	best: 0.4790388 (297)	total: 2m 6s	remaining: 11m 54s
+400:	learn: 0.5626680	test: 0.4873610	best: 0.4873610 (400)	total: 2m 48s	remaining: 11m 10s
+500:	learn: 0.5770922	test: 0.4942401	best: 0.4943524 (495)	total: 3m 28s	remaining: 10m 25s
+600:	learn: 0.5863016	test: 0.4969166	best: 0.4969166 (600)	total: 4m 9s	remaining: 9m 40s
+700:	learn: 0.5965000	test: 0.4997950	best: 0.4997989 (680)	total: 4m 51s	remaining: 8m 59s
+800:	learn: 0.6082746	test: 0.5037268	best: 0.5037268 (800)	total: 5m 33s	remaining: 8m 19s
+900:	learn: 0.6238153	test: 0.5089757	best: 0.5089757 (900)	total: 6m 17s	remaining: 7m 40s
+1000:	learn: 0.6374565	test: 0.5118012	best: 0.5118012 (1000)	total: 7m 1s	remaining: 7m
+1100:	learn: 0.6496456	test: 0.5151410	best: 0.5151410 (1100)	total: 7m 44s	remaining: 6m 19s
+1200:	learn: 0.6609546	test: 0.5184397	best: 0.5184397 (1200)	total: 8m 28s	remaining: 5m 38s
+1300:	learn: 0.6723808	test: 0.5203225	best: 0.5205798 (1292)	total: 9m 12s	remaining: 4m 56s
+1400:	learn: 0.6817055	test: 0.5222531	best: 0.5222590 (1392)	total: 9m 56s	remaining: 4m 14s
+1500:	learn: 0.6916146	test: 0.5239868	best: 0.5239964 (1499)	total: 10m 40s	remaining: 3m 33s
+1600:	learn: 0.7000481	test: 0.5257804	best: 0.5257804 (1600)	total: 11m 24s	remaining: 2m 50s
+1700:	learn: 0.7073204	test: 0.5283329	best: 0.5283329 (1700)	total: 12m 8s	remaining: 2m 8s
+1800:	learn: 0.7149508	test: 0.5300736	best: 0.5300929 (1795)	total: 12m 52s	remaining: 1m 25s
+1900:	learn: 0.7221167	test: 0.5307731	best: 0.5307731 (1900)	total: 13m 35s	remaining: 42.5s
+1999:	learn: 0.7296147	test: 0.5311022	best: 0.5313781 (1975)	total: 14m 19s	remaining: 0us
+
+bestTest = 0.5313781007
+bestIteration = 1975
+
+Fold 3 | AP max=0.531355 | arbres=2000 | 868.1s
+[I 2026-12-18 07:42:44,468] Trial 7 finished with value: 0.5188890668636558 and parameters: {'depth': 7, 'learning_rate': 0.016666983286066417, 'l2_leaf_reg': 0.1349283426801325, 'random_strength': 3.235185145617431, 'bagging_temperature': 1.9312640661491187}. Best is trial 0 with value: 0.5353698800352644.
+CatBoost_Balanced: 8/20 essais réussis
+CatBoost_Balanced essai 8 {'depth': 8, 'learning_rate': 0.0249064396938244, 'l2_leaf_reg': 0.1567993391672301, 'random_strength': 0.33959199243313637, 'bagging_temperature': 0.8803049874792026}
+CatBoost_Balanced essai 8 | fold 1/3
+0:	learn: 0.2921629	test: 0.3190809	best: 0.3190809 (0)	total: 319ms	remaining: 10m 37s
+100:	learn: 0.5997706	test: 0.4624233	best: 0.4629176 (97)	total: 27.3s	remaining: 8m 34s
+200:	learn: 0.6987398	test: 0.4762005	best: 0.4762448 (199)	total: 54.2s	remaining: 8m 4s
+300:	learn: 0.7556375	test: 0.4786240	best: 0.4796561 (285)	total: 1m 20s	remaining: 7m 32s
+400:	learn: 0.8017454	test: 0.4802349	best: 0.4802349 (400)	total: 1m 46s	remaining: 7m 4s
+500:	learn: 0.8434289	test: 0.4797343	best: 0.4808846 (472)	total: 2m 13s	remaining: 6m 38s
+600:	learn: 0.8807426	test: 0.4808551	best: 0.4815830 (579)	total: 2m 40s	remaining: 6m 12s
+700:	learn: 0.9095921	test: 0.4809883	best: 0.4818556 (636)	total: 3m 7s	remaining: 5m 46s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.4818555713
+bestIteration = 636
+
+Fold 1 | AP max=0.481725 | arbres=737 | 200.3s
+CatBoost_Balanced essai 8 | fold 2/3
+0:	learn: 0.3386094	test: 0.4014770	best: 0.4014770 (0)	total: 421ms	remaining: 14m 1s
+100:	learn: 0.5634434	test: 0.5064813	best: 0.5070771 (99)	total: 40.3s	remaining: 12m 37s
+200:	learn: 0.6310511	test: 0.5227971	best: 0.5227971 (200)	total: 1m 19s	remaining: 11m 48s
+300:	learn: 0.6755545	test: 0.5317174	best: 0.5317174 (300)	total: 1m 58s	remaining: 11m 9s
+400:	learn: 0.7119486	test: 0.5373932	best: 0.5373932 (400)	total: 2m 37s	remaining: 10m 29s
+500:	learn: 0.7436109	test: 0.5405258	best: 0.5405258 (500)	total: 3m 16s	remaining: 9m 49s
+600:	learn: 0.7734436	test: 0.5432090	best: 0.5437319 (587)	total: 3m 55s	remaining: 9m 8s
+700:	learn: 0.7977050	test: 0.5444043	best: 0.5450431 (686)	total: 4m 34s	remaining: 8m 28s
+800:	learn: 0.8193429	test: 0.5463706	best: 0.5463993 (797)	total: 5m 13s	remaining: 7m 48s
+900:	learn: 0.8394458	test: 0.5466894	best: 0.5470867 (897)	total: 5m 52s	remaining: 7m 9s
+1000:	learn: 0.8566567	test: 0.5477168	best: 0.5481865 (987)	total: 6m 31s	remaining: 6m 30s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.5481865239
+bestIteration = 987
+
+Fold 2 | AP max=0.548063 | arbres=1088 | 429.7s
+CatBoost_Balanced essai 8 | fold 3/3
+0:	learn: 0.3414264	test: 0.3501422	best: 0.3501422 (0)	total: 509ms	remaining: 16m 56s
+100:	learn: 0.5672190	test: 0.4811084	best: 0.4811084 (100)	total: 52.6s	remaining: 16m 28s
+200:	learn: 0.6258984	test: 0.5030262	best: 0.5030262 (200)	total: 1m 43s	remaining: 15m 24s
+300:	learn: 0.6604390	test: 0.5123511	best: 0.5123511 (300)	total: 2m 35s	remaining: 14m 37s
+400:	learn: 0.6895936	test: 0.5181543	best: 0.5182402 (398)	total: 3m 27s	remaining: 13m 46s
+500:	learn: 0.7167570	test: 0.5212012	best: 0.5215526 (495)	total: 4m 19s	remaining: 12m 57s
+600:	learn: 0.7401099	test: 0.5239706	best: 0.5242548 (592)	total: 5m 11s	remaining: 12m 5s
+700:	learn: 0.7628296	test: 0.5257894	best: 0.5258208 (699)	total: 6m 4s	remaining: 11m 14s
+800:	learn: 0.7807522	test: 0.5275862	best: 0.5281328 (792)	total: 6m 54s	remaining: 10m 20s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.5281328111
+bestIteration = 792
+
+Fold 3 | AP max=0.528054 | arbres=893 | 468.1s
+[I 2026-12-18 08:01:04,248] Trial 8 finished with value: 0.5170703580295182 and parameters: {'depth': 8, 'learning_rate': 0.0249064396938244, 'l2_leaf_reg': 0.1567993391672301, 'random_strength': 0.33959199243313637, 'bagging_temperature': 0.8803049874792026}. Best is trial 0 with value: 0.5353698800352644.
+CatBoost_Balanced: 9/20 essais réussis
+CatBoost_Balanced essai 9 {'depth': 4, 'learning_rate': 0.04407984038169244, 'l2_leaf_reg': 0.1171593739230706, 'random_strength': 2.3096644596472733, 'bagging_temperature': 0.5175599632000338}
+CatBoost_Balanced essai 9 | fold 1/3
+0:	learn: 0.1848900	test: 0.2275501	best: 0.2275501 (0)	total: 128ms	remaining: 4m 16s
+100:	learn: 0.3807487	test: 0.4034259	best: 0.4045703 (98)	total: 12.5s	remaining: 3m 54s
+200:	learn: 0.4433950	test: 0.4339509	best: 0.4341240 (199)	total: 25.5s	remaining: 3m 48s
+300:	learn: 0.4903091	test: 0.4535493	best: 0.4535493 (300)	total: 38.2s	remaining: 3m 35s
+400:	learn: 0.5371660	test: 0.4778483	best: 0.4780566 (398)	total: 51.1s	remaining: 3m 23s
+500:	learn: 0.5734295	test: 0.4869803	best: 0.4870900 (494)	total: 1m 4s	remaining: 3m 11s
+600:	learn: 0.6012217	test: 0.4916778	best: 0.4917902 (597)	total: 1m 17s	remaining: 2m 59s
+700:	learn: 0.6253560	test: 0.4929786	best: 0.4931537 (634)	total: 1m 30s	remaining: 2m 47s
+800:	learn: 0.6482068	test: 0.4939199	best: 0.4945739 (770)	total: 1m 43s	remaining: 2m 34s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.4945738598
+bestIteration = 770
+
+Fold 1 | AP max=0.494585 | arbres=871 | 116.1s
+CatBoost_Balanced essai 9 | fold 2/3
+0:	learn: 0.1993364	test: 0.3001794	best: 0.3001794 (0)	total: 184ms	remaining: 6m 7s
+100:	learn: 0.4355317	test: 0.4733331	best: 0.4733331 (100)	total: 18.8s	remaining: 5m 53s
+200:	learn: 0.4717514	test: 0.4878310	best: 0.4880339 (188)	total: 38s	remaining: 5m 39s
+300:	learn: 0.5012859	test: 0.5073453	best: 0.5073453 (300)	total: 56.7s	remaining: 5m 19s
+400:	learn: 0.5431059	test: 0.5271414	best: 0.5271414 (400)	total: 1m 16s	remaining: 5m 3s
+500:	learn: 0.5645146	test: 0.5337465	best: 0.5337465 (500)	total: 1m 35s	remaining: 4m 45s
+600:	learn: 0.5839992	test: 0.5402688	best: 0.5402688 (600)	total: 1m 54s	remaining: 4m 27s
+700:	learn: 0.5996016	test: 0.5429084	best: 0.5430270 (699)	total: 2m 14s	remaining: 4m 9s
+800:	learn: 0.6157580	test: 0.5454130	best: 0.5455109 (798)	total: 2m 34s	remaining: 3m 50s
+900:	learn: 0.6281763	test: 0.5467020	best: 0.5467840 (886)	total: 2m 54s	remaining: 3m 32s
+1000:	learn: 0.6387722	test: 0.5491077	best: 0.5491757 (997)	total: 3m 13s	remaining: 3m 13s
+1100:	learn: 0.6505336	test: 0.5510783	best: 0.5512015 (1097)	total: 3m 33s	remaining: 2m 54s
+1200:	learn: 0.6594416	test: 0.5528548	best: 0.5531813 (1181)	total: 3m 52s	remaining: 2m 34s
+1300:	learn: 0.6692717	test: 0.5536693	best: 0.5536693 (1300)	total: 4m 12s	remaining: 2m 15s
+1400:	learn: 0.6775073	test: 0.5545498	best: 0.5545698 (1398)	total: 4m 31s	remaining: 1m 56s
+1500:	learn: 0.6852553	test: 0.5555873	best: 0.5555873 (1500)	total: 4m 51s	remaining: 1m 36s
+1600:	learn: 0.6923285	test: 0.5562978	best: 0.5564176 (1597)	total: 5m 10s	remaining: 1m 17s
+1700:	learn: 0.7002211	test: 0.5583878	best: 0.5584123 (1699)	total: 5m 29s	remaining: 58s
+1800:	learn: 0.7082921	test: 0.5581688	best: 0.5586043 (1715)	total: 5m 49s	remaining: 38.6s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.5586043256
+bestIteration = 1715
+
+Fold 2 | AP max=0.558575 | arbres=1816 | 358.7s
+CatBoost_Balanced essai 9 | fold 3/3
+0:	learn: 0.2511923	test: 0.3114771	best: 0.3114771 (0)	total: 251ms	remaining: 8m 22s
+100:	learn: 0.4614267	test: 0.4372734	best: 0.4372734 (100)	total: 26.4s	remaining: 8m 15s
+200:	learn: 0.5099090	test: 0.4635861	best: 0.4635861 (200)	total: 52.3s	remaining: 7m 47s
+300:	learn: 0.5355667	test: 0.4792503	best: 0.4792503 (300)	total: 1m 18s	remaining: 7m 24s
+400:	learn: 0.5648882	test: 0.4932625	best: 0.4934994 (398)	total: 1m 45s	remaining: 7m
+500:	learn: 0.5839959	test: 0.5005770	best: 0.5005770 (500)	total: 2m 11s	remaining: 6m 34s
+600:	learn: 0.6003551	test: 0.5053450	best: 0.5054059 (599)	total: 2m 38s	remaining: 6m 9s
+700:	learn: 0.6125404	test: 0.5077364	best: 0.5078322 (693)	total: 3m 5s	remaining: 5m 43s
+800:	learn: 0.6236534	test: 0.5106560	best: 0.5106560 (800)	total: 3m 32s	remaining: 5m 17s
+900:	learn: 0.6337363	test: 0.5114504	best: 0.5126033 (877)	total: 3m 59s	remaining: 4m 52s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.5126032538
+bestIteration = 877
+
+Fold 3 | AP max=0.512552 | arbres=978 | 265.0s
+[I 2026-12-18 08:13:25,964] Trial 9 finished with value: 0.5170956972511679 and parameters: {'depth': 4, 'learning_rate': 0.04407984038169244, 'l2_leaf_reg': 0.1171593739230706, 'random_strength': 2.3096644596472733, 'bagging_temperature': 0.5175599632000338}. Best is trial 0 with value: 0.5353698800352644.
+CatBoost_Balanced: 10/20 essais réussis
+CatBoost_Balanced essai 10 {'depth': 8, 'learning_rate': 0.021415650442454307, 'l2_leaf_reg': 2.4688661770078175, 'random_strength': 3.294690785404009, 'bagging_temperature': 1.267352866808841}
+CatBoost_Balanced essai 10 | fold 1/3
+0:	learn: 0.2210824	test: 0.2464337	best: 0.2464337 (0)	total: 180ms	remaining: 5m 59s
+100:	learn: 0.4271253	test: 0.4136650	best: 0.4136650 (100)	total: 24.4s	remaining: 7m 39s
+200:	learn: 0.4844640	test: 0.4381247	best: 0.4381247 (200)	total: 46s	remaining: 6m 51s
+300:	learn: 0.5151546	test: 0.4503104	best: 0.4503104 (300)	total: 1m 6s	remaining: 6m 13s
+400:	learn: 0.5362930	test: 0.4520124	best: 0.4523251 (356)	total: 1m 26s	remaining: 5m 46s
+500:	learn: 0.5511395	test: 0.4536947	best: 0.4537029 (498)	total: 1m 47s	remaining: 5m 21s
+600:	learn: 0.5976003	test: 0.4712897	best: 0.4712897 (600)	total: 2m 10s	remaining: 5m 4s
+700:	learn: 0.6708778	test: 0.4889164	best: 0.4889164 (700)	total: 2m 38s	remaining: 4m 53s
+800:	learn: 0.7222055	test: 0.4968958	best: 0.4968958 (800)	total: 3m 4s	remaining: 4m 36s
+900:	learn: 0.7607442	test: 0.5004199	best: 0.5004199 (900)	total: 3m 31s	remaining: 4m 17s
+1000:	learn: 0.7989081	test: 0.5008190	best: 0.5017930 (942)	total: 3m 57s	remaining: 3m 57s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.5017929961
+bestIteration = 942
+
+Fold 1 | AP max=0.501628 | arbres=1043 | 253.2s
+CatBoost_Balanced essai 10 | fold 2/3
+0:	learn: 0.2338271	test: 0.2980803	best: 0.2980803 (0)	total: 385ms	remaining: 12m 49s
+100:	learn: 0.4549406	test: 0.4692081	best: 0.4693984 (99)	total: 35.6s	remaining: 11m 9s
+200:	learn: 0.5020095	test: 0.4953695	best: 0.4953695 (200)	total: 1m 9s	remaining: 10m 19s
+300:	learn: 0.5262164	test: 0.5057074	best: 0.5057074 (300)	total: 1m 43s	remaining: 9m 44s
+400:	learn: 0.5415174	test: 0.5116095	best: 0.5116095 (400)	total: 2m 16s	remaining: 9m 5s
+500:	learn: 0.5539743	test: 0.5160968	best: 0.5160968 (500)	total: 2m 48s	remaining: 8m 25s
+600:	learn: 0.5764700	test: 0.5240593	best: 0.5240593 (600)	total: 3m 22s	remaining: 7m 51s
+700:	learn: 0.6256072	test: 0.5413038	best: 0.5413038 (700)	total: 4m 2s	remaining: 7m 29s
+800:	learn: 0.6625758	test: 0.5482490	best: 0.5482490 (800)	total: 4m 41s	remaining: 7m 1s
+900:	learn: 0.6910177	test: 0.5507428	best: 0.5507428 (900)	total: 5m 20s	remaining: 6m 31s
+1000:	learn: 0.7189004	test: 0.5550830	best: 0.5551328 (999)	total: 6m	remaining: 5m 59s
+1100:	learn: 0.7417273	test: 0.5562235	best: 0.5570568 (1097)	total: 6m 39s	remaining: 5m 26s
+1200:	learn: 0.7620773	test: 0.5575458	best: 0.5575610 (1199)	total: 7m 18s	remaining: 4m 51s
+1300:	learn: 0.7791043	test: 0.5589297	best: 0.5590491 (1295)	total: 7m 57s	remaining: 4m 16s
+1400:	learn: 0.7936802	test: 0.5610568	best: 0.5610568 (1400)	total: 8m 37s	remaining: 3m 41s
+1500:	learn: 0.8093353	test: 0.5618921	best: 0.5620674 (1476)	total: 9m 17s	remaining: 3m 5s
+1600:	learn: 0.8241002	test: 0.5630786	best: 0.5631570 (1592)	total: 9m 56s	remaining: 2m 28s
+1700:	learn: 0.8374991	test: 0.5630409	best: 0.5632992 (1610)	total: 10m 35s	remaining: 1m 51s
+1800:	learn: 0.8490916	test: 0.5640014	best: 0.5643106 (1791)	total: 11m 14s	remaining: 1m 14s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.5643106368
+bestIteration = 1791
+
+Fold 2 | AP max=0.564197 | arbres=1892 | 717.1s
+CatBoost_Balanced essai 10 | fold 3/3
+0:	learn: 0.3005216	test: 0.3309042	best: 0.3309042 (0)	total: 551ms	remaining: 18m 21s
+100:	learn: 0.4942571	test: 0.4482631	best: 0.4482631 (100)	total: 49.1s	remaining: 15m 23s
+200:	learn: 0.5342486	test: 0.4684138	best: 0.4684138 (200)	total: 1m 33s	remaining: 13m 59s
+300:	learn: 0.5538009	test: 0.4799495	best: 0.4799495 (300)	total: 2m 17s	remaining: 12m 53s
+400:	learn: 0.5684358	test: 0.4873567	best: 0.4874480 (390)	total: 3m 1s	remaining: 12m 2s
+500:	learn: 0.5802573	test: 0.4912077	best: 0.4912077 (500)	total: 3m 43s	remaining: 11m 7s
+600:	learn: 0.5972627	test: 0.4992012	best: 0.4992358 (598)	total: 4m 27s	remaining: 10m 22s
+700:	learn: 0.6339523	test: 0.5116688	best: 0.5116688 (700)	total: 5m 19s	remaining: 9m 52s
+800:	learn: 0.6643000	test: 0.5214858	best: 0.5214858 (800)	total: 6m 13s	remaining: 9m 19s
+900:	learn: 0.6871507	test: 0.5267414	best: 0.5267414 (900)	total: 7m 6s	remaining: 8m 40s
+1000:	learn: 0.7068665	test: 0.5305021	best: 0.5305939 (995)	total: 7m 58s	remaining: 7m 57s
+1100:	learn: 0.7243261	test: 0.5328603	best: 0.5328603 (1100)	total: 8m 51s	remaining: 7m 13s
+1200:	learn: 0.7403155	test: 0.5341901	best: 0.5341901 (1200)	total: 9m 43s	remaining: 6m 28s
+1300:	learn: 0.7542637	test: 0.5357350	best: 0.5358143 (1299)	total: 10m 35s	remaining: 5m 41s
+1400:	learn: 0.7670521	test: 0.5366802	best: 0.5367095 (1398)	total: 11m 29s	remaining: 4m 54s
+1500:	learn: 0.7797290	test: 0.5366983	best: 0.5368190 (1406)	total: 12m 21s	remaining: 4m 6s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.5368189711
+bestIteration = 1406
+
+Fold 3 | AP max=0.536826 | arbres=1507 | 751.6s
+[I 2026-12-18 08:42:10,012] Trial 10 finished with value: 0.5295512469292291 and parameters: {'depth': 8, 'learning_rate': 0.021415650442454307, 'l2_leaf_reg': 2.4688661770078175, 'random_strength': 3.294690785404009, 'bagging_temperature': 1.267352866808841}. Best is trial 0 with value: 0.5353698800352644.
+CatBoost_Balanced: 11/20 essais réussis
+CatBoost_Balanced essai 11 {'depth': 7, 'learning_rate': 0.010234766137025219, 'l2_leaf_reg': 1.4137899396077567, 'random_strength': 0.6714894641009186, 'bagging_temperature': 0.7831146732797828}
+CatBoost_Balanced essai 11 | fold 1/3
+0:	learn: 0.2083137	test: 0.2418449	best: 0.2418449 (0)	total: 210ms	remaining: 6m 58s
+100:	learn: 0.4378389	test: 0.4304077	best: 0.4305830 (98)	total: 23s	remaining: 7m 12s
+200:	learn: 0.4942219	test: 0.4533179	best: 0.4533179 (200)	total: 45.2s	remaining: 6m 44s
+300:	learn: 0.5356521	test: 0.4634387	best: 0.4636018 (298)	total: 1m 7s	remaining: 6m 20s
+400:	learn: 0.5652332	test: 0.4732702	best: 0.4732702 (400)	total: 1m 28s	remaining: 5m 53s
+500:	learn: 0.5905389	test: 0.4794901	best: 0.4794901 (500)	total: 1m 50s	remaining: 5m 29s
+600:	learn: 0.6110744	test: 0.4838487	best: 0.4838487 (600)	total: 2m 11s	remaining: 5m 5s
+700:	learn: 0.6286793	test: 0.4864912	best: 0.4865276 (699)	total: 2m 32s	remaining: 4m 43s
+800:	learn: 0.6438006	test: 0.4878733	best: 0.4878733 (800)	total: 2m 53s	remaining: 4m 19s
+900:	learn: 0.6562640	test: 0.4907944	best: 0.4907944 (900)	total: 3m 15s	remaining: 3m 58s
+1000:	learn: 0.6716140	test: 0.4922525	best: 0.4922525 (1000)	total: 3m 36s	remaining: 3m 36s
+1100:	learn: 0.6848986	test: 0.4938292	best: 0.4940116 (1088)	total: 3m 57s	remaining: 3m 14s
+1200:	learn: 0.6993409	test: 0.4960624	best: 0.4960709 (1198)	total: 4m 20s	remaining: 2m 53s
+1300:	learn: 0.7142677	test: 0.4978754	best: 0.4981379 (1286)	total: 4m 42s	remaining: 2m 31s
+1400:	learn: 0.7296690	test: 0.5000292	best: 0.5001466 (1396)	total: 5m 4s	remaining: 2m 10s
+1500:	learn: 0.7441966	test: 0.5022414	best: 0.5022913 (1497)	total: 5m 27s	remaining: 1m 48s
+1600:	learn: 0.7576464	test: 0.5033571	best: 0.5033571 (1600)	total: 5m 50s	remaining: 1m 27s
+1700:	learn: 0.7696802	test: 0.5039231	best: 0.5041212 (1676)	total: 6m 12s	remaining: 1m 5s
+1800:	learn: 0.7816942	test: 0.5035207	best: 0.5041375 (1711)	total: 6m 34s	remaining: 43.6s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.5041375137
+bestIteration = 1711
+
+Fold 1 | AP max=0.504137 | arbres=1812 | 403.2s
+CatBoost_Balanced essai 11 | fold 2/3
+0:	learn: 0.2833054	test: 0.3232518	best: 0.3232518 (0)	total: 307ms	remaining: 10m 14s
+100:	learn: 0.4380274	test: 0.4645173	best: 0.4650120 (98)	total: 33.7s	remaining: 10m 33s
+200:	learn: 0.4910466	test: 0.4902846	best: 0.4902846 (200)	total: 1m 6s	remaining: 9m 57s
+300:	learn: 0.5253928	test: 0.5057180	best: 0.5057180 (300)	total: 1m 38s	remaining: 9m 18s
+400:	learn: 0.5507674	test: 0.5163503	best: 0.5163503 (400)	total: 2m 11s	remaining: 8m 45s
+500:	learn: 0.5694859	test: 0.5222924	best: 0.5222924 (500)	total: 2m 43s	remaining: 8m 10s
+600:	learn: 0.5848757	test: 0.5279644	best: 0.5279644 (600)	total: 3m 16s	remaining: 7m 38s
+700:	learn: 0.5986941	test: 0.5319152	best: 0.5319152 (700)	total: 3m 48s	remaining: 7m 3s
+800:	learn: 0.6095082	test: 0.5355139	best: 0.5355139 (800)	total: 4m 19s	remaining: 6m 28s
+900:	learn: 0.6201997	test: 0.5383398	best: 0.5383398 (900)	total: 4m 52s	remaining: 5m 56s
+1000:	learn: 0.6310660	test: 0.5411155	best: 0.5411155 (1000)	total: 5m 24s	remaining: 5m 24s
+1100:	learn: 0.6410811	test: 0.5432684	best: 0.5434692 (1087)	total: 5m 57s	remaining: 4m 51s
+1200:	learn: 0.6516464	test: 0.5458843	best: 0.5458843 (1200)	total: 6m 31s	remaining: 4m 20s
+1300:	learn: 0.6623156	test: 0.5479535	best: 0.5479557 (1299)	total: 7m 4s	remaining: 3m 47s
+1400:	learn: 0.6721134	test: 0.5499718	best: 0.5500200 (1399)	total: 7m 37s	remaining: 3m 15s
+1500:	learn: 0.6818441	test: 0.5520788	best: 0.5520788 (1500)	total: 8m 10s	remaining: 2m 43s
+1600:	learn: 0.6910204	test: 0.5537985	best: 0.5538282 (1598)	total: 8m 44s	remaining: 2m 10s
+1700:	learn: 0.6993631	test: 0.5543033	best: 0.5543727 (1699)	total: 9m 17s	remaining: 1m 37s
+1800:	learn: 0.7078333	test: 0.5557056	best: 0.5557410 (1799)	total: 9m 50s	remaining: 1m 5s
+1900:	learn: 0.7153186	test: 0.5566421	best: 0.5566421 (1900)	total: 10m 23s	remaining: 32.5s
+1999:	learn: 0.7219338	test: 0.5577012	best: 0.5577096 (1977)	total: 10m 56s	remaining: 0us
+
+bestTest = 0.5577096465
+bestIteration = 1977
+
+Fold 2 | AP max=0.557738 | arbres=2000 | 663.5s
+CatBoost_Balanced essai 11 | fold 3/3
+0:	learn: 0.2902141	test: 0.3181474	best: 0.3181474 (0)	total: 454ms	remaining: 15m 8s
+100:	learn: 0.4534712	test: 0.4344008	best: 0.4344008 (100)	total: 44.6s	remaining: 13m 59s
+200:	learn: 0.5092003	test: 0.4610439	best: 0.4611176 (199)	total: 1m 28s	remaining: 13m 8s
+300:	learn: 0.5442739	test: 0.4757706	best: 0.4757706 (300)	total: 2m 12s	remaining: 12m 29s
+400:	learn: 0.5659533	test: 0.4862090	best: 0.4862090 (400)	total: 2m 55s	remaining: 11m 40s
+500:	learn: 0.5833057	test: 0.4938073	best: 0.4938073 (500)	total: 3m 38s	remaining: 10m 52s
+600:	learn: 0.5973350	test: 0.4993144	best: 0.4993150 (598)	total: 4m 21s	remaining: 10m 9s
+700:	learn: 0.6084092	test: 0.5031247	best: 0.5031267 (699)	total: 5m 4s	remaining: 9m 25s
+800:	learn: 0.6186921	test: 0.5072292	best: 0.5072292 (800)	total: 5m 49s	remaining: 8m 42s
+900:	learn: 0.6276563	test: 0.5105115	best: 0.5105115 (900)	total: 6m 32s	remaining: 7m 58s
+1000:	learn: 0.6361157	test: 0.5131148	best: 0.5131148 (1000)	total: 7m 16s	remaining: 7m 15s
+1100:	learn: 0.6442117	test: 0.5153795	best: 0.5154601 (1098)	total: 8m	remaining: 6m 32s
+1200:	learn: 0.6519893	test: 0.5174300	best: 0.5174300 (1200)	total: 8m 44s	remaining: 5m 49s
+1300:	learn: 0.6599732	test: 0.5199129	best: 0.5199129 (1300)	total: 9m 29s	remaining: 5m 6s
+1400:	learn: 0.6675572	test: 0.5222288	best: 0.5222288 (1400)	total: 10m 15s	remaining: 4m 22s
+1500:	learn: 0.6751065	test: 0.5242284	best: 0.5242284 (1500)	total: 10m 59s	remaining: 3m 39s
+1600:	learn: 0.6823844	test: 0.5255122	best: 0.5255175 (1599)	total: 11m 43s	remaining: 2m 55s
+1700:	learn: 0.6891562	test: 0.5262534	best: 0.5262534 (1700)	total: 12m 28s	remaining: 2m 11s
+1800:	learn: 0.6959619	test: 0.5276749	best: 0.5276749 (1800)	total: 13m 13s	remaining: 1m 27s
+1900:	learn: 0.7019172	test: 0.5285604	best: 0.5287346 (1885)	total: 13m 57s	remaining: 43.6s
+1999:	learn: 0.7079924	test: 0.5295480	best: 0.5295480 (1999)	total: 14m 41s	remaining: 0us
+
+bestTest = 0.5295480308
+bestIteration = 1999
+
+Fold 3 | AP max=0.529633 | arbres=2000 | 890.1s
+[I 2026-12-18 09:14:48,738] Trial 11 finished with value: 0.5291279406097711 and parameters: {'depth': 7, 'learning_rate': 0.010234766137025219, 'l2_leaf_reg': 1.4137899396077567, 'random_strength': 0.6714894641009186, 'bagging_temperature': 0.7831146732797828}. Best is trial 0 with value: 0.5353698800352644.
+CatBoost_Balanced: 12/20 essais réussis
+CatBoost_Balanced essai 12 {'depth': 8, 'learning_rate': 0.022096623454053128, 'l2_leaf_reg': 3.377195025597149, 'random_strength': 2.6058326599780455, 'bagging_temperature': 1.5150708104937773}
+CatBoost_Balanced essai 12 | fold 1/3
+0:	learn: 0.2385784	test: 0.2218176	best: 0.2218176 (0)	total: 306ms	remaining: 10m 11s
+100:	learn: 0.4587872	test: 0.4346571	best: 0.4350699 (99)	total: 25.3s	remaining: 7m 55s
+200:	learn: 0.5222591	test: 0.4546415	best: 0.4546415 (200)	total: 48.7s	remaining: 7m 15s
+300:	learn: 0.5527845	test: 0.4635170	best: 0.4636217 (296)	total: 1m 11s	remaining: 6m 41s
+400:	learn: 0.5774188	test: 0.4709592	best: 0.4709592 (400)	total: 1m 33s	remaining: 6m 12s
+500:	learn: 0.6019455	test: 0.4737573	best: 0.4739003 (498)	total: 1m 56s	remaining: 5m 48s
+600:	learn: 0.6543974	test: 0.4882855	best: 0.4884155 (599)	total: 2m 22s	remaining: 5m 32s
+700:	learn: 0.7070174	test: 0.4980107	best: 0.4982910 (697)	total: 2m 50s	remaining: 5m 16s
+800:	learn: 0.7489803	test: 0.5035161	best: 0.5039935 (790)	total: 3m 17s	remaining: 4m 55s
+900:	learn: 0.7854628	test: 0.5064371	best: 0.5065255 (891)	total: 3m 44s	remaining: 4m 34s
+1000:	learn: 0.8153070	test: 0.5067891	best: 0.5068591 (994)	total: 4m 12s	remaining: 4m 12s
+1100:	learn: 0.8417360	test: 0.5086542	best: 0.5094182 (1082)	total: 4m 44s	remaining: 3m 52s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.5094181905
+bestIteration = 1082
+
+Fold 1 | AP max=0.509360 | arbres=1183 | 313.6s
+CatBoost_Balanced essai 12 | fold 2/3
+0:	learn: 0.2669326	test: 0.3180547	best: 0.3180547 (0)	total: 432ms	remaining: 14m 22s
+100:	learn: 0.4831306	test: 0.4876880	best: 0.4876880 (100)	total: 40s	remaining: 12m 32s
+200:	learn: 0.5242118	test: 0.5070204	best: 0.5070204 (200)	total: 1m 18s	remaining: 11m 39s
+300:	learn: 0.5501357	test: 0.5162704	best: 0.5163411 (297)	total: 1m 53s	remaining: 10m 41s
+400:	learn: 0.5691354	test: 0.5235443	best: 0.5235443 (400)	total: 2m 29s	remaining: 9m 55s
+500:	learn: 0.5866718	test: 0.5298703	best: 0.5300952 (494)	total: 3m 6s	remaining: 9m 17s
+600:	learn: 0.6191910	test: 0.5403280	best: 0.5403280 (600)	total: 3m 47s	remaining: 8m 49s
+700:	learn: 0.6593043	test: 0.5509443	best: 0.5510110 (696)	total: 4m 31s	remaining: 8m 22s
+800:	learn: 0.6900842	test: 0.5574496	best: 0.5574879 (797)	total: 5m 13s	remaining: 7m 49s
+900:	learn: 0.7158288	test: 0.5597497	best: 0.5598974 (899)	total: 5m 52s	remaining: 7m 10s
+1000:	learn: 0.7352665	test: 0.5611183	best: 0.5611698 (958)	total: 6m 31s	remaining: 6m 31s
+1100:	learn: 0.7535879	test: 0.5630576	best: 0.5631185 (1099)	total: 7m 11s	remaining: 5m 52s
+1200:	learn: 0.7719120	test: 0.5641212	best: 0.5641651 (1199)	total: 7m 51s	remaining: 5m 13s
+1300:	learn: 0.7873888	test: 0.5652408	best: 0.5652408 (1300)	total: 8m 31s	remaining: 4m 34s
+1400:	learn: 0.8014866	test: 0.5662429	best: 0.5667607 (1368)	total: 9m 10s	remaining: 3m 55s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.566760677
+bestIteration = 1368
+
+Fold 2 | AP max=0.566754 | arbres=1469 | 583.1s
+CatBoost_Balanced essai 12 | fold 3/3
+0:	learn: 0.2700575	test: 0.3080924	best: 0.3080924 (0)	total: 507ms	remaining: 16m 53s
+100:	learn: 0.5125487	test: 0.4588277	best: 0.4588277 (100)	total: 50s	remaining: 15m 40s
+200:	learn: 0.5548006	test: 0.4793937	best: 0.4793937 (200)	total: 1m 38s	remaining: 14m 38s
+300:	learn: 0.5777780	test: 0.4890764	best: 0.4890764 (300)	total: 2m 23s	remaining: 13m 31s
+400:	learn: 0.5949586	test: 0.4974560	best: 0.4974560 (400)	total: 3m 10s	remaining: 12m 39s
+500:	learn: 0.6080787	test: 0.5035712	best: 0.5035955 (493)	total: 3m 57s	remaining: 11m 50s
+600:	learn: 0.6302132	test: 0.5119347	best: 0.5119347 (600)	total: 4m 48s	remaining: 11m 12s
+700:	learn: 0.6585524	test: 0.5204186	best: 0.5204186 (700)	total: 5m 42s	remaining: 10m 35s
+800:	learn: 0.6807314	test: 0.5258360	best: 0.5259551 (794)	total: 6m 35s	remaining: 9m 51s
+900:	learn: 0.7023423	test: 0.5295703	best: 0.5295703 (900)	total: 7m 28s	remaining: 9m 6s
+1000:	learn: 0.7188538	test: 0.5318559	best: 0.5318559 (1000)	total: 8m 20s	remaining: 8m 19s
+1100:	learn: 0.7331227	test: 0.5344755	best: 0.5345143 (1099)	total: 9m 14s	remaining: 7m 32s
+1200:	learn: 0.7462752	test: 0.5363928	best: 0.5364881 (1195)	total: 10m 6s	remaining: 6m 43s
+1300:	learn: 0.7585553	test: 0.5377341	best: 0.5377341 (1300)	total: 10m 59s	remaining: 5m 54s
+1400:	learn: 0.7707700	test: 0.5380933	best: 0.5384241 (1385)	total: 11m 51s	remaining: 5m 4s
+1500:	learn: 0.7812284	test: 0.5380198	best: 0.5384888 (1447)	total: 12m 43s	remaining: 4m 13s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.5384888123
+bestIteration = 1447
+
+Fold 3 | AP max=0.538519 | arbres=1548 | 796.4s
+[I 2026-12-18 09:43:03,857] Trial 12 finished with value: 0.5361235189150155 and parameters: {'depth': 8, 'learning_rate': 0.022096623454053128, 'l2_leaf_reg': 3.377195025597149, 'random_strength': 2.6058326599780455, 'bagging_temperature': 1.5150708104937773}. Best is trial 12 with value: 0.5361235189150155.
+CatBoost_Balanced: 13/20 essais réussis
+CatBoost_Balanced essai 13 {'depth': 8, 'learning_rate': 0.05177318504744759, 'l2_leaf_reg': 1.205378430872598, 'random_strength': 4.205236482185981, 'bagging_temperature': 1.2936732760347447}
+CatBoost_Balanced essai 13 | fold 1/3
+0:	learn: 0.1707522	test: 0.2036036	best: 0.2036036 (0)	total: 201ms	remaining: 6m 42s
+100:	learn: 0.4778234	test: 0.4331764	best: 0.4339498 (89)	total: 22.8s	remaining: 7m 9s
+200:	learn: 0.5344011	test: 0.4439991	best: 0.4439991 (200)	total: 43.1s	remaining: 6m 25s
+300:	learn: 0.6747014	test: 0.4760105	best: 0.4767013 (299)	total: 1m 8s	remaining: 6m 28s
+400:	learn: 0.7865412	test: 0.4828853	best: 0.4839759 (381)	total: 1m 35s	remaining: 6m 22s
+500:	learn: 0.8606845	test: 0.4847313	best: 0.4849492 (498)	total: 2m 3s	remaining: 6m 8s
+600:	learn: 0.9108824	test: 0.4864582	best: 0.4864582 (600)	total: 2m 31s	remaining: 5m 51s
+700:	learn: 0.9474360	test: 0.4875286	best: 0.4882799 (612)	total: 2m 58s	remaining: 5m 30s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.4882798627
+bestIteration = 612
+
+Fold 1 | AP max=0.488042 | arbres=713 | 184.8s
+CatBoost_Balanced essai 13 | fold 2/3
+0:	learn: 0.2069614	test: 0.2597674	best: 0.2597674 (0)	total: 402ms	remaining: 13m 23s
+100:	learn: 0.4836503	test: 0.4767873	best: 0.4767873 (100)	total: 33.8s	remaining: 10m 36s
+200:	learn: 0.5263976	test: 0.5000485	best: 0.5000485 (200)	total: 1m 5s	remaining: 9m 50s
+300:	learn: 0.6208475	test: 0.5367907	best: 0.5367907 (300)	total: 1m 41s	remaining: 9m 33s
+400:	learn: 0.6949165	test: 0.5496672	best: 0.5496672 (400)	total: 2m 21s	remaining: 9m 25s
+500:	learn: 0.7524449	test: 0.5531987	best: 0.5533021 (499)	total: 3m 1s	remaining: 9m 2s
+600:	learn: 0.7955983	test: 0.5565580	best: 0.5565580 (600)	total: 3m 40s	remaining: 8m 33s
+700:	learn: 0.8314619	test: 0.5551354	best: 0.5573015 (618)	total: 4m 19s	remaining: 8m 1s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.5573015481
+bestIteration = 618
+
+Fold 2 | AP max=0.557250 | arbres=719 | 270.7s
+CatBoost_Balanced essai 13 | fold 3/3
+0:	learn: 0.2933814	test: 0.3229060	best: 0.3229060 (0)	total: 507ms	remaining: 16m 53s
+100:	learn: 0.5302479	test: 0.4639273	best: 0.4639273 (100)	total: 46.8s	remaining: 14m 39s
+200:	learn: 0.5630207	test: 0.4770731	best: 0.4770731 (200)	total: 1m 30s	remaining: 13m 28s
+300:	learn: 0.6264950	test: 0.5041477	best: 0.5041477 (300)	total: 2m 17s	remaining: 12m 55s
+400:	learn: 0.6945293	test: 0.5234271	best: 0.5234271 (400)	total: 3m 11s	remaining: 12m 44s
+500:	learn: 0.7354265	test: 0.5289631	best: 0.5289631 (500)	total: 4m 7s	remaining: 12m 21s
+600:	learn: 0.7677847	test: 0.5319285	best: 0.5319512 (566)	total: 5m 6s	remaining: 11m 53s
+700:	learn: 0.7973228	test: 0.5336393	best: 0.5341899 (642)	total: 5m 57s	remaining: 11m 2s
+800:	learn: 0.8227639	test: 0.5341471	best: 0.5361415 (741)	total: 6m 49s	remaining: 10m 12s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.5361414604
+bestIteration = 741
+
+Fold 3 | AP max=0.535990 | arbres=842 | 435.9s
+[I 2026-12-18 09:57:56,696] Trial 13 finished with value: 0.5263353615195926 and parameters: {'depth': 8, 'learning_rate': 0.05177318504744759, 'l2_leaf_reg': 1.205378430872598, 'random_strength': 4.205236482185981, 'bagging_temperature': 1.2936732760347447}. Best is trial 12 with value: 0.5361235189150155.
+CatBoost_Balanced: 14/20 essais réussis
+CatBoost_Balanced essai 14 {'depth': 6, 'learning_rate': 0.02197140726348311, 'l2_leaf_reg': 1.2687834123720394, 'random_strength': 2.5444348720016516, 'bagging_temperature': 1.5447127095716062}
+CatBoost_Balanced essai 14 | fold 1/3
+0:	learn: 0.2169158	test: 0.2430294	best: 0.2430294 (0)	total: 171ms	remaining: 5m 42s
+100:	learn: 0.4022466	test: 0.4233134	best: 0.4233134 (100)	total: 18.4s	remaining: 5m 45s
+200:	learn: 0.4612371	test: 0.4448832	best: 0.4448832 (200)	total: 35.4s	remaining: 5m 16s
+300:	learn: 0.4949126	test: 0.4530813	best: 0.4535603 (297)	total: 53.1s	remaining: 4m 59s
+400:	learn: 0.5180099	test: 0.4576028	best: 0.4578183 (395)	total: 1m 10s	remaining: 4m 39s
+500:	learn: 0.5403851	test: 0.4654690	best: 0.4654965 (499)	total: 1m 28s	remaining: 4m 23s
+600:	learn: 0.5738600	test: 0.4786277	best: 0.4786277 (600)	total: 1m 46s	remaining: 4m 8s
+700:	learn: 0.6052429	test: 0.4874286	best: 0.4875623 (699)	total: 2m 5s	remaining: 3m 53s
+800:	learn: 0.6267809	test: 0.4923185	best: 0.4923185 (800)	total: 2m 24s	remaining: 3m 36s
+900:	learn: 0.6480043	test: 0.4956986	best: 0.4958627 (882)	total: 2m 43s	remaining: 3m 19s
+1000:	learn: 0.6689182	test: 0.4977529	best: 0.4977529 (1000)	total: 3m 2s	remaining: 3m 2s
+1100:	learn: 0.6868385	test: 0.4985206	best: 0.4986985 (1092)	total: 3m 20s	remaining: 2m 44s
+1200:	learn: 0.7025809	test: 0.5009442	best: 0.5009442 (1200)	total: 3m 39s	remaining: 2m 26s
+1300:	learn: 0.7173308	test: 0.5023779	best: 0.5023794 (1297)	total: 3m 58s	remaining: 2m 8s
+1400:	learn: 0.7327854	test: 0.5041756	best: 0.5042588 (1387)	total: 4m 16s	remaining: 1m 49s
+1500:	learn: 0.7464121	test: 0.5052247	best: 0.5052247 (1500)	total: 4m 35s	remaining: 1m 31s
+1600:	learn: 0.7591285	test: 0.5059623	best: 0.5061826 (1565)	total: 4m 54s	remaining: 1m 13s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.5061825644
+bestIteration = 1565
+
+Fold 1 | AP max=0.506158 | arbres=1666 | 312.2s
+CatBoost_Balanced essai 14 | fold 2/3
+0:	learn: 0.2574306	test: 0.3170953	best: 0.3170953 (0)	total: 274ms	remaining: 9m 8s
+100:	learn: 0.4371682	test: 0.4666777	best: 0.4666777 (100)	total: 27.3s	remaining: 8m 32s
+200:	learn: 0.4783393	test: 0.4903235	best: 0.4903235 (200)	total: 53.7s	remaining: 8m
+300:	learn: 0.5057789	test: 0.5047165	best: 0.5047870 (298)	total: 1m 20s	remaining: 7m 35s
+400:	learn: 0.5205195	test: 0.5094598	best: 0.5096709 (396)	total: 1m 46s	remaining: 7m 3s
+500:	learn: 0.5360926	test: 0.5145150	best: 0.5145150 (500)	total: 2m 13s	remaining: 6m 38s
+600:	learn: 0.5550256	test: 0.5222122	best: 0.5222122 (600)	total: 2m 40s	remaining: 6m 13s
+700:	learn: 0.5782292	test: 0.5313099	best: 0.5313099 (700)	total: 3m 9s	remaining: 5m 50s
+800:	learn: 0.5973933	test: 0.5354272	best: 0.5354510 (797)	total: 3m 37s	remaining: 5m 25s
+900:	learn: 0.6109595	test: 0.5385588	best: 0.5385855 (898)	total: 4m 7s	remaining: 5m 1s
+1000:	learn: 0.6233724	test: 0.5430659	best: 0.5430659 (1000)	total: 4m 35s	remaining: 4m 35s
+1100:	learn: 0.6360285	test: 0.5460676	best: 0.5460676 (1100)	total: 5m 4s	remaining: 4m 8s
+1200:	learn: 0.6465681	test: 0.5485475	best: 0.5485666 (1196)	total: 5m 32s	remaining: 3m 41s
+1300:	learn: 0.6556167	test: 0.5494450	best: 0.5495833 (1288)	total: 6m 1s	remaining: 3m 14s
+1400:	learn: 0.6656337	test: 0.5513812	best: 0.5513812 (1400)	total: 6m 29s	remaining: 2m 46s
+1500:	learn: 0.6747305	test: 0.5520155	best: 0.5522845 (1484)	total: 6m 57s	remaining: 2m 18s
+1600:	learn: 0.6840622	test: 0.5528434	best: 0.5531823 (1578)	total: 7m 26s	remaining: 1m 51s
+1700:	learn: 0.6926241	test: 0.5534009	best: 0.5536015 (1640)	total: 7m 54s	remaining: 1m 23s
+1800:	learn: 0.7003577	test: 0.5544861	best: 0.5545134 (1799)	total: 8m 22s	remaining: 55.5s
+1900:	learn: 0.7078786	test: 0.5550622	best: 0.5552891 (1879)	total: 8m 50s	remaining: 27.7s
+1999:	learn: 0.7154186	test: 0.5564443	best: 0.5565123 (1994)	total: 9m 19s	remaining: 0us
+
+bestTest = 0.556512317
+bestIteration = 1994
+
+Fold 2 | AP max=0.556479 | arbres=2000 | 566.7s
+CatBoost_Balanced essai 14 | fold 3/3
+0:	learn: 0.2606913	test: 0.3111747	best: 0.3111747 (0)	total: 363ms	remaining: 12m 6s
+100:	learn: 0.4735799	test: 0.4414512	best: 0.4414512 (100)	total: 37.7s	remaining: 11m 49s
+200:	learn: 0.5177109	test: 0.4639659	best: 0.4639659 (200)	total: 1m 13s	remaining: 10m 59s
+300:	learn: 0.5389540	test: 0.4761038	best: 0.4761038 (300)	total: 1m 49s	remaining: 10m 19s
+400:	learn: 0.5535400	test: 0.4849403	best: 0.4849403 (400)	total: 2m 24s	remaining: 9m 36s
+500:	learn: 0.5650852	test: 0.4895983	best: 0.4897445 (492)	total: 3m	remaining: 8m 59s
+600:	learn: 0.5803419	test: 0.4966879	best: 0.4966879 (600)	total: 3m 36s	remaining: 8m 24s
+700:	learn: 0.5974957	test: 0.5037102	best: 0.5037102 (700)	total: 4m 14s	remaining: 7m 51s
+800:	learn: 0.6117533	test: 0.5086062	best: 0.5086062 (800)	total: 4m 52s	remaining: 7m 17s
+900:	learn: 0.6225161	test: 0.5114989	best: 0.5114989 (900)	total: 5m 30s	remaining: 6m 43s
+1000:	learn: 0.6330438	test: 0.5148039	best: 0.5148154 (997)	total: 6m 8s	remaining: 6m 7s
+1100:	learn: 0.6422462	test: 0.5172792	best: 0.5172792 (1100)	total: 6m 47s	remaining: 5m 32s
+1200:	learn: 0.6505686	test: 0.5188176	best: 0.5188176 (1200)	total: 7m 25s	remaining: 4m 56s
+1300:	learn: 0.6586430	test: 0.5214701	best: 0.5216476 (1294)	total: 8m 4s	remaining: 4m 20s
+1400:	learn: 0.6661218	test: 0.5231181	best: 0.5232088 (1398)	total: 8m 42s	remaining: 3m 43s
+1500:	learn: 0.6739920	test: 0.5244224	best: 0.5244541 (1497)	total: 9m 19s	remaining: 3m 6s
+1600:	learn: 0.6803228	test: 0.5255265	best: 0.5255953 (1586)	total: 9m 57s	remaining: 2m 28s
+1700:	learn: 0.6857821	test: 0.5267766	best: 0.5269236 (1696)	total: 10m 34s	remaining: 1m 51s
+1800:	learn: 0.6918863	test: 0.5288324	best: 0.5288324 (1800)	total: 11m 12s	remaining: 1m 14s
+1900:	learn: 0.6981099	test: 0.5294184	best: 0.5294184 (1900)	total: 11m 50s	remaining: 37s
+1999:	learn: 0.7036906	test: 0.5304165	best: 0.5305726 (1995)	total: 12m 27s	remaining: 0us
+
+bestTest = 0.5305725999
+bestIteration = 1995
+
+Fold 3 | AP max=0.530500 | arbres=2000 | 756.1s
+[I 2026-12-18 10:25:13,525] Trial 14 finished with value: 0.5285713608389068 and parameters: {'depth': 6, 'learning_rate': 0.02197140726348311, 'l2_leaf_reg': 1.2687834123720394, 'random_strength': 2.5444348720016516, 'bagging_temperature': 1.5447127095716062}. Best is trial 12 with value: 0.5361235189150155.
+CatBoost_Balanced: 15/20 essais réussis
+CatBoost_Balanced essai 15 {'depth': 8, 'learning_rate': 0.03884209797222126, 'l2_leaf_reg': 1.938672742575161, 'random_strength': 0.237424066378996, 'bagging_temperature': 1.4338273682250997}
+CatBoost_Balanced essai 15 | fold 1/3
+0:	learn: 0.2769929	test: 0.3104941	best: 0.3104941 (0)	total: 260ms	remaining: 8m 40s
+100:	learn: 0.6233213	test: 0.4668065	best: 0.4668065 (100)	total: 27.8s	remaining: 8m 42s
+200:	learn: 0.7188455	test: 0.4757588	best: 0.4757682 (199)	total: 54.7s	remaining: 8m 9s
+300:	learn: 0.7873432	test: 0.4823040	best: 0.4827539 (294)	total: 1m 21s	remaining: 7m 39s
+400:	learn: 0.8380171	test: 0.4833559	best: 0.4841573 (395)	total: 1m 48s	remaining: 7m 12s
+500:	learn: 0.8798137	test: 0.4848157	best: 0.4855012 (497)	total: 2m 15s	remaining: 6m 44s
+600:	learn: 0.9131989	test: 0.4847670	best: 0.4856085 (581)	total: 2m 42s	remaining: 6m 19s
+700:	learn: 0.9365330	test: 0.4860201	best: 0.4869519 (686)	total: 3m 10s	remaining: 5m 52s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.486951866
+bestIteration = 686
+
+Fold 1 | AP max=0.486739 | arbres=787 | 216.5s
+CatBoost_Balanced essai 15 | fold 2/3
+0:	learn: 0.3394329	test: 0.3984630	best: 0.3984630 (0)	total: 378ms	remaining: 12m 36s
+100:	learn: 0.5945272	test: 0.5161651	best: 0.5161651 (100)	total: 40.8s	remaining: 12m 46s
+200:	learn: 0.6599722	test: 0.5315796	best: 0.5316201 (198)	total: 1m 20s	remaining: 11m 59s
+300:	learn: 0.7064318	test: 0.5368509	best: 0.5382666 (292)	total: 2m	remaining: 11m 20s
+400:	learn: 0.7449793	test: 0.5401738	best: 0.5404777 (386)	total: 2m 39s	remaining: 10m 37s
+500:	learn: 0.7746257	test: 0.5415305	best: 0.5416002 (463)	total: 3m 18s	remaining: 9m 54s
+600:	learn: 0.8007914	test: 0.5429298	best: 0.5431872 (591)	total: 3m 59s	remaining: 9m 16s
+700:	learn: 0.8257168	test: 0.5434457	best: 0.5437236 (664)	total: 4m 39s	remaining: 8m 37s
+800:	learn: 0.8451289	test: 0.5427400	best: 0.5442491 (713)	total: 5m 18s	remaining: 7m 56s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.5442491446
+bestIteration = 713
+
+Fold 2 | AP max=0.544171 | arbres=814 | 327.6s
+CatBoost_Balanced essai 15 | fold 3/3
+0:	learn: 0.3413659	test: 0.3496173	best: 0.3496173 (0)	total: 565ms	remaining: 18m 48s
+100:	learn: 0.5943412	test: 0.4943360	best: 0.4943360 (100)	total: 51.7s	remaining: 16m 11s
+200:	learn: 0.6517676	test: 0.5115897	best: 0.5115897 (200)	total: 1m 43s	remaining: 15m 25s
+300:	learn: 0.6895658	test: 0.5211464	best: 0.5211464 (300)	total: 2m 35s	remaining: 14m 37s
+400:	learn: 0.7189977	test: 0.5237065	best: 0.5237065 (400)	total: 3m 27s	remaining: 13m 49s
+500:	learn: 0.7443260	test: 0.5260190	best: 0.5265878 (473)	total: 4m 19s	remaining: 12m 56s
+600:	learn: 0.7664417	test: 0.5277933	best: 0.5278393 (599)	total: 5m 12s	remaining: 12m 6s
+700:	learn: 0.7865454	test: 0.5302316	best: 0.5304927 (694)	total: 6m 4s	remaining: 11m 16s
+800:	learn: 0.8040383	test: 0.5317178	best: 0.5317178 (800)	total: 6m 56s	remaining: 10m 23s
+900:	learn: 0.8200763	test: 0.5316875	best: 0.5319611 (823)	total: 7m 48s	remaining: 9m 31s
+1000:	learn: 0.8347687	test: 0.5323101	best: 0.5324920 (995)	total: 8m 40s	remaining: 8m 39s
+1100:	learn: 0.8482193	test: 0.5313852	best: 0.5327711 (1037)	total: 9m 33s	remaining: 7m 48s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.5327711097
+bestIteration = 1037
+
+Fold 3 | AP max=0.532737 | arbres=1138 | 597.5s
+[I 2026-12-18 10:44:16,985] Trial 15 finished with value: 0.5202432826226144 and parameters: {'depth': 8, 'learning_rate': 0.03884209797222126, 'l2_leaf_reg': 1.938672742575161, 'random_strength': 0.237424066378996, 'bagging_temperature': 1.4338273682250997}. Best is trial 12 with value: 0.5361235189150155.
+CatBoost_Balanced: 16/20 essais réussis
+CatBoost_Balanced essai 16 {'depth': 7, 'learning_rate': 0.030073535046290394, 'l2_leaf_reg': 7.48448645487245, 'random_strength': 0.892284216158497, 'bagging_temperature': 0.825793401061247}
+CatBoost_Balanced essai 16 | fold 1/3
+0:	learn: 0.2108000	test: 0.2488399	best: 0.2488399 (0)	total: 202ms	remaining: 6m 43s
+100:	learn: 0.5162177	test: 0.4645293	best: 0.4645842 (99)	total: 22.9s	remaining: 7m 11s
+200:	learn: 0.5753627	test: 0.4785764	best: 0.4785764 (200)	total: 44.4s	remaining: 6m 37s
+300:	learn: 0.6117118	test: 0.4842431	best: 0.4842431 (300)	total: 1m 5s	remaining: 6m 9s
+400:	learn: 0.6493135	test: 0.4894845	best: 0.4894845 (400)	total: 1m 27s	remaining: 5m 50s
+500:	learn: 0.6913363	test: 0.4974514	best: 0.4974514 (500)	total: 1m 50s	remaining: 5m 29s
+600:	learn: 0.7292244	test: 0.5002053	best: 0.5003011 (587)	total: 2m 12s	remaining: 5m 7s
+700:	learn: 0.7655858	test: 0.5025347	best: 0.5027916 (687)	total: 2m 35s	remaining: 4m 47s
+800:	learn: 0.7934899	test: 0.5034335	best: 0.5037709 (794)	total: 2m 58s	remaining: 4m 26s
+900:	learn: 0.8166908	test: 0.5039339	best: 0.5040473 (827)	total: 3m 20s	remaining: 4m 4s
+1000:	learn: 0.8398661	test: 0.5060684	best: 0.5061136 (999)	total: 3m 42s	remaining: 3m 42s
+1100:	learn: 0.8600409	test: 0.5073921	best: 0.5077298 (1059)	total: 4m 5s	remaining: 3m 20s
+1200:	learn: 0.8782619	test: 0.5072038	best: 0.5078496 (1166)	total: 4m 27s	remaining: 2m 57s
+1300:	learn: 0.8951662	test: 0.5084436	best: 0.5085023 (1288)	total: 4m 50s	remaining: 2m 35s
+1400:	learn: 0.9092308	test: 0.5092607	best: 0.5092607 (1400)	total: 5m 12s	remaining: 2m 13s
+1500:	learn: 0.9210724	test: 0.5096684	best: 0.5097229 (1499)	total: 5m 34s	remaining: 1m 51s
+1600:	learn: 0.9314247	test: 0.5098171	best: 0.5104793 (1585)	total: 5m 57s	remaining: 1m 28s
+1700:	learn: 0.9412979	test: 0.5102275	best: 0.5105831 (1662)	total: 6m 19s	remaining: 1m 6s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.5105830946
+bestIteration = 1662
+
+Fold 1 | AP max=0.510477 | arbres=1763 | 399.0s
+CatBoost_Balanced essai 16 | fold 2/3
+0:	learn: 0.2788907	test: 0.3166754	best: 0.3166754 (0)	total: 343ms	remaining: 11m 25s
+100:	learn: 0.5141931	test: 0.5099230	best: 0.5099230 (100)	total: 33.5s	remaining: 10m 29s
+200:	learn: 0.5657214	test: 0.5267972	best: 0.5267972 (200)	total: 1m 5s	remaining: 9m 41s
+300:	learn: 0.5952980	test: 0.5371658	best: 0.5371658 (300)	total: 1m 36s	remaining: 9m 3s
+400:	learn: 0.6229105	test: 0.5435159	best: 0.5435159 (400)	total: 2m 8s	remaining: 8m 31s
+500:	learn: 0.6531204	test: 0.5500193	best: 0.5500193 (500)	total: 2m 42s	remaining: 8m 5s
+600:	learn: 0.6780842	test: 0.5530770	best: 0.5530770 (600)	total: 3m 15s	remaining: 7m 35s
+700:	learn: 0.7027787	test: 0.5571370	best: 0.5573537 (699)	total: 4m	remaining: 7m 26s
+800:	learn: 0.7229109	test: 0.5587065	best: 0.5591318 (771)	total: 4m 44s	remaining: 7m 5s
+900:	learn: 0.7399609	test: 0.5603637	best: 0.5603637 (900)	total: 5m 19s	remaining: 6m 29s
+1000:	learn: 0.7555394	test: 0.5614165	best: 0.5614295 (983)	total: 5m 55s	remaining: 5m 54s
+1100:	learn: 0.7703269	test: 0.5631017	best: 0.5633454 (1056)	total: 6m 30s	remaining: 5m 18s
+1200:	learn: 0.7838433	test: 0.5638965	best: 0.5638965 (1200)	total: 7m 6s	remaining: 4m 43s
+1300:	learn: 0.7968659	test: 0.5648181	best: 0.5652232 (1280)	total: 7m 39s	remaining: 4m 6s
+Stopped by overfitting detector  (100 iterations wait)
+
+bestTest = 0.5652232078
+bestIteration = 1280
+
+Fold 2 | AP max=0.565227 | arbres=1381 | 491.9s
+CatBoost_Balanced essai 16 | fold 3/3
+0:	learn: 0.2897250	test: 0.3176579	best: 0.3176579 (0)	total: 485ms	remaining: 16m 8s
+100:	learn: 0.5315682	test: 0.4730481	best: 0.4730481 (100)	total: 46.2s	remaining: 14m 28s
+200:	learn: 0.5809436	test: 0.4960308	best: 0.4960308 (200)	total: 1m 32s	remaining: 13m 44s
+300:	learn: 0.6104215	test: 0.5068726	best: 0.5070212 (297)	total: 2m 17s	remaining: 12m 54s
+400:	learn: 0.6322233	test: 0.5130075	best: 0.5130365 (398)	total: 3m 3s	remaining: 12m 10s
+500:	learn: 0.6547499	test: 0.5198360	best: 0.5198360 (500)	total: 3m 51s	remaining: 11m 31s
+600:	learn: 0.6746739	test: 0.5251445	best: 0.5252671 (598)	total: 4m 39s	remaining: 10m 49s
+700:	learn: 0.6922316	test: 0.5278211	best: 0.5280794 (682)	total: 5m 25s	remaining: 10m 3s
+800:	learn: 0.7073540	test: 0.5304858	best: 0.5305112 (799)	total: 6m 13s	remaining: 9m 18s
+900:	learn: 0.7224521	test: 0.5332684	best: 0.5332684 (900)	total: 6m 59s	remaining: 8m 31s
+1000:	learn: 0.7345678	test: 0.5345612	best: 0.5346917 (985)	total: 7m 45s	remaining: 7m 44s
+1100:	learn: 0.7460056	test: 0.5356818	best: 0.5358265 (1089)	total: 8m 33s	remaining: 6m 59s
+1200:	learn: 0.7580071	test: 0.5377590	best: 0.5378168 (1199)	total: 9m 20s	remaining: 6m 12s
+1300:	learn: 0.7681531	test: 0.5391101	best: 0.5391566 (1298)	total: 10m 6s	remaining: 5m 25s
+1400:	learn: 0.7777748	test: 0.5395786	best: 0.5395928 (1398)	total: 10m 56s	remaining: 4m 40s
+1500:	learn: 0.7872917	test: 0.5398577	best: 0.5398719 (1499)	total: 11m 46s	remaining: 3m 54s
+1600:	learn: 0.7958597	test: 0.5411787	best: 0.5412672 (1587)	total: 12m 35s	remaining: 3m 8s
+1700:	learn: 0.8042688	test: 0.5417635	best: 0.5419288 (1695)	total: 13m 24s	remaining: 2m 21s
+1800:	learn: 0.8118171	test: 0.5424890	best: 0.5425286 (1779)	total: 14m 13s	remaining: 1m 34s
+1900:	learn: 0.8190652	test: 0.5430451	best: 0.5432961 (1896)	total: 15m 3s	remaining: 47s
+1999:	learn: 0.8270160	test: 0.5433495	best: 0.5435905 (1990)	total: 15m 51s	remaining: 0us
+
+bestTest = 0.5435905396
+bestIteration = 1990
+
+Fold 3 | AP max=0.543670 | arbres=2000 | 960.1s
+[I 2026-12-18 11:15:10,987] Trial 16 finished with value: 0.5377215074882669 and parameters: {'depth': 7, 'learning_rate': 0.030073535046290394, 'l2_leaf_reg': 7.48448645487245, 'random_strength': 0.892284216158497, 'bagging_temperature': 0.825793401061247}. Best is trial 16 with value: 0.5377215074882669.
+CatBoost_Balanced: 17/20 essais réussis
+CatBoost_Balanced essai 17 {'depth': 7, 'learning_rate': 0.016089013841944784, 'l2_leaf_reg': 9.681134859614872, 'random_strength': 3.0254524237392855, 'bagging_temperature': 1.3688191382394594}
+CatBoost_Balanced essai 17 | fold 1/3
+0:	learn: 0.2178034	test: 0.2455174	best: 0.2455174 (0)	total: 181ms	remaining: 6m 1s
+100:	learn: 0.3829162	test: 0.4003892	best: 0.4003892 (100)	total: 22.7s	remaining: 7m 7s
+200:	learn: 0.4400497	test: 0.4332512	best: 0.4332512 (200)	total: 49.1s	remaining: 7m 19s
+300:	learn: 0.4734738	test: 0.4453702	best: 0.4455506 (296)	total: 1m 11s	remaining: 6m 44s
+400:	learn: 0.4947330	test: 0.4514481	best: 0.4514794 (398)	total: 1m 32s	remaining: 6m 9s
+500:	learn: 0.5105616	test: 0.4543430	best: 0.4543789 (499)	total: 1m 53s	remaining: 5m 38s
+600:	learn: 0.5257298	test: 0.4582263	best: 0.4582263 (600)	total: 2m 13s	remaining: 5m 11s
+700:	learn: 0.5450946	test: 0.4625190	best: 0.4625333 (699)	total: 2m 35s	remaining: 4m 47s
+800:	learn: 0.5724740	test: 0.4710272	best: 0.4710272 (800)	total: 2m 57s	remaining: 4m 26s
+900:	learn: 0.6102986	test: 0.4861290	best: 0.4861290 (900)	total: 3m 21s	remaining: 4m 6s
+1000:	learn: 0.6385276	test: 0.4940673	best: 0.4940673 (1000)	total: 3m 46s	remaining: 3m 45s
+1100:	learn: 0.6599102	test: 0.4979653	best: 0.4979653 (1100)	total: 4m 10s	remaining: 3m 24s
+1200:	learn: 0.6792952	test: 0.5005609	best: 0.5005609 (1200)	total: 4m 34s	remaining: 3m 2s
+1300:	learn: 0.6993359	test: 0.5022953	best: 0.5023724 (1291)	total: 4m 57s	remaining: 2m 40s
+1400:	learn: 0.7170795	test: 0.5049074	best: 0.5049074 (1400)	total: 5m 22s	remaining: 2m 18s
+1500:	learn: 0.7333804	test: 0.5067840	best: 0.5067840 (1500)	total: 5m 49s	remaining: 1m 56s
+1600:	learn: 0.7489644	test: 0.5093624	best: 0.5094815 (1582)	total: 6m 14s	remaining: 1m 33s
+1700:	learn: 0.7635748	test: 0.5114334	best: 0.5114334 (1700)	total: 6m 40s	remaining: 1m 10s
+1800:	learn: 0.7766467	test: 0.5127744	best: 0.5130383 (1789)	total: 7m 5s	remaining: 47.1s
+1900:	learn: 0.7903568	test: 0.5136926	best: 0.5138315 (1868)	total: 7m 31s	remaining: 23.5s
+1999:	learn: 0.8019805	test: 0.5137213	best: 0.5140443 (1989)	total: 7m 56s	remaining: 0us
+
+bestTest = 0.5140442908
+bestIteration = 1989
+
+Fold 1 | AP max=0.514094 | arbres=2000 | 483.7s
+CatBoost_Balanced essai 17 | fold 2/3
+0:	learn: 0.2369530	test: 0.3064402	best: 0.3064402 (0)	total: 433ms	remaining: 14m 24s
+100:	learn: 0.4143326	test: 0.4486165	best: 0.4486165 (100)	total: 36.6s	remaining: 11m 28s
+200:	learn: 0.4655717	test: 0.4795298	best: 0.4795298 (200)	total: 1m 12s	remaining: 10m 45s
+300:	learn: 0.4876429	test: 0.4888254	best: 0.4888338 (299)	total: 1m 45s	remaining: 9m 55s
+400:	learn: 0.5062788	test: 0.4996668	best: 0.4996668 (400)	total: 2m 19s	remaining: 9m 17s
+500:	learn: 0.5188469	test: 0.5060904	best: 0.5061114 (499)	total: 2m 52s	remaining: 8m 36s
+600:	learn: 0.5290539	test: 0.5096343	best: 0.5096343 (600)	total: 3m 24s	remaining: 7m 55s
+700:	learn: 0.5400463	test: 0.5148110	best: 0.5148110 (700)	total: 3m 54s	remaining: 7m 14s
+800:	learn: 0.5591204	test: 0.5250536	best: 0.5250536 (800)	total: 4m 27s	remaining: 6m 40s
+900:	learn: 0.5866382	test: 0.5364204	best: 0.5365372 (899)	total: 5m 2s	remaining: 6m 9s
+1000:	learn: 0.6087380	test: 0.5437539	best: 0.5437539 (1000)	total: 5m 38s	remaining: 5m 37s
+1100:	learn: 0.6263665	test: 0.5491818	best: 0.5491957 (1098)	total: 6m 13s	remaining: 5m 5s
+1200:	learn: 0.6404930	test: 0.5531335	best: 0.5531335 (1200)	total: 6m 48s	remaining: 4m 31s
+1300:	learn: 0.6541765	test: 0.5551001	best: 0.5551001 (1300)	total: 7m 23s	remaining: 3m 58s
+1400:	learn: 0.6671937	test: 0.5569182	best: 0.5569182 (1400)	total: 7m 58s	remaining: 3m 24s
+1500:	learn: 0.6779746	test: 0.5586902	best: 0.5587298 (1497)	total: 8m 33s	remaining: 2m 50s
+1600:	learn: 0.6890488	test: 0.5604949	best: 0.5605825 (1596)	total: 9m 9s	remaining: 2m 16s
+1700:	learn: 0.6984387	test: 0.5614762	best: 0.5615780 (1699)	total: 9m 44s	remaining: 1m 42s
+1800:	learn: 0.7082098	test: 0.5627430	best: 0.5627681 (1799)	total: 10m 19s	remaining: 1m 8s
+1900:	learn: 0.7167478	test: 0.5636595	best: 0.5636634 (1882)	total: 10m 55s	remaining: 34.1s
+1999:	learn: 0.7247423	test: 0.5643806	best: 0.5643806 (1999)	total: 11m 30s	remaining: 0us
+
+bestTest = 0.5643805699
+bestIteration = 1999
+
+Fold 2 | AP max=0.564425 | arbres=2000 | 698.6s
+CatBoost_Balanced essai 17 | fold 3/3
+0:	learn: 0.2924133	test: 0.3285959	best: 0.3285959 (0)	total: 431ms	remaining: 14m 20s
+100:	learn: 0.4703861	test: 0.4400308	best: 0.4400308 (100)	total: 45.9s	remaining: 14m 23s
+200:	learn: 0.5118896	test: 0.4612815	best: 0.4613824 (199)	total: 1m 30s	remaining: 13m 29s
+300:	learn: 0.5319218	test: 0.4700116	best: 0.4700116 (300)	total: 2m 13s	remaining: 12m 33s
+400:	learn: 0.5448431	test: 0.4783452	best: 0.4783452 (400)	total: 2m 54s	remaining: 11m 36s
+500:	learn: 0.5543073	test: 0.4833837	best: 0.4834442 (498)	total: 3m 35s	remaining: 10m 45s
+600:	learn: 0.5626016	test: 0.4873801	best: 0.4874097 (598)	total: 4m 16s	remaining: 9m 56s
+700:	learn: 0.5724401	test: 0.4917061	best: 0.4917419 (697)	total: 5m	remaining: 9m 16s
+800:	learn: 0.5831536	test: 0.4975031	best: 0.4975031 (800)	total: 5m 44s	remaining: 8m 36s
+900:	learn: 0.6016931	test: 0.5065615	best: 0.5067003 (896)	total: 6m 32s	remaining: 7m 58s
+1000:	learn: 0.6183318	test: 0.5127571	best: 0.5127571 (1000)	total: 7m 19s	remaining: 7m 19s
+1100:	learn: 0.6316328	test: 0.5172110	best: 0.5172446 (1099)	total: 8m 7s	remaining: 6m 37s
+1200:	learn: 0.6436543	test: 0.5210749	best: 0.5210828 (1198)	total: 8m 54s	remaining: 5m 55s
+1300:	learn: 0.6542166	test: 0.5243689	best: 0.5243689 (1300)	total: 9m 41s	remaining: 5m 12s
+1400:	learn: 0.6645159	test: 0.5264111	best: 0.5264701 (1396)	total: 10m 29s	remaining: 4m 29s
+1500:	learn: 0.6730147	test: 0.5285172	best: 0.5285329 (1497)	total: 11m 18s	remaining: 3m 45s
+1600:	learn: 0.6820611	test: 0.5302204	best: 0.5302229 (1599)	total: 12m 6s	remaining: 3m 1s
+1700:	learn: 0.6893458	test: 0.5315259	best: 0.5315259 (1700)	total: 12m 54s	remaining: 2m 16s
+1800:	learn: 0.6968293	test: 0.5327655	best: 0.5327655 (1800)	total: 13m 40s	remaining: 1m 30s
+1900:	learn: 0.7048377	test: 0.5342231	best: 0.5342751 (1897)	total: 14m 27s	remaining: 45.2s
+1999:	learn: 0.7114886	test: 0.5355434	best: 0.5355982 (1993)	total: 15m 14s	remaining: 0us
+
+bestTest = 0.5355982428
+bestIteration = 1993
+
+Fold 3 | AP max=0.535615 | arbres=2000 | 923.0s
+[I 2026-12-18 11:50:18,778] Trial 17 finished with value: 0.5379725095668838 and parameters: {'depth': 7, 'learning_rate': 0.016089013841944784, 'l2_leaf_reg': 9.681134859614872, 'random_strength': 3.0254524237392855, 'bagging_temperature': 1.3688191382394594}. Best is trial 17 with value: 0.5379725095668838.
+CatBoost_Balanced: 18/20 essais réussis
+CatBoost_Balanced essai 18 {'depth': 7, 'learning_rate': 0.01109905168986255, 'l2_leaf_reg': 5.892882429047935, 'random_strength': 1.2001080987705917, 'bagging_temperature': 1.5140165205105547}
+CatBoost_Balanced essai 18 | fold 1/3
+0:	learn: 0.2131689	test: 0.2100133	best: 0.2100133 (0)	total: 262ms	remaining: 8m 43s
+100:	learn: 0.4264420	test: 0.4277284	best: 0.4277284 (100)	total: 24.3s	remaining: 7m 36s
+200:	learn: 0.4864676	test: 0.4551201	best: 0.4559150 (194)	total: 47.5s	remaining: 7m 5s
+300:	learn: 0.5227133	test: 0.4648189	best: 0.4648947 (298)	total: 1m 10s	remaining: 6m 37s
+400:	learn: 0.5475111	test: 0.4725894	best: 0.4726107 (399)	total: 1m 32s	remaining: 6m 10s
+500:	learn: 0.5668257	test: 0.4767525	best: 0.4767667 (491)	total: 1m 56s	remaining: 5m 47s
+600:	learn: 0.5836413	test: 0.4803063	best: 0.4804383 (598)	total: 2m 18s	remaining: 5m 22s
+700:	learn: 0.5974928	test: 0.4825374	best: 0.4825374 (700)	total: 2m 41s	remaining: 4m 59s
+800:	learn: 0.6093191	test: 0.4858021	best: 0.4858021 (800)	total: 3m 4s	remaining: 4m 35s
+900:	learn: 0.6214914	test: 0.4883065	best: 0.4883547 (890)	total: 3m 26s	remaining: 4m 11s
+1000:	learn: 0.6339637	test: 0.4907008	best: 0.4907900 (994)	total: 3m 49s	remaining: 3m 48s
+1100:	learn: 0.6492641	test: 0.4934725	best: 0.4935186 (1097)	total: 4m 12s	remaining: 3m 26s
+1200:	learn: 0.6649142	test: 0.4966647	best: 0.4968030 (1191)	total: 4m 36s	remaining: 3m 3s
+1300:	learn: 0.6805955	test: 0.4996160	best: 0.4996160 (1300)	total: 5m	remaining: 2m 41s
+1400:	learn: 0.6942537	test: 0.5016167	best: 0.5016167 (1400)	total: 5m 23s	remaining: 2m 18s
+1500:	learn: 0.7069081	test: 0.5036154	best: 0.5036226 (1499)	total: 5m 47s	remaining: 1m 55s
+1600:	learn: 0.7179751	test: 0.5046454	best: 0.5048810 (1588)	total: 6m 11s	remaining: 1m 32s
+1700:	learn: 0.7290916	test: 0.5055467	best: 0.5056245 (1699)	total: 6m 35s	remaining: 1m 9s
+1800:	learn: 0.7396809	test: 0.5062928	best: 0.5065424 (1783)	total: 6m 59s	remaining: 46.3s
+1900:	learn: 0.7502645	test: 0.5068064	best: 0.5068251 (1894)	total: 7m 22s	remaining: 23s
+1999:	learn: 0.7602584	test: 0.5074156	best: 0.5076724 (1967)	total: 7m 45s	remaining: 0us
+
+bestTest = 0.5076724058
+bestIteration = 1967
+
+Fold 1 | AP max=0.507559 | arbres=2000 | 472.8s
+CatBoost_Balanced essai 18 | fold 2/3
+0:	learn: 0.2608923	test: 0.3190146	best: 0.3190146 (0)	total: 428ms	remaining: 14m 15s
+100:	learn: 0.4343176	test: 0.4669699	best: 0.4672726 (98)	total: 36s	remaining: 11m 17s
+200:	learn: 0.4862041	test: 0.4911973	best: 0.4913311 (198)	total: 1m 10s	remaining: 10m 30s
+300:	learn: 0.5142456	test: 0.5049913	best: 0.5049913 (300)	total: 1m 44s	remaining: 9m 47s
+400:	learn: 0.5364054	test: 0.5155019	best: 0.5155019 (400)	total: 2m 17s	remaining: 9m 10s
+500:	learn: 0.5520867	test: 0.5222782	best: 0.5222782 (500)	total: 2m 51s	remaining: 8m 33s
+600:	learn: 0.5664123	test: 0.5267830	best: 0.5267830 (600)	total: 3m 25s	remaining: 7m 59s
+700:	learn: 0.5775440	test: 0.5304326	best: 0.5304326 (700)	total: 3m 59s	remaining: 7m 23s
+800:	learn: 0.5880447	test: 0.5336906	best: 0.5336906 (800)	total: 4m 33s	remaining: 6m 49s
+900:	learn: 0.5980256	test: 0.5372596	best: 0.5373088 (899)	total: 5m 7s	remaining: 6m 14s
+1000:	learn: 0.6084018	test: 0.5403818	best: 0.5403818 (1000)	total: 5m 42s	remaining: 5m 41s
+1100:	learn: 0.6180270	test: 0.5427680	best: 0.5427799 (1095)	total: 6m 17s	remaining: 5m 8s
+1200:	learn: 0.6288596	test: 0.5461724	best: 0.5461724 (1200)	total: 6m 52s	remaining: 4m 34s
+1300:	learn: 0.6390885	test: 0.5485302	best: 0.5485302 (1300)	total: 7m 30s	remaining: 4m 1s
+1400:	learn: 0.6479852	test: 0.5500397	best: 0.5500397 (1400)	total: 8m 5s	remaining: 3m 27s
+1500:	learn: 0.6579585	test: 0.5514608	best: 0.5514608 (1500)	total: 8m 40s	remaining: 2m 52s
+1600:	learn: 0.6657503	test: 0.5527719	best: 0.5527719 (1600)	total: 9m 16s	remaining: 2m 18s
+1700:	learn: 0.6733917	test: 0.5537862	best: 0.5538164 (1689)	total: 9m 51s	remaining: 1m 43s
+1800:	learn: 0.6803516	test: 0.5545829	best: 0.5546154 (1797)	total: 10m 26s	remaining: 1m 9s
+1900:	learn: 0.6875776	test: 0.5554045	best: 0.5554343 (1881)	total: 11m 1s	remaining: 34.5s
+1999:	learn: 0.6939975	test: 0.5569071	best: 0.5569071 (1999)	total: 11m 36s	remaining: 0us
+
+bestTest = 0.5569071368
+bestIteration = 1999
+
+Fold 2 | AP max=0.556946 | arbres=2000 | 704.2s
+CatBoost_Balanced essai 18 | fold 3/3
+0:	learn: 0.2900295	test: 0.3179452	best: 0.3179452 (0)	total: 474ms	remaining: 15m 47s
+100:	learn: 0.4567796	test: 0.4384496	best: 0.4384496 (100)	total: 48.1s	remaining: 15m 4s
+200:	learn: 0.5098837	test: 0.4648038	best: 0.4648038 (200)	total: 1m 33s	remaining: 14m
+300:	learn: 0.5416374	test: 0.4776615	best: 0.4777167 (299)	total: 2m 19s	remaining: 13m 6s
+400:	learn: 0.5597176	test: 0.4854478	best: 0.4854478 (400)	total: 3m 5s	remaining: 12m 19s
+500:	learn: 0.5746291	test: 0.4921969	best: 0.4922040 (499)	total: 3m 51s	remaining: 11m 33s
+600:	learn: 0.5870416	test: 0.4970957	best: 0.4971241 (599)	total: 4m 36s	remaining: 10m 44s
+700:	learn: 0.5969228	test: 0.5001121	best: 0.5001121 (700)	total: 5m 21s	remaining: 9m 56s
+800:	learn: 0.6056644	test: 0.5035917	best: 0.5035917 (800)	total: 6m 7s	remaining: 9m 10s
+900:	learn: 0.6132875	test: 0.5062187	best: 0.5062263 (898)	total: 6m 52s	remaining: 8m 23s
+1000:	learn: 0.6216189	test: 0.5094114	best: 0.5094114 (1000)	total: 7m 39s	remaining: 7m 38s
+1100:	learn: 0.6292424	test: 0.5124957	best: 0.5124957 (1100)	total: 8m 27s	remaining: 6m 54s
+1200:	learn: 0.6368572	test: 0.5150981	best: 0.5150981 (1200)	total: 9m 14s	remaining: 6m 8s
+1300:	learn: 0.6444758	test: 0.5174633	best: 0.5174633 (1300)	total: 10m 1s	remaining: 5m 23s
+1400:	learn: 0.6515360	test: 0.5196251	best: 0.5196251 (1400)	total: 10m 48s	remaining: 4m 37s
+1500:	learn: 0.6581201	test: 0.5214239	best: 0.5214239 (1500)	total: 11m 36s	remaining: 3m 51s
+1600:	learn: 0.6649218	test: 0.5229317	best: 0.5229317 (1600)	total: 12m 24s	remaining: 3m 5s
+1700:	learn: 0.6711291	test: 0.5241930	best: 0.5241930 (1700)	total: 13m 10s	remaining: 2m 18s
+1800:	learn: 0.6768465	test: 0.5252958	best: 0.5253007 (1799)	total: 13m 58s	remaining: 1m 32s
+1900:	learn: 0.6822798	test: 0.5266514	best: 0.5267918 (1892)	total: 14m 45s	remaining: 46.1s
+1999:	learn: 0.6873335	test: 0.5276588	best: 0.5276588 (1999)	total: 15m 31s	remaining: 0us
+
+bestTest = 0.5276588113
+bestIteration = 1999
+
+Fold 3 | AP max=0.527736 | arbres=2000 | 940.7s
+[I 2026-12-18 12:25:38,027] Trial 18 finished with value: 0.5307178317298454 and parameters: {'depth': 7, 'learning_rate': 0.01109905168986255, 'l2_leaf_reg': 5.892882429047935, 'random_strength': 1.2001080987705917, 'bagging_temperature': 1.5140165205105547}. Best is trial 17 with value: 0.5379725095668838.
+CatBoost_Balanced: 19/20 essais réussis
+CatBoost_Balanced essai 19 {'depth': 7, 'learning_rate': 0.014965514834026507, 'l2_leaf_reg': 9.564513038323321, 'random_strength': 0.44047749599382163, 'bagging_temperature': 0.968412323949615}
+CatBoost_Balanced essai 19 | fold 1/3
+0:	learn: 0.2547831	test: 0.3188303	best: 0.3188303 (0)	total: 293ms	remaining: 9m 45s
+100:	learn: 0.4740753	test: 0.4579391	best: 0.4579391 (100)	total: 24.5s	remaining: 7m 41s
+200:	learn: 0.5351547	test: 0.4762307	best: 0.4762307 (200)	total: 47.8s	remaining: 7m 7s
+300:	learn: 0.5749943	test: 0.4827148	best: 0.4828908 (298)	total: 1m 11s	remaining: 6m 43s
+400:	learn: 0.6061808	test: 0.4874487	best: 0.4875325 (392)	total: 1m 35s	remaining: 6m 19s
+500:	learn: 0.6301120	test: 0.4921480	best: 0.4921786 (499)	total: 1m 58s	remaining: 5m 55s
+600:	learn: 0.6516731	test: 0.4938901	best: 0.4938901 (600)	total: 2m 21s	remaining: 5m 30s
+700:	learn: 0.6711822	test: 0.4958234	best: 0.4960432 (684)	total: 2m 45s	remaining: 5m 7s
+800:	learn: 0.6889807	test: 0.4982434	best: 0.4982792 (799)	total: 3m 10s	remaining: 4m 44s
+900:	learn: 0.7057455	test: 0.5000516	best: 0.5001120 (893)	total: 3m 39s	remaining: 4m 28s
+1000:	learn: 0.7229489	test: 0.5024359	best: 0.5024359 (1000)	total: 4m 5s	remaining: 4m 5s
+1100:	learn: 0.7410435	test: 0.5039687	best: 0.5040498 (1098)	total: 4m 28s	remaining: 3m 39s
+1200:	learn: 0.7551526	test: 0.5052516	best: 0.5052809 (1198)	total: 4m 56s	remaining: 3m 17s
+1300:	learn: 0.7684528	test: 0.5061000	best: 0.5062119 (1296)	total: 5m 21s	remaining: 2m 52s
+1400:	learn: 0.7812797	test: 0.5073390	best: 0.5073390 (1400)	total: 5m 44s	remaining: 2m 27s
+1500:	learn: 0.7947844	test: 0.5084197	best: 0.5084216 (1499)	total: 6m 7s	remaining: 2m 2s
+1600:	learn: 0.8069620	test: 0.5092427	best: 0.5093515 (1590)	total: 6m 30s	remaining: 1m 37s
+1700:	learn: 0.8186171	test: 0.5091527	best: 0.5094196 (1683)	total: 6m 53s	remaining: 1m 12s
+1800:	learn: 0.8291401	test: 0.5098196	best: 0.5098257 (1799)	total: 7m 16s	remaining: 48.2s
+1900:	learn: 0.8390868	test: 0.5104212	best: 0.5104212 (1900)	total: 7m 38s	remaining: 23.9s
+1999:	learn: 0.8480366	test: 0.5104790	best: 0.5105459 (1997)	total: 8m 1s	remaining: 0us
+
+bestTest = 0.5105459131
+bestIteration = 1997
+
+Fold 1 | AP max=0.510539 | arbres=2000 | 488.5s
+CatBoost_Balanced essai 19 | fold 2/3
+0:	learn: 0.3154499	test: 0.4125808	best: 0.4125808 (0)	total: 356ms	remaining: 11m 51s
+100:	learn: 0.4681072	test: 0.4815151	best: 0.4815151 (100)	total: 33.7s	remaining: 10m 33s
+200:	learn: 0.5223690	test: 0.5060698	best: 0.5060698 (200)	total: 1m 7s	remaining: 10m 6s
+300:	learn: 0.5560443	test: 0.5204830	best: 0.5204830 (300)	total: 1m 41s	remaining: 9m 30s
+400:	learn: 0.5787335	test: 0.5289319	best: 0.5289319 (400)	total: 2m 14s	remaining: 8m 56s
+500:	learn: 0.5973408	test: 0.5352977	best: 0.5353174 (498)	total: 2m 47s	remaining: 8m 20s
+600:	learn: 0.6136448	test: 0.5399274	best: 0.5399274 (600)	total: 3m 20s	remaining: 7m 47s
+700:	learn: 0.6275937	test: 0.5435234	best: 0.5436110 (699)	total: 3m 53s	remaining: 7m 12s
+800:	learn: 0.6416254	test: 0.5467625	best: 0.5467625 (800)	total: 4m 27s	remaining: 6m 40s
+900:	learn: 0.6544478	test: 0.5497093	best: 0.5497797 (893)	total: 5m	remaining: 6m 7s
+1000:	learn: 0.6662615	test: 0.5517521	best: 0.5517521 (1000)	total: 5m 35s	remaining: 5m 34s
+1100:	learn: 0.6779877	test: 0.5543457	best: 0.5543457 (1100)	total: 6m 8s	remaining: 5m 1s
+1200:	learn: 0.6884463	test: 0.5566682	best: 0.5567035 (1199)	total: 6m 42s	remaining: 4m 27s
+1300:	learn: 0.6987941	test: 0.5587814	best: 0.5587814 (1300)	total: 7m 15s	remaining: 3m 54s
+1400:	learn: 0.7075128	test: 0.5605129	best: 0.5605129 (1400)	total: 7m 49s	remaining: 3m 20s
+1500:	learn: 0.7166196	test: 0.5613655	best: 0.5613655 (1500)	total: 8m 22s	remaining: 2m 47s
+1600:	learn: 0.7245685	test: 0.5625073	best: 0.5625093 (1598)	total: 8m 55s	remaining: 2m 13s
+1700:	learn: 0.7322878	test: 0.5634648	best: 0.5634875 (1699)	total: 9m 29s	remaining: 1m 40s
+1800:	learn: 0.7397847	test: 0.5637792	best: 0.5639214 (1789)	total: 10m 3s	remaining: 1m 6s
+1900:	learn: 0.7478824	test: 0.5645567	best: 0.5646451 (1899)	total: 10m 37s	remaining: 33.2s
+1999:	learn: 0.7553286	test: 0.5649006	best: 0.5649452 (1997)	total: 11m 11s	remaining: 0us
+
+bestTest = 0.5649451824
+bestIteration = 1997
+
+Fold 2 | AP max=0.564957 | arbres=2000 | 678.3s
+CatBoost_Balanced essai 19 | fold 3/3
+0:	learn: 0.3211010	test: 0.3404641	best: 0.3404641 (0)	total: 445ms	remaining: 14m 50s
+100:	learn: 0.4783763	test: 0.4518337	best: 0.4518337 (100)	total: 46.4s	remaining: 14m 32s
+200:	learn: 0.5381919	test: 0.4772914	best: 0.4772914 (200)	total: 1m 30s	remaining: 13m 29s
+300:	learn: 0.5689356	test: 0.4911851	best: 0.4911851 (300)	total: 2m 16s	remaining: 12m 48s
+400:	learn: 0.5903025	test: 0.5005996	best: 0.5005996 (400)	total: 3m 1s	remaining: 12m 3s
+500:	learn: 0.6070255	test: 0.5065838	best: 0.5065838 (500)	total: 3m 46s	remaining: 11m 16s
+600:	learn: 0.6201293	test: 0.5106104	best: 0.5106104 (600)	total: 4m 30s	remaining: 10m 30s
+700:	learn: 0.6322686	test: 0.5152343	best: 0.5152674 (699)	total: 5m 17s	remaining: 9m 49s
+800:	learn: 0.6428385	test: 0.5189359	best: 0.5189359 (800)	total: 6m 4s	remaining: 9m 5s
+900:	learn: 0.6534362	test: 0.5219045	best: 0.5219045 (900)	total: 6m 49s	remaining: 8m 20s
+1000:	learn: 0.6627488	test: 0.5243452	best: 0.5243452 (1000)	total: 7m 36s	remaining: 7m 36s
+1100:	learn: 0.6720922	test: 0.5265450	best: 0.5265606 (1098)	total: 8m 24s	remaining: 6m 51s
+1200:	learn: 0.6808719	test: 0.5280857	best: 0.5283696 (1185)	total: 9m 10s	remaining: 6m 6s
+1300:	learn: 0.6889377	test: 0.5299258	best: 0.5299381 (1299)	total: 10m 4s	remaining: 5m 24s
+1400:	learn: 0.6963518	test: 0.5314897	best: 0.5315234 (1398)	total: 10m 50s	remaining: 4m 38s
+1500:	learn: 0.7030656	test: 0.5325283	best: 0.5325543 (1472)	total: 11m 36s	remaining: 3m 51s
+1600:	learn: 0.7104051	test: 0.5335554	best: 0.5336397 (1599)	total: 12m 23s	remaining: 3m 5s
+1700:	learn: 0.7171778	test: 0.5343710	best: 0.5343710 (1700)	total: 13m 10s	remaining: 2m 18s
+1800:	learn: 0.7239214	test: 0.5350833	best: 0.5350833 (1800)	total: 13m 56s	remaining: 1m 32s
+1900:	learn: 0.7298808	test: 0.5356762	best: 0.5358373 (1883)	total: 14m 40s	remaining: 45.9s
+1999:	learn: 0.7355274	test: 0.5367546	best: 0.5367616 (1998)	total: 15m 25s	remaining: 0us
+
+bestTest = 0.5367615617
+bestIteration = 1998
+
+Fold 3 | AP max=0.536827 | arbres=2000 | 933.2s
+[I 2026-12-18 13:00:39,657] Trial 19 finished with value: 0.5374409693832154 and parameters: {'depth': 7, 'learning_rate': 0.014965514834026507, 'l2_leaf_reg': 9.564513038323321, 'random_strength': 0.44047749599382163, 'bagging_temperature': 0.968412323949615}. Best is trial 17 with value: 0.5379725095668838.
+CatBoost_Balanced: 20/20 essais réussis
+CatBoost_Balanced meilleure configuration {'params': {'depth': 7, 'learning_rate': 0.016089013841944784, 'l2_leaf_reg': 9.681134859614872, 'random_strength': 3.0254524237392855, 'bagging_temperature': 1.3688191382394594}, 'iterations': 1990, 'mean_ap': 0.5379725095668838, 'std_ap': 0.025151698182005165, 'fold_ap': [0.5140940075108643, 0.5642285610792611, 0.5355949601105262], 'signature': 'bf537dfb21038b350e629d65ef3648e6f424dec610837c60bec354559f284e66'}
+CatBoost_Balanced 42 1019.6700685999967
+CatBoost_Balanced 123 1085.081260699997
+CatBoost_Balanced 2026 1034.0938563999953
+CatBoost_Balanced 7 1047.5275916999963

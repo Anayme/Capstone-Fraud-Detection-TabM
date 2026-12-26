@@ -1,0 +1,6 @@
+seed,epochs,seconds,checkpoint
+42,48,241.27491409999948,tabm_smote_control_seed_42.pt
+123,48,243.08594289999928,tabm_smote_control_seed_123.pt
+2026,48,241.22581629999877,tabm_smote_control_seed_2026.pt
+7,48,240.28741459999947,tabm_smote_control_seed_7.pt
+100,48,241.5117663000001,tabm_smote_control_seed_100.pt

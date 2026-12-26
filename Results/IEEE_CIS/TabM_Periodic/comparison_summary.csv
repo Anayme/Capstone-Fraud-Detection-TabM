@@ -1,0 +1,2 @@
+model,AP_CV,std_CV,AP_external,std_external,epochs,iterations
+TabM_Periodic,0.5017130685949814,0.06473183623570146,0.510144235481841,0.004912000163651395,31,

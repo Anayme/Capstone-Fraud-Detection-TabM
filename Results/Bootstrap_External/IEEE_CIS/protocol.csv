@@ -1,0 +1,2 @@
+dataset,transactions,frauds,models,replications,random_seed,skipped_degenerate,bootstrap,metric,sample
+IEEE_CIS,88581,3042,13,1000,42,0,paired_transaction_nonparametric,mean of seed-specific AP,external_validation_only

@@ -1,0 +1,910 @@
+{
+  "candidates": [
+    {
+      "AP_CV": 0.5488353925804185,
+      "config_file": "Results/IEEE_CIS/TabM_PLE_Full/best_config.pkl",
+      "dataset": "IEEE_CIS",
+      "family": "TabM",
+      "model": "TabM_PLE_Full",
+      "rank_in_family": 1,
+      "seeds_completed": 5,
+      "selected": true,
+      "std_CV": 0.0479165922087581,
+      "summary_file": "Results/IEEE_CIS/Calibration_CV/global_summary.csv"
+    },
+    {
+      "AP_CV": 0.5428995047972213,
+      "config_file": "Results/IEEE_CIS/TabM_PLE/best_config.pkl",
+      "dataset": "IEEE_CIS",
+      "family": "TabM",
+      "model": "TabM_PLE",
+      "rank_in_family": 2,
+      "seeds_completed": 5,
+      "selected": false,
+      "std_CV": 0.04418101423048775,
+      "summary_file": "Results/IEEE_CIS/Calibration_CV/global_summary.csv"
+    },
+    {
+      "AP_CV": 0.5017130685949814,
+      "config_file": "Results/IEEE_CIS/TabM_Periodic/best_config.pkl",
+      "dataset": "IEEE_CIS",
+      "family": "TabM",
+      "model": "TabM_Periodic",
+      "rank_in_family": 3,
+      "seeds_completed": 5,
+      "selected": false,
+      "std_CV": 0.06473183623570146,
+      "summary_file": "Results/IEEE_CIS/Calibration_CV/global_summary.csv"
+    },
+    {
+      "AP_CV": 0.4681671171979463,
+      "config_file": "Results/IEEE_CIS/TabM_V4/best_config.pkl",
+      "dataset": "IEEE_CIS",
+      "family": "TabM",
+      "model": "TabM_V4",
+      "rank_in_family": 4,
+      "seeds_completed": 5,
+      "selected": false,
+      "std_CV": 0.04935949396435434,
+      "summary_file": "Results/IEEE_CIS/Calibration_CV/global_summary.csv"
+    },
+    {
+      "AP_CV": 0.4647057609140883,
+      "config_file": "Results/IEEE_CIS/TabM_V7_Ablation/best_config.pkl",
+      "dataset": "IEEE_CIS",
+      "family": "TabM",
+      "model": "TabM_V7_Ablation",
+      "rank_in_family": 5,
+      "seeds_completed": 5,
+      "selected": false,
+      "std_CV": 0.05063258775535871,
+      "summary_file": "Results/IEEE_CIS/Calibration_CV/global_summary.csv"
+    },
+    {
+      "AP_CV": 0.4642476832201752,
+      "config_file": "Results/IEEE_CIS/TabM_V5/best_config.pkl",
+      "dataset": "IEEE_CIS",
+      "family": "TabM",
+      "model": "TabM_V5",
+      "rank_in_family": 6,
+      "seeds_completed": 5,
+      "selected": false,
+      "std_CV": 0.05352857694874424,
+      "summary_file": "Results/IEEE_CIS/Calibration_CV/global_summary.csv"
+    },
+    {
+      "AP_CV": 0.4573509466946642,
+      "config_file": "Results/IEEE_CIS/TabM_V7/best_config.pkl",
+      "dataset": "IEEE_CIS",
+      "family": "TabM",
+      "model": "TabM_V7",
+      "rank_in_family": 7,
+      "seeds_completed": 5,
+      "selected": false,
+      "std_CV": 0.052900777915691866,
+      "summary_file": "Results/IEEE_CIS/Calibration_CV/global_summary.csv"
+    },
+    {
+      "AP_CV": 0.456090432551447,
+      "config_file": "Results/IEEE_CIS/TabM_V6/best_config.pkl",
+      "dataset": "IEEE_CIS",
+      "family": "TabM",
+      "model": "TabM_V6",
+      "rank_in_family": 8,
+      "seeds_completed": 5,
+      "selected": false,
+      "std_CV": 0.04494235159572716,
+      "summary_file": "Results/IEEE_CIS/Calibration_CV/global_summary.csv"
+    },
+    {
+      "AP_CV": 0.4542520906633675,
+      "config_file": "Results/IEEE_CIS/TabM_V3/best_config.pkl",
+      "dataset": "IEEE_CIS",
+      "family": "TabM",
+      "model": "TabM_V3",
+      "rank_in_family": 9,
+      "seeds_completed": 5,
+      "selected": false,
+      "std_CV": 0.046079607545666444,
+      "summary_file": "Results/IEEE_CIS/Calibration_CV/global_summary.csv"
+    },
+    {
+      "AP_CV": 0.5379725095668838,
+      "config_file": "Results/IEEE_CIS/CatBoost_Balanced/best_config.pkl",
+      "dataset": "IEEE_CIS",
+      "family": "CatBoost",
+      "model": "CatBoost_Balanced",
+      "rank_in_family": 1,
+      "seeds_completed": 5,
+      "selected": true,
+      "std_CV": 0.025151698182005165,
+      "summary_file": "Results/IEEE_CIS/Calibration_CV/global_summary.csv"
+    },
+    {
+      "AP_CV": 0.4511787588022254,
+      "config_file": "Results/IEEE_CIS/MLP_weighted/best_config.pkl",
+      "dataset": "IEEE_CIS",
+      "family": "MLP",
+      "model": "MLP_weighted",
+      "rank_in_family": 1,
+      "seeds_completed": 5,
+      "selected": true,
+      "std_CV": 0.03920936829982574,
+      "summary_file": "Results/IEEE_CIS/Calibration_CV/global_summary.csv"
+    },
+    {
+      "AP_CV": 0.3915113584901695,
+      "config_file": "Results/IEEE_CIS/LogisticRegression/best_config.pkl",
+      "dataset": "IEEE_CIS",
+      "family": "LogisticRegression",
+      "model": "LR_standard",
+      "rank_in_family": 1,
+      "seeds_completed": 5,
+      "selected": true,
+      "std_CV": 0.03556060706556231,
+      "summary_file": "Results/IEEE_CIS/Calibration_CV/global_summary.csv"
+    },
+    {
+      "AP_CV": 0.3804148576442103,
+      "config_file": "Results/IEEE_CIS/LogisticRegression/best_config.pkl",
+      "dataset": "IEEE_CIS",
+      "family": "LogisticRegression",
+      "model": "LR_balanced",
+      "rank_in_family": 2,
+      "seeds_completed": 5,
+      "selected": false,
+      "std_CV": 0.03851623305752895,
+      "summary_file": "Results/IEEE_CIS/Calibration_CV/global_summary.csv"
+    },
+    {
+      "AP_CV": 0.7815141647955031,
+      "config_file": "Results/Revised/TabM_Embeddings/TabM_PLE/best_config.pkl",
+      "dataset": "ULB_Revised",
+      "family": "TabM",
+      "model": "TabM_PLE",
+      "rank_in_family": 1,
+      "seeds_completed": 5,
+      "selected": true,
+      "std_CV": 0.07670788810797043,
+      "summary_file": "Results/Revised/Calibration_CV/global_summary.csv"
+    },
+    {
+      "AP_CV": 0.7704676411896653,
+      "config_file": "Results/Revised/TabM_Imbalance/V5/best_config.pkl",
+      "dataset": "ULB_Revised",
+      "family": "TabM",
+      "model": "V5",
+      "rank_in_family": 2,
+      "seeds_completed": 5,
+      "selected": false,
+      "std_CV": 0.06780148258493877,
+      "summary_file": "Results/Revised/Calibration_CV/global_summary.csv"
+    },
+    {
+      "AP_CV": 0.7677090924626849,
+      "config_file": "Results/Revised/Contribution/V7/best_config.pkl",
+      "dataset": "ULB_Revised",
+      "family": "TabM",
+      "model": "V7",
+      "rank_in_family": 3,
+      "seeds_completed": 5,
+      "selected": false,
+      "std_CV": 0.08114155638720122,
+      "summary_file": "Results/Revised/Calibration_CV/global_summary.csv"
+    },
+    {
+      "AP_CV": 0.7648335572065657,
+      "config_file": "Results/Revised/TabM_Imbalance/V6/best_config.pkl",
+      "dataset": "ULB_Revised",
+      "family": "TabM",
+      "model": "V6",
+      "rank_in_family": 4,
+      "seeds_completed": 5,
+      "selected": false,
+      "std_CV": 0.08493017556425289,
+      "summary_file": "Results/Revised/Calibration_CV/global_summary.csv"
+    },
+    {
+      "AP_CV": 0.7621618297712267,
+      "config_file": "Results/Revised/TabM_Embeddings/TabM_Periodic/best_config.pkl",
+      "dataset": "ULB_Revised",
+      "family": "TabM",
+      "model": "TabM_Periodic",
+      "rank_in_family": 5,
+      "seeds_completed": 5,
+      "selected": false,
+      "std_CV": 0.07967387759950563,
+      "summary_file": "Results/Revised/Calibration_CV/global_summary.csv"
+    },
+    {
+      "AP_CV": 0.7596298501550001,
+      "config_file": "Results/Revised/TabM_Imbalance/V4/best_config.pkl",
+      "dataset": "ULB_Revised",
+      "family": "TabM",
+      "model": "V4",
+      "rank_in_family": 6,
+      "seeds_completed": 5,
+      "selected": false,
+      "std_CV": 0.08100169829681335,
+      "summary_file": "Results/Revised/Calibration_CV/global_summary.csv"
+    },
+    {
+      "AP_CV": 0.7585156504969678,
+      "config_file": "Results/Revised/TabM_Imbalance/V3/best_config.pkl",
+      "dataset": "ULB_Revised",
+      "family": "TabM",
+      "model": "V3",
+      "rank_in_family": 7,
+      "seeds_completed": 5,
+      "selected": false,
+      "std_CV": 0.08225466243344924,
+      "summary_file": "Results/Revised/Calibration_CV/global_summary.csv"
+    },
+    {
+      "AP_CV": 0.7558712648265651,
+      "config_file": "Results/Revised/Contribution/V7_Ablation/best_config.pkl",
+      "dataset": "ULB_Revised",
+      "family": "TabM",
+      "model": "V7_Ablation",
+      "rank_in_family": 8,
+      "seeds_completed": 5,
+      "selected": false,
+      "std_CV": 0.07350113288510328,
+      "summary_file": "Results/Revised/Calibration_CV/global_summary.csv"
+    },
+    {
+      "AP_CV": 0.7532545452132245,
+      "config_file": "Results/Revised/TabM_V2_Full/best_config.pkl",
+      "dataset": "ULB_Revised",
+      "family": "TabM",
+      "model": "TabM_V2_Full",
+      "rank_in_family": 9,
+      "seeds_completed": 5,
+      "selected": false,
+      "std_CV": 0.07659341792144482,
+      "summary_file": "Results/Revised/TabM_V2_Full/Calibration_CV/global_summary.csv"
+    },
+    {
+      "AP_CV": 0.7500368137097054,
+      "config_file": "Results/Revised/TabM_Imbalance/SMOTE_control/best_config.pkl",
+      "dataset": "ULB_Revised",
+      "family": "TabM",
+      "model": "SMOTE_control",
+      "rank_in_family": 10,
+      "seeds_completed": 5,
+      "selected": false,
+      "std_CV": 0.08430377160339957,
+      "summary_file": "Results/Revised/Calibration_CV/global_summary.csv"
+    },
+    {
+      "AP_CV": 0.7488973145764003,
+      "config_file": "Results/Revised/TabM_V1_V2/V2/best_config.pkl",
+      "dataset": "ULB_Revised",
+      "family": "TabM",
+      "model": "V2",
+      "rank_in_family": 11,
+      "seeds_completed": 5,
+      "selected": false,
+      "std_CV": 0.08436378997839233,
+      "summary_file": "Results/Revised/Calibration_CV/global_summary.csv"
+    },
+    {
+      "AP_CV": 0.7353713401907207,
+      "config_file": "Results/Revised/TabM_V1_V2/V1/best_config.pkl",
+      "dataset": "ULB_Revised",
+      "family": "TabM",
+      "model": "V1",
+      "rank_in_family": 12,
+      "seeds_completed": 5,
+      "selected": false,
+      "std_CV": 0.07553256687443662,
+      "summary_file": "Results/Revised/Calibration_CV/global_summary.csv"
+    },
+    {
+      "AP_CV": 0.7636507197185646,
+      "config_file": "Results/Revised/CatBoost_Balanced/best_config.pkl",
+      "dataset": "ULB_Revised",
+      "family": "CatBoost",
+      "model": "CatBoost_Balanced",
+      "rank_in_family": 1,
+      "seeds_completed": 5,
+      "selected": true,
+      "std_CV": 0.05888648284440962,
+      "summary_file": "Results/Revised/Calibration_CV/global_summary.csv"
+    },
+    {
+      "AP_CV": 0.7496389750621081,
+      "config_file": "Results/Revised/CatBoost/best_config.pkl",
+      "dataset": "ULB_Revised",
+      "family": "CatBoost",
+      "model": "CatBoost",
+      "rank_in_family": 2,
+      "seeds_completed": 5,
+      "selected": false,
+      "std_CV": 0.06733224403595278,
+      "summary_file": "Results/Revised/Calibration_CV/global_summary.csv"
+    },
+    {
+      "AP_CV": 0.7144436059027153,
+      "config_file": "Results/Revised/MLP/best_config.pkl",
+      "dataset": "ULB_Revised",
+      "family": "MLP",
+      "model": "MLP",
+      "rank_in_family": 1,
+      "seeds_completed": 5,
+      "selected": true,
+      "std_CV": 0.060780512636487476,
+      "summary_file": "Results/Revised/Calibration_CV/global_summary.csv"
+    },
+    {
+      "AP_CV": 0.743619173133857,
+      "config_file": "Results/Revised/LogisticRegression_Balanced_Audit/best_config.pkl",
+      "dataset": "ULB_Revised",
+      "family": "LogisticRegression",
+      "model": "LR_balanced_audit",
+      "rank_in_family": 1,
+      "seeds_completed": 5,
+      "selected": true,
+      "std_CV": 0.09202298130374305,
+      "summary_file": "Results/Revised/Calibration_CV/global_summary.csv"
+    },
+    {
+      "AP_CV": 0.7365448843990402,
+      "config_file": "Results/Revised/LogisticRegression/best_configs.csv",
+      "dataset": "ULB_Revised",
+      "family": "LogisticRegression",
+      "model": "LR_standard",
+      "rank_in_family": 2,
+      "seeds_completed": 5,
+      "selected": false,
+      "std_CV": 0.09610447992828294,
+      "summary_file": "Results/Revised/Calibration_CV/global_summary.csv"
+    },
+    {
+      "AP_CV": 0.7275937523590111,
+      "config_file": "Results/Revised/LogisticRegression/best_configs.csv",
+      "dataset": "ULB_Revised",
+      "family": "LogisticRegression",
+      "model": "LR_balanced",
+      "rank_in_family": 3,
+      "seeds_completed": 5,
+      "selected": false,
+      "std_CV": 0.07819681275708372,
+      "summary_file": "Results/Revised/Calibration_CV/global_summary.csv"
+    }
+  ],
+  "created_utc": "2026-12-22T09:09:43.545061+00:00",
+  "criterion": "AP_CV",
+  "evaluation": {
+    "aggregation": "moyenne et ecart-type (ddof=1) des cinq graines; pas un ensemble",
+    "alert_budgets": [
+      0.001,
+      0.005
+    ],
+    "alert_count_rule": "max(1,floor(n*budget))",
+    "alert_tie_break": "identifiant transaction croissant IEEE; ordre chronologique original ULB",
+    "bootstrap": {
+      "ci": 0.95,
+      "paired": true,
+      "replications": 1000,
+      "seed": 42,
+      "statistic": "AP brute moyenne sur les cinq graines; memes transactions reechantillonnees entre modeles"
+    },
+    "calibration_source": "temporal_cv_oof",
+    "metrics": [
+      "AP",
+      "ROC_AUC",
+      "Brier",
+      "LogLoss",
+      "Brier_fraud"
+    ],
+    "refit": false,
+    "scores": [
+      "raw",
+      "platt_cv"
+    ],
+    "seeds": [
+      42,
+      123,
+      2026,
+      7,
+      100
+    ],
+    "test_policy": "une evaluation finale des seuls modeles selectionnes; aucune optimisation ou reselection sur test"
+  },
+  "exclusions": [
+    "ULB exploration initiale",
+    "ULB Enhanced",
+    "CV stratifiee ULB (sensibilite seulement)",
+    "validation externe et test exclus du choix"
+  ],
+  "rule": "Maximum AP_CV temporelle historique par jeu et famille; egalite exacte: nom du modele en ordre lexical croissant.",
+  "schema": "final_selection_v1",
+  "selected": [
+    {
+      "AP_CV": 0.7815141647955031,
+      "artifacts": [
+        {
+          "calibrator": "Results/Revised/Calibration_CV/TabM_PLE/seed_42/calibration.pkl",
+          "checkpoint": "Results/Revised/TabM_Embeddings/TabM_PLE/tabm_ple_seed_42.pt",
+          "seed": 42
+        },
+        {
+          "calibrator": "Results/Revised/Calibration_CV/TabM_PLE/seed_123/calibration.pkl",
+          "checkpoint": "Results/Revised/TabM_Embeddings/TabM_PLE/tabm_ple_seed_123.pt",
+          "seed": 123
+        },
+        {
+          "calibrator": "Results/Revised/Calibration_CV/TabM_PLE/seed_2026/calibration.pkl",
+          "checkpoint": "Results/Revised/TabM_Embeddings/TabM_PLE/tabm_ple_seed_2026.pt",
+          "seed": 2026
+        },
+        {
+          "calibrator": "Results/Revised/Calibration_CV/TabM_PLE/seed_7/calibration.pkl",
+          "checkpoint": "Results/Revised/TabM_Embeddings/TabM_PLE/tabm_ple_seed_7.pt",
+          "seed": 7
+        },
+        {
+          "calibrator": "Results/Revised/Calibration_CV/TabM_PLE/seed_100/calibration.pkl",
+          "checkpoint": "Results/Revised/TabM_Embeddings/TabM_PLE/tabm_ple_seed_100.pt",
+          "seed": 100
+        }
+      ],
+      "config_file": "Results/Revised/TabM_Embeddings/TabM_PLE/best_config.pkl",
+      "dataset": "ULB_Revised",
+      "family": "TabM",
+      "model": "TabM_PLE",
+      "rank_in_family": 1,
+      "seeds_completed": 5,
+      "selected": true,
+      "std_CV": 0.07670788810797043,
+      "summary_file": "Results/Revised/Calibration_CV/global_summary.csv",
+      "validation_predictions": "Results/Revised/Calibration_CV/TabM_PLE/validation_predictions.csv"
+    },
+    {
+      "AP_CV": 0.7636507197185646,
+      "artifacts": [
+        {
+          "calibrator": "Results/Revised/Calibration_CV/CatBoost_Balanced/seed_42/calibration.pkl",
+          "checkpoint": "Results/Revised/CatBoost_Balanced/catboost_seed_42.cbm",
+          "seed": 42
+        },
+        {
+          "calibrator": "Results/Revised/Calibration_CV/CatBoost_Balanced/seed_123/calibration.pkl",
+          "checkpoint": "Results/Revised/CatBoost_Balanced/catboost_seed_123.cbm",
+          "seed": 123
+        },
+        {
+          "calibrator": "Results/Revised/Calibration_CV/CatBoost_Balanced/seed_2026/calibration.pkl",
+          "checkpoint": "Results/Revised/CatBoost_Balanced/catboost_seed_2026.cbm",
+          "seed": 2026
+        },
+        {
+          "calibrator": "Results/Revised/Calibration_CV/CatBoost_Balanced/seed_7/calibration.pkl",
+          "checkpoint": "Results/Revised/CatBoost_Balanced/catboost_seed_7.cbm",
+          "seed": 7
+        },
+        {
+          "calibrator": "Results/Revised/Calibration_CV/CatBoost_Balanced/seed_100/calibration.pkl",
+          "checkpoint": "Results/Revised/CatBoost_Balanced/catboost_seed_100.cbm",
+          "seed": 100
+        }
+      ],
+      "config_file": "Results/Revised/CatBoost_Balanced/best_config.pkl",
+      "dataset": "ULB_Revised",
+      "family": "CatBoost",
+      "model": "CatBoost_Balanced",
+      "rank_in_family": 1,
+      "seeds_completed": 5,
+      "selected": true,
+      "std_CV": 0.05888648284440962,
+      "summary_file": "Results/Revised/Calibration_CV/global_summary.csv",
+      "validation_predictions": "Results/Revised/Calibration_CV/CatBoost_Balanced/validation_predictions.csv"
+    },
+    {
+      "AP_CV": 0.7144436059027153,
+      "artifacts": [
+        {
+          "calibrator": "Results/Revised/Calibration_CV/MLP/seed_42/calibration.pkl",
+          "checkpoint": "Results/Revised/MLP/mlp_seed_42.pt",
+          "seed": 42
+        },
+        {
+          "calibrator": "Results/Revised/Calibration_CV/MLP/seed_123/calibration.pkl",
+          "checkpoint": "Results/Revised/MLP/mlp_seed_123.pt",
+          "seed": 123
+        },
+        {
+          "calibrator": "Results/Revised/Calibration_CV/MLP/seed_2026/calibration.pkl",
+          "checkpoint": "Results/Revised/MLP/mlp_seed_2026.pt",
+          "seed": 2026
+        },
+        {
+          "calibrator": "Results/Revised/Calibration_CV/MLP/seed_7/calibration.pkl",
+          "checkpoint": "Results/Revised/MLP/mlp_seed_7.pt",
+          "seed": 7
+        },
+        {
+          "calibrator": "Results/Revised/Calibration_CV/MLP/seed_100/calibration.pkl",
+          "checkpoint": "Results/Revised/MLP/mlp_seed_100.pt",
+          "seed": 100
+        }
+      ],
+      "config_file": "Results/Revised/MLP/best_config.pkl",
+      "dataset": "ULB_Revised",
+      "family": "MLP",
+      "model": "MLP",
+      "rank_in_family": 1,
+      "seeds_completed": 5,
+      "selected": true,
+      "std_CV": 0.060780512636487476,
+      "summary_file": "Results/Revised/Calibration_CV/global_summary.csv",
+      "validation_predictions": "Results/Revised/Calibration_CV/MLP/validation_predictions.csv"
+    },
+    {
+      "AP_CV": 0.743619173133857,
+      "artifacts": [
+        {
+          "calibrator": "Results/Revised/Calibration_CV/LR_balanced_audit/seed_42/calibration.pkl",
+          "checkpoint": "Results/Revised/LogisticRegression_Balanced_Audit/lr_balanced_audit_seed_42.pkl",
+          "seed": 42
+        },
+        {
+          "calibrator": "Results/Revised/Calibration_CV/LR_balanced_audit/seed_123/calibration.pkl",
+          "checkpoint": "Results/Revised/LogisticRegression_Balanced_Audit/lr_balanced_audit_seed_123.pkl",
+          "seed": 123
+        },
+        {
+          "calibrator": "Results/Revised/Calibration_CV/LR_balanced_audit/seed_2026/calibration.pkl",
+          "checkpoint": "Results/Revised/LogisticRegression_Balanced_Audit/lr_balanced_audit_seed_2026.pkl",
+          "seed": 2026
+        },
+        {
+          "calibrator": "Results/Revised/Calibration_CV/LR_balanced_audit/seed_7/calibration.pkl",
+          "checkpoint": "Results/Revised/LogisticRegression_Balanced_Audit/lr_balanced_audit_seed_7.pkl",
+          "seed": 7
+        },
+        {
+          "calibrator": "Results/Revised/Calibration_CV/LR_balanced_audit/seed_100/calibration.pkl",
+          "checkpoint": "Results/Revised/LogisticRegression_Balanced_Audit/lr_balanced_audit_seed_100.pkl",
+          "seed": 100
+        }
+      ],
+      "config_file": "Results/Revised/LogisticRegression_Balanced_Audit/best_config.pkl",
+      "dataset": "ULB_Revised",
+      "family": "LogisticRegression",
+      "model": "LR_balanced_audit",
+      "rank_in_family": 1,
+      "seeds_completed": 5,
+      "selected": true,
+      "std_CV": 0.09202298130374305,
+      "summary_file": "Results/Revised/Calibration_CV/global_summary.csv",
+      "validation_predictions": "Results/Revised/Calibration_CV/LR_balanced_audit/validation_predictions.csv"
+    },
+    {
+      "AP_CV": 0.5488353925804185,
+      "artifacts": [
+        {
+          "calibrator": "Results/IEEE_CIS/Calibration_CV/TabM_PLE_Full/seed_42/calibration.pkl",
+          "checkpoint": "Results/IEEE_CIS/TabM_PLE_Full/tabm_ple_full_seed_42.pt",
+          "seed": 42
+        },
+        {
+          "calibrator": "Results/IEEE_CIS/Calibration_CV/TabM_PLE_Full/seed_123/calibration.pkl",
+          "checkpoint": "Results/IEEE_CIS/TabM_PLE_Full/tabm_ple_full_seed_123.pt",
+          "seed": 123
+        },
+        {
+          "calibrator": "Results/IEEE_CIS/Calibration_CV/TabM_PLE_Full/seed_2026/calibration.pkl",
+          "checkpoint": "Results/IEEE_CIS/TabM_PLE_Full/tabm_ple_full_seed_2026.pt",
+          "seed": 2026
+        },
+        {
+          "calibrator": "Results/IEEE_CIS/Calibration_CV/TabM_PLE_Full/seed_7/calibration.pkl",
+          "checkpoint": "Results/IEEE_CIS/TabM_PLE_Full/tabm_ple_full_seed_7.pt",
+          "seed": 7
+        },
+        {
+          "calibrator": "Results/IEEE_CIS/Calibration_CV/TabM_PLE_Full/seed_100/calibration.pkl",
+          "checkpoint": "Results/IEEE_CIS/TabM_PLE_Full/tabm_ple_full_seed_100.pt",
+          "seed": 100
+        }
+      ],
+      "config_file": "Results/IEEE_CIS/TabM_PLE_Full/best_config.pkl",
+      "dataset": "IEEE_CIS",
+      "family": "TabM",
+      "model": "TabM_PLE_Full",
+      "rank_in_family": 1,
+      "seeds_completed": 5,
+      "selected": true,
+      "std_CV": 0.0479165922087581,
+      "summary_file": "Results/IEEE_CIS/Calibration_CV/global_summary.csv",
+      "validation_predictions": "Results/IEEE_CIS/TabM_PLE_Full/validation_predictions.csv"
+    },
+    {
+      "AP_CV": 0.5379725095668838,
+      "artifacts": [
+        {
+          "calibrator": "Results/IEEE_CIS/Calibration_CV/CatBoost_Balanced/seed_42/calibration.pkl",
+          "checkpoint": "Results/IEEE_CIS/CatBoost_Balanced/catboost_seed_42.cbm",
+          "seed": 42
+        },
+        {
+          "calibrator": "Results/IEEE_CIS/Calibration_CV/CatBoost_Balanced/seed_123/calibration.pkl",
+          "checkpoint": "Results/IEEE_CIS/CatBoost_Balanced/catboost_seed_123.cbm",
+          "seed": 123
+        },
+        {
+          "calibrator": "Results/IEEE_CIS/Calibration_CV/CatBoost_Balanced/seed_2026/calibration.pkl",
+          "checkpoint": "Results/IEEE_CIS/CatBoost_Balanced/catboost_seed_2026.cbm",
+          "seed": 2026
+        },
+        {
+          "calibrator": "Results/IEEE_CIS/Calibration_CV/CatBoost_Balanced/seed_7/calibration.pkl",
+          "checkpoint": "Results/IEEE_CIS/CatBoost_Balanced/catboost_seed_7.cbm",
+          "seed": 7
+        },
+        {
+          "calibrator": "Results/IEEE_CIS/Calibration_CV/CatBoost_Balanced/seed_100/calibration.pkl",
+          "checkpoint": "Results/IEEE_CIS/CatBoost_Balanced/catboost_seed_100.cbm",
+          "seed": 100
+        }
+      ],
+      "config_file": "Results/IEEE_CIS/CatBoost_Balanced/best_config.pkl",
+      "dataset": "IEEE_CIS",
+      "family": "CatBoost",
+      "model": "CatBoost_Balanced",
+      "rank_in_family": 1,
+      "seeds_completed": 5,
+      "selected": true,
+      "std_CV": 0.025151698182005165,
+      "summary_file": "Results/IEEE_CIS/Calibration_CV/global_summary.csv",
+      "validation_predictions": "Results/IEEE_CIS/CatBoost_Balanced/validation_predictions.csv"
+    },
+    {
+      "AP_CV": 0.4511787588022254,
+      "artifacts": [
+        {
+          "calibrator": "Results/IEEE_CIS/Calibration_CV/MLP_weighted/seed_42/calibration.pkl",
+          "checkpoint": "Results/IEEE_CIS/MLP_weighted/mlp_weighted_seed_42.pt",
+          "seed": 42
+        },
+        {
+          "calibrator": "Results/IEEE_CIS/Calibration_CV/MLP_weighted/seed_123/calibration.pkl",
+          "checkpoint": "Results/IEEE_CIS/MLP_weighted/mlp_weighted_seed_123.pt",
+          "seed": 123
+        },
+        {
+          "calibrator": "Results/IEEE_CIS/Calibration_CV/MLP_weighted/seed_2026/calibration.pkl",
+          "checkpoint": "Results/IEEE_CIS/MLP_weighted/mlp_weighted_seed_2026.pt",
+          "seed": 2026
+        },
+        {
+          "calibrator": "Results/IEEE_CIS/Calibration_CV/MLP_weighted/seed_7/calibration.pkl",
+          "checkpoint": "Results/IEEE_CIS/MLP_weighted/mlp_weighted_seed_7.pt",
+          "seed": 7
+        },
+        {
+          "calibrator": "Results/IEEE_CIS/Calibration_CV/MLP_weighted/seed_100/calibration.pkl",
+          "checkpoint": "Results/IEEE_CIS/MLP_weighted/mlp_weighted_seed_100.pt",
+          "seed": 100
+        }
+      ],
+      "config_file": "Results/IEEE_CIS/MLP_weighted/best_config.pkl",
+      "dataset": "IEEE_CIS",
+      "family": "MLP",
+      "model": "MLP_weighted",
+      "rank_in_family": 1,
+      "seeds_completed": 5,
+      "selected": true,
+      "std_CV": 0.03920936829982574,
+      "summary_file": "Results/IEEE_CIS/Calibration_CV/global_summary.csv",
+      "validation_predictions": "Results/IEEE_CIS/MLP_weighted/validation_predictions.csv"
+    },
+    {
+      "AP_CV": 0.3915113584901695,
+      "artifacts": [
+        {
+          "calibrator": "Results/IEEE_CIS/Calibration_CV/LR_standard/seed_42/calibration.pkl",
+          "checkpoint": "Results/IEEE_CIS/LogisticRegression/lr_standard_seed_42.pkl",
+          "seed": 42
+        },
+        {
+          "calibrator": "Results/IEEE_CIS/Calibration_CV/LR_standard/seed_123/calibration.pkl",
+          "checkpoint": "Results/IEEE_CIS/LogisticRegression/lr_standard_seed_123.pkl",
+          "seed": 123
+        },
+        {
+          "calibrator": "Results/IEEE_CIS/Calibration_CV/LR_standard/seed_2026/calibration.pkl",
+          "checkpoint": "Results/IEEE_CIS/LogisticRegression/lr_standard_seed_2026.pkl",
+          "seed": 2026
+        },
+        {
+          "calibrator": "Results/IEEE_CIS/Calibration_CV/LR_standard/seed_7/calibration.pkl",
+          "checkpoint": "Results/IEEE_CIS/LogisticRegression/lr_standard_seed_7.pkl",
+          "seed": 7
+        },
+        {
+          "calibrator": "Results/IEEE_CIS/Calibration_CV/LR_standard/seed_100/calibration.pkl",
+          "checkpoint": "Results/IEEE_CIS/LogisticRegression/lr_standard_seed_100.pkl",
+          "seed": 100
+        }
+      ],
+      "config_file": "Results/IEEE_CIS/LogisticRegression/best_config.pkl",
+      "dataset": "IEEE_CIS",
+      "family": "LogisticRegression",
+      "model": "LR_standard",
+      "rank_in_family": 1,
+      "seeds_completed": 5,
+      "selected": true,
+      "std_CV": 0.03556060706556231,
+      "summary_file": "Results/IEEE_CIS/Calibration_CV/global_summary.csv",
+      "validation_predictions": "Results/IEEE_CIS/LogisticRegression/validation_predictions.csv"
+    }
+  ],
+  "sha256": {
+    "IEEE_CIS_Nuit/bootstrap_ap.py": "f2fc23ab34e98a841fb101a1f557aa8f0008370e384cccb7c41624e942cc1f9b",
+    "IEEE_CIS_Nuit/final_selection.py": "8ea4529fd5ffa62537a471f59be9a1bf5d9d7bb84dacd8be17fec4704c252c07",
+    "IEEE_CIS_Nuit/ieee_common.py": "937f8e884a8a29f790510e0c47093dd286b49f88283a5305a918b5ed21fa97a0",
+    "IEEE_CIS_Nuit/ieee_common_v2.py": "c1e7c78f899f80649d0f8fe7fe6532151c64da4a8911eddf207437c747b5cabb",
+    "IEEE_CIS_Nuit/ieee_cv_calibration.py": "3e49783e29fbdf016898bdf66c8fd6d3554c35a84a36f85a0da3ce612e8c7c49",
+    "IEEE_CIS_Nuit/ulb_cv_calibration.py": "f2ba2772ec991a29a8693c78bbd9f02a803de6c34130cbf1337054e778810347",
+    "IEEE_CIS_Nuit/ulb_stratified.py": "cfd006b31f386e7fc8519396bc3be67da29dbc6b527a138b5c12e92d8567b531",
+    "IEEE_CIS_Nuit/ulb_v2_full.py": "6864d5edb046a9904df169b30c8edaf48ea26d8e9075961070ffe0951ab991cc",
+    "Preprocessing/IEEE_CIS/preprocessor.pkl": "51f304352339479b497427e72b72e0004e5bde2c97914037b54d1a67ffa999c8",
+    "Preprocessing/IEEE_CIS/protocol.pkl": "4e08e555b6b357f91cb4ab52390cfa39068730e362af9b9c97d6410920114f78",
+    "Preprocessing/Revised/protocol.pkl": "df0928ce72e4d0b9238edb2cdc2b45572ba57593b26eda7259e07ec617529a83",
+    "Preprocessing/Revised/scaler.pkl": "c170d026f1c9c464f68b651224585dbaf9fa572ac23c488e5891831eac7fee93",
+    "Results/IEEE_CIS/Calibration_CV/CatBoost_Balanced/seed_100/calibration.pkl": "d16e7eabe407ff6355d316042d516be192b406192484406ef8b5cc78c9d24664",
+    "Results/IEEE_CIS/Calibration_CV/CatBoost_Balanced/seed_123/calibration.pkl": "f6b56e925bb7fe28eb482ce348ac6bb0adf897444f2da2fa5017e01c9669ea07",
+    "Results/IEEE_CIS/Calibration_CV/CatBoost_Balanced/seed_2026/calibration.pkl": "1ddcb141ce65edfb5da9baeb08c542269e0acfb78fa1d4085806a2fee035239e",
+    "Results/IEEE_CIS/Calibration_CV/CatBoost_Balanced/seed_42/calibration.pkl": "21d8ce322d41785b2d8d916db156b7d8ff95d22971e82d3d4a7c5f8b1ed57c01",
+    "Results/IEEE_CIS/Calibration_CV/CatBoost_Balanced/seed_7/calibration.pkl": "c682bb05e701393c9f2b61ad55336be8e43afda0c1dff58f2152493fde40953a",
+    "Results/IEEE_CIS/Calibration_CV/LR_standard/seed_100/calibration.pkl": "dbae0b54a8a6e783b47e5cab2255f9ddfe5b863bc6272f748e06c94d67e3b753",
+    "Results/IEEE_CIS/Calibration_CV/LR_standard/seed_123/calibration.pkl": "e06ae6e7c69bda0416605eeb72ab48de8d914119204660b8a4fdb93abf063ac3",
+    "Results/IEEE_CIS/Calibration_CV/LR_standard/seed_2026/calibration.pkl": "b407f40bf733b64bbe34fca4a93248fb52b50fd521c42ef0bf319df400768ee8",
+    "Results/IEEE_CIS/Calibration_CV/LR_standard/seed_42/calibration.pkl": "6ca3d672594c1df29f8fef528bedb4da9c06d8cce5d7eca53582a04baa0e8b13",
+    "Results/IEEE_CIS/Calibration_CV/LR_standard/seed_7/calibration.pkl": "f7edcf75568f16824a6e40d7c4949c4c1d92386a2383626ecc39463a3f1ad0ae",
+    "Results/IEEE_CIS/Calibration_CV/MLP_weighted/seed_100/calibration.pkl": "f539bd28a074dd766b88df7ba543acdc9b7b7758ad062ed1a2a5145441a6a675",
+    "Results/IEEE_CIS/Calibration_CV/MLP_weighted/seed_123/calibration.pkl": "98fdeb7ba7c4473ed7b842fc4066746443e3746bcc4c78455fdee937d4ab3ebf",
+    "Results/IEEE_CIS/Calibration_CV/MLP_weighted/seed_2026/calibration.pkl": "2642adacfbdd5db6e38ec5d3cc4bca64bc21877697735e39758686ccfea7bd70",
+    "Results/IEEE_CIS/Calibration_CV/MLP_weighted/seed_42/calibration.pkl": "9c46c9719c8302b0eb11fabf807d5a8551fb5834adf3c2ee8cfd7fbd3c6e3f79",
+    "Results/IEEE_CIS/Calibration_CV/MLP_weighted/seed_7/calibration.pkl": "fd14afaefc5ec1109bd227a16cb9fd10cbc9c1c52b8b56d56db3ea37b2680e21",
+    "Results/IEEE_CIS/Calibration_CV/TabM_PLE_Full/seed_100/calibration.pkl": "e8b9855ea4a88080fd15756cc84579030f0adcdeb42b15d5fd7d63f39fbfbac9",
+    "Results/IEEE_CIS/Calibration_CV/TabM_PLE_Full/seed_123/calibration.pkl": "a206d277bd643aa64e0a43e78b8b2f68f818b3911affa497b3d72553e136d167",
+    "Results/IEEE_CIS/Calibration_CV/TabM_PLE_Full/seed_2026/calibration.pkl": "1e9b963373ad21e7726f0451ea53af9a54e8972ed949e09264ee40a3fe9bf51d",
+    "Results/IEEE_CIS/Calibration_CV/TabM_PLE_Full/seed_42/calibration.pkl": "764af8772b9d9583dcce444f77285fa4f5ebcb015663736db7a9580beec44a55",
+    "Results/IEEE_CIS/Calibration_CV/TabM_PLE_Full/seed_7/calibration.pkl": "41296ca2003a1949bf8eeb1925081132cb62b5337c82f6fda0229083db1c868e",
+    "Results/IEEE_CIS/Calibration_CV/completed.pkl": "5ef35fde53d38dafe150a30005d8d094e961b486a32ed3bb18b86866c9488cc3",
+    "Results/IEEE_CIS/Calibration_CV/global_summary.csv": "4448b298be288629f384ae7109752926282fd4fe533ed9334bfed17d76f7e1c2",
+    "Results/IEEE_CIS/Calibration_CV/metrics_by_seed.csv": "9468c4227a1b9ef669ed1ac2e89f6e49aa254d9cd14cbfba144d34fcc87e88ad",
+    "Results/IEEE_CIS/CatBoost_Balanced/best_config.pkl": "e7487567ed270e3a2b7396d42339d2fe0d0839bf8fccffd0fa26c221a55b4012",
+    "Results/IEEE_CIS/CatBoost_Balanced/catboost_seed_100.cbm": "1607544af9cccad1baa16efc19edc7d10deb8af72005423dc31adff62929ec6e",
+    "Results/IEEE_CIS/CatBoost_Balanced/catboost_seed_123.cbm": "54e95956bf6d3f34260dafc0960b49de20ab289c0c6eaf1064c1a6fb034a167a",
+    "Results/IEEE_CIS/CatBoost_Balanced/catboost_seed_2026.cbm": "d23b4e5561662c22a5b858e7af1e6e3a8161ce87cbd0fa23988f7f9dd5e8b68e",
+    "Results/IEEE_CIS/CatBoost_Balanced/catboost_seed_42.cbm": "6272491fb93d33fb7714db96b291d3df64a92df47dddd53128c671ab4f97350b",
+    "Results/IEEE_CIS/CatBoost_Balanced/catboost_seed_7.cbm": "74005c4ac06b93ced25ebcf7f43bb2a76d7d089bb7c83075ad3503c85d35ee82",
+    "Results/IEEE_CIS/CatBoost_Balanced/comparison_summary.csv": "1efa537d515793bd800f354f75450c0a62b3dbbeffb9e7f66453c3610b684732",
+    "Results/IEEE_CIS/CatBoost_Balanced/completed.pkl": "de1a0c200e4e1b97e001b1ae2e0d8c8873c9324230a83e145a9d8298d26f309d",
+    "Results/IEEE_CIS/CatBoost_Balanced/validation_predictions.csv": "f75f6793336ee40294a8927e3d0919db9b1005db355f52577503c3af17abe2bc",
+    "Results/IEEE_CIS/LogisticRegression/best_config.pkl": "0fcbaeb8109ba17debac60036f6877d75031276c0af3473201209cc5fcd8823e",
+    "Results/IEEE_CIS/LogisticRegression/comparison_summary.csv": "39b85c733e79fe718096b0e4dbe95a952cef37331198b967b9814c753c646671",
+    "Results/IEEE_CIS/LogisticRegression/lr_standard_seed_100.pkl": "5d1d73464aeb76f2d677d06453e9f80c8894988b904a46b1ee619dbc9fbfd604",
+    "Results/IEEE_CIS/LogisticRegression/lr_standard_seed_123.pkl": "92152aefe7adb14b7a8c65a8da9b03b029a5d7bbc2d2095041eed762e3030523",
+    "Results/IEEE_CIS/LogisticRegression/lr_standard_seed_2026.pkl": "5f50978c9147796bd88991ab8a07ef947cbefcaa8397677ec21b8aa02a6cc421",
+    "Results/IEEE_CIS/LogisticRegression/lr_standard_seed_42.pkl": "fdbad4e684797510064e9ea4230feff7da9c7bd46c5cbf9f0518a82689258a1c",
+    "Results/IEEE_CIS/LogisticRegression/lr_standard_seed_7.pkl": "1bba88d963a626afcb501af37de774e345defa931b510b1ef5ab8f068a618e12",
+    "Results/IEEE_CIS/LogisticRegression/validation_predictions.csv": "28ac0ef848f4ad2af9da8decf578abc5ae4edff24124e2fcfdfa52f24bbefc38",
+    "Results/IEEE_CIS/MLP_weighted/best_config.pkl": "23ab6c6d4020c65169702ad0467bab6c2c0f2335a31a27e60336e4c23da1061f",
+    "Results/IEEE_CIS/MLP_weighted/comparison_summary.csv": "e422e5eca36faf1a549909f6602dfac582f200d3bf9f9eb694c90e4ab337f39f",
+    "Results/IEEE_CIS/MLP_weighted/completed.pkl": "2069b2110624d5566da392da46ae5b5bb6ffd66ac98ebaec0803f6b4efcb9e50",
+    "Results/IEEE_CIS/MLP_weighted/mlp_weighted_seed_100.pt": "4ff8757cda8b880725ef9c12678e82dd4a5f2083687f5fe067613a4bc02f1956",
+    "Results/IEEE_CIS/MLP_weighted/mlp_weighted_seed_123.pt": "6379a2a1f2b65f7527fb8258d009ce6c3f5f760aa3a9e0b5da21b17b6fbee6e3",
+    "Results/IEEE_CIS/MLP_weighted/mlp_weighted_seed_2026.pt": "e0df666003e6521f71d30107b291b54ee15468d90fde2cb957563bfb6a5c236c",
+    "Results/IEEE_CIS/MLP_weighted/mlp_weighted_seed_42.pt": "5428ad16cf621e68858a6739c2f3b01e9a51c02378ca1ca03e65f00c0e8333ba",
+    "Results/IEEE_CIS/MLP_weighted/mlp_weighted_seed_7.pt": "a782928065ae9b9fd9bce65e00e27c08eea2894a659cc209cce5dc1bd89fe82a",
+    "Results/IEEE_CIS/MLP_weighted/validation_predictions.csv": "47154ccbd7fe889803a383aa2a9da3dc4bf63d057cfb032c654fbe0e0c1bd790",
+    "Results/IEEE_CIS/TabM_PLE/best_config.pkl": "3e3ffa38aa4d1cf3b0ecb10582ac1a419b78471f6e1e3326d52ed0a2aa4eef5e",
+    "Results/IEEE_CIS/TabM_PLE/comparison_summary.csv": "5cc78caccac05904777bf75094970195f152610f59b21329789590b1fcb8de9f",
+    "Results/IEEE_CIS/TabM_PLE/completed.pkl": "4459cde04c11fcb1e953984c4323389b7a8a07535a31431743c3340e45c30c07",
+    "Results/IEEE_CIS/TabM_PLE_Full/best_config.pkl": "4680b1a1a391be11c0c4dd5b0f2b77e015b1d9fc5d6e5411f63498479720b753",
+    "Results/IEEE_CIS/TabM_PLE_Full/comparison_summary.csv": "0e9ce286a85224c56214dbc8a6fb0206e86abeef4d8c8dc5ba3ae15d1b6c6b8c",
+    "Results/IEEE_CIS/TabM_PLE_Full/completed.pkl": "ea54732bef7a30fa60e79a61afbf1d179878d8cece188b633a305eaeed055245",
+    "Results/IEEE_CIS/TabM_PLE_Full/tabm_ple_full_seed_100.pt": "4d6d84f9d79f1c5eaaf7f23e88aeb71240b99ba3fcd576e7b2e86b8b263bc054",
+    "Results/IEEE_CIS/TabM_PLE_Full/tabm_ple_full_seed_123.pt": "a5af8ade77cef3956e218d16e02a5b7076b89111a154b2fad60b8316bf42138f",
+    "Results/IEEE_CIS/TabM_PLE_Full/tabm_ple_full_seed_2026.pt": "fdafe36f0da290590d918c608b70da8585c507c1b83637aae4f21f17989e7d5c",
+    "Results/IEEE_CIS/TabM_PLE_Full/tabm_ple_full_seed_42.pt": "abc7ee540a05dac42c1726b8aa618c3e4c97be67428e8d9f62e57a130973e60e",
+    "Results/IEEE_CIS/TabM_PLE_Full/tabm_ple_full_seed_7.pt": "cb6a22be2ab103fd6eeb65299a91a2b0a0d1dc5f8d3430c33b8edada0bb62a7c",
+    "Results/IEEE_CIS/TabM_PLE_Full/validation_predictions.csv": "ccffcc724de2218da94561b43eacb513d6305a404d760e34513d4ab526d3553d",
+    "Results/IEEE_CIS/TabM_Periodic/best_config.pkl": "1a64f817feb6f077e81382381a4e7c9d519a39eb519984cb15f2ee617ebf1af9",
+    "Results/IEEE_CIS/TabM_Periodic/comparison_summary.csv": "dc066448eb10a827f5d93c951de69fc5ea5c106a33db8bb0e8e0488af1bff9c7",
+    "Results/IEEE_CIS/TabM_Periodic/completed.pkl": "ba399cc26f374dad7f38d730da8aad6f6f4ed73c3b4768918175277f7f7d3841",
+    "Results/IEEE_CIS/TabM_V3/best_config.pkl": "e0c4546eab1a98624b88bdd4d006bc5ab6b9b4d60c26e5e5bf739e47adad082a",
+    "Results/IEEE_CIS/TabM_V3/comparison_summary.csv": "8d67cad5447dc0b9720a8068d19d8862f890ad33b7d132d4271b3e58230863b5",
+    "Results/IEEE_CIS/TabM_V3/completed.pkl": "855004051d2374760e5be567f2819f0caa8129340a7c93c6dba3353bede8a166",
+    "Results/IEEE_CIS/TabM_V4/best_config.pkl": "4f2aaf04b5d404824d5176bd00eef60dede18899d209e8f2ab458fad1ca9490b",
+    "Results/IEEE_CIS/TabM_V4/comparison_summary.csv": "5f38daa49b78ae7f4320118e00cadcd37490ffed3ab01e54ea8c21e942065fe7",
+    "Results/IEEE_CIS/TabM_V4/completed.pkl": "f4e7b6a9f8bee6d0f375d1f974c810022f3da653e9935b3784f29b700144bc0f",
+    "Results/IEEE_CIS/TabM_V5/best_config.pkl": "a742154fa4851732b1e8c950059c31fec6360aa52bc460d5edc8a076db867bbb",
+    "Results/IEEE_CIS/TabM_V5/comparison_summary.csv": "3ff118845ff9453117fb2c3246ea45703641859d7fe6064b8ff13af45b8e1654",
+    "Results/IEEE_CIS/TabM_V5/completed.pkl": "b50f8eefc3c9fa4451139fcbd335288ec823c63c5a2e8971c9c35d136b5b66c7",
+    "Results/IEEE_CIS/TabM_V6/best_config.pkl": "4afe4846ccedc8de831af2bc37957c5aab3b7b147eaadface8e4618c63cc691b",
+    "Results/IEEE_CIS/TabM_V6/comparison_summary.csv": "e8e9c28d36ccc50f8eb8560d422830cf31e3724f39e02749afd0150b5d81feb4",
+    "Results/IEEE_CIS/TabM_V6/completed.pkl": "58c082299a1fde44e28a47dc945358de6004267d6f00895a062bcf27a1f82639",
+    "Results/IEEE_CIS/TabM_V7/best_config.pkl": "1b43dff903b1291a9ef52ad92e83d47723b00d08a8b2107f9a59d6b3646ec25c",
+    "Results/IEEE_CIS/TabM_V7/comparison_summary.csv": "0c1fd28a299ebc7326482708f65d52cd7f8f678278e0047ae7fc6eb822d0d4e4",
+    "Results/IEEE_CIS/TabM_V7/completed.pkl": "7a6e1f48447727c613ed7de60b1bf126fa9885177eeffbb4c745b50786bfd250",
+    "Results/IEEE_CIS/TabM_V7_Ablation/best_config.pkl": "e571fdbfe39bd091cc858e56e8bafa4ba96a7371f6b8ef045ffe8808be6719c5",
+    "Results/IEEE_CIS/TabM_V7_Ablation/comparison_summary.csv": "a33cdbe9a8bfc85a782ae62b9d1cc705bea43cbfc9394428bcfa99d5061b9521",
+    "Results/IEEE_CIS/TabM_V7_Ablation/completed.pkl": "cbff6b9efcb29752c020cb0889727db5bd797d6433e1a0e0d15c696e4dc36cfa",
+    "Results/Revised/Calibration_CV/CatBoost_Balanced/seed_100/calibration.pkl": "40375a1694186299fd8bbd83b542c6985b8a8b5224b1f98198b27716f5fe1bd1",
+    "Results/Revised/Calibration_CV/CatBoost_Balanced/seed_123/calibration.pkl": "dc04bedbc4b3a01f1a15ad0977f210ad1981ec5a779254bf71568d78ae47de40",
+    "Results/Revised/Calibration_CV/CatBoost_Balanced/seed_2026/calibration.pkl": "39cb93366bf554a4a24d0782d8a2ef002cf174a4026c07d074e1fbd2310dc5c2",
+    "Results/Revised/Calibration_CV/CatBoost_Balanced/seed_42/calibration.pkl": "6679a21ff45984ee10bd8adfb1e412582bc972e83d103e04cfd29f8c92a5cf4a",
+    "Results/Revised/Calibration_CV/CatBoost_Balanced/seed_7/calibration.pkl": "de39715a192fd74ee2a2e074544ef438503c49c8626530e132a6c187ed2a3e06",
+    "Results/Revised/Calibration_CV/CatBoost_Balanced/validation_predictions.csv": "f08b7f505f1da7d2ac0b662f41fce54020101f038d85d9b7b904934c1b9a08f3",
+    "Results/Revised/Calibration_CV/LR_balanced_audit/seed_100/calibration.pkl": "8088d1187c2b86ed6946e62a77867d2eede64a12af5787a7e811d2444fceb804",
+    "Results/Revised/Calibration_CV/LR_balanced_audit/seed_123/calibration.pkl": "ae608b7a4f8a379e4c274ab72b25dbde78d4af09133615b845a4fdb8fe82b26c",
+    "Results/Revised/Calibration_CV/LR_balanced_audit/seed_2026/calibration.pkl": "bba476de7014117bd9dfa8d72b2965715c9b20809e46261af3b8d257a5246e8c",
+    "Results/Revised/Calibration_CV/LR_balanced_audit/seed_42/calibration.pkl": "6f0e566adbd0c53ec76ed672af10559c221a1abf879e3c796f952cf59a667f2d",
+    "Results/Revised/Calibration_CV/LR_balanced_audit/seed_7/calibration.pkl": "10db79e9ecd24d302e658f8f168a3b818408d49d2b344e4f39ae82a65f32246f",
+    "Results/Revised/Calibration_CV/LR_balanced_audit/validation_predictions.csv": "5d358f4bcafc58687395fd65b05e631fdb48e8c568888f4cfba16414748681e3",
+    "Results/Revised/Calibration_CV/MLP/seed_100/calibration.pkl": "db2f6c9ebf034a6a28d412f66acb9324598b76bcbb4926c4ed5ced9eb82732a7",
+    "Results/Revised/Calibration_CV/MLP/seed_123/calibration.pkl": "8fa205876764deeb7281bea8cd631ad82cf116587cd7d5ae1a046d00dfe34422",
+    "Results/Revised/Calibration_CV/MLP/seed_2026/calibration.pkl": "7f83a70dc1046b9f049f4ef42e63f5570ccc31836e86cb6e4c485395a6c090fc",
+    "Results/Revised/Calibration_CV/MLP/seed_42/calibration.pkl": "b7152e884c73fff31f69138dbb86c41e5211fcfee8b4aca12e2d34cfbf2160e6",
+    "Results/Revised/Calibration_CV/MLP/seed_7/calibration.pkl": "0ba69e046f280be5594c3e60437ebc0ec7f79bbae0173310146e5c0b1bab976c",
+    "Results/Revised/Calibration_CV/MLP/validation_predictions.csv": "c94500ce936dc83311647fdd574989ca607a5614055a06c55db28ca0f96f770f",
+    "Results/Revised/Calibration_CV/TabM_PLE/seed_100/calibration.pkl": "1eac0fc36ee19231780e4430f51d46bbf366a8bb45459a28e252e85e849e0fb1",
+    "Results/Revised/Calibration_CV/TabM_PLE/seed_123/calibration.pkl": "1e38b259112c05911108c58732f1e7915587f3eced05dd0d1559641764e78b52",
+    "Results/Revised/Calibration_CV/TabM_PLE/seed_2026/calibration.pkl": "19ac3add7f9b6208124847787d0e6d5344fcc35d456729ca98672bd31ff7c3c5",
+    "Results/Revised/Calibration_CV/TabM_PLE/seed_42/calibration.pkl": "6f993bbbb00452d3e3f2c40aac5de64881ceac2ec72f915fad8a68e901d050a6",
+    "Results/Revised/Calibration_CV/TabM_PLE/seed_7/calibration.pkl": "61b646700e619a55ad15b5cd4a1bbcfd5a74199b0d24e7f08cbab3e5c9595e6c",
+    "Results/Revised/Calibration_CV/TabM_PLE/validation_predictions.csv": "1538069152c99fc9ed5e150e7946c08785e638ac214f8f46de4122c7dd496ba9",
+    "Results/Revised/Calibration_CV/completed.pkl": "69b965b24573721408886ec725d1c393015eb269f9fc234560ac967b2af96742",
+    "Results/Revised/Calibration_CV/global_summary.csv": "e8c50028bc98f272270782e0a3138cddc29ed15e7361047b7ae94ed2a0c0144b",
+    "Results/Revised/Calibration_CV/metrics_by_seed.csv": "71398b55ca91ce28bd6c1ed67f84d417ffe306a1dc97a2a0d7185432e1114e5d",
+    "Results/Revised/CatBoost/best_config.pkl": "855c99d13e098d7b35dc33fb41c3b51db83ec3d3be5ea63d4729dbaeea302926",
+    "Results/Revised/CatBoost_Balanced/best_config.pkl": "a861a27da793e0eb02476a375b93aac784dcc26eae3a04a0377ff289e7a39d19",
+    "Results/Revised/CatBoost_Balanced/catboost_seed_100.cbm": "63f8753e442c9c1b12299cb7f9647f0a71f33b714e4a590959bda00bc2f042b9",
+    "Results/Revised/CatBoost_Balanced/catboost_seed_123.cbm": "a116e42ca88b1338836a4de75a4c5b846d19268769640eca6a1814a99c4d5daa",
+    "Results/Revised/CatBoost_Balanced/catboost_seed_2026.cbm": "806f1291a9a407a23fbfa53c3f86c40d632b8bd4d55040b0164f7b1cdb8cdf89",
+    "Results/Revised/CatBoost_Balanced/catboost_seed_42.cbm": "15d53fe74160d7bd3730afc42b9687d243d8e7aeffcbdc6c54548587c9b4c1d1",
+    "Results/Revised/CatBoost_Balanced/catboost_seed_7.cbm": "2b8d5ff7c2c4402cb9d9fe016053281c6f918738291d8a416c35f85bfe821dfb",
+    "Results/Revised/Contribution/V7/best_config.pkl": "82b0158658c5f7719fa1832be7141aa1a0b9072b1ac95c6be2829c834750ee94",
+    "Results/Revised/Contribution/V7_Ablation/best_config.pkl": "984e44ceb3a61887acd1a08eb1ccc21ff39a0a81bee758a29ff322d082f2983d",
+    "Results/Revised/LogisticRegression/best_configs.csv": "823d79a6387601c88670e5e17116acc9c80a96dc422ffd6d2b46f56c45b47628",
+    "Results/Revised/LogisticRegression_Balanced_Audit/best_config.pkl": "dfe50596dc26e6908136f53d36a8f0077d0b5425e7731aff4416e01938190383",
+    "Results/Revised/LogisticRegression_Balanced_Audit/lr_balanced_audit_seed_100.pkl": "97863a4aa34ac506a82373eb5595380ef9866dc3df142c247a4d02358f8ec2bd",
+    "Results/Revised/LogisticRegression_Balanced_Audit/lr_balanced_audit_seed_123.pkl": "2499df9f3f0983eceed660f2b2d0930b16b41063fb3ad454718a35944fa018f1",
+    "Results/Revised/LogisticRegression_Balanced_Audit/lr_balanced_audit_seed_2026.pkl": "87f6489bbe5c0eb62b43bdc939d7c97252e2cd5f33e868f1f3202ed0c57e7189",
+    "Results/Revised/LogisticRegression_Balanced_Audit/lr_balanced_audit_seed_42.pkl": "b6970ded9eef87b3e71044a13474b9e9a103c5b37a4a5419a3a3350b31828f45",
+    "Results/Revised/LogisticRegression_Balanced_Audit/lr_balanced_audit_seed_7.pkl": "e1da1ea50ca26cb1cbad15878bfa87570c3f41c8040a107efbaafedf5687c022",
+    "Results/Revised/MLP/best_config.pkl": "a30e37edd819935284774a87e4e56332057f57ef80786479f9e4dea279c1f9bf",
+    "Results/Revised/MLP/mlp_seed_100.pt": "e4d514689e1a25c1a3c0fc8b03daf94d2de64d362015cf4692d2fa69e01d9f22",
+    "Results/Revised/MLP/mlp_seed_123.pt": "aa9f0ba429a11855ec9c7d5943c3a8ac96505fd9b70fa83c14a5f629b431be27",
+    "Results/Revised/MLP/mlp_seed_2026.pt": "d19ef83e644dfa9a8c542672d1be0852b0e736804b0e216cc64ed7aba0581c57",
+    "Results/Revised/MLP/mlp_seed_42.pt": "39f0e2cc9d891cb4f73070050a6b11d8f3959f68bc48ec558198bffe0c2900ff",
+    "Results/Revised/MLP/mlp_seed_7.pt": "9248a0b003233c95e6c0fea0b52194e01e2bb29f15cb3d499ab4a9a359f2479d",
+    "Results/Revised/TabM_Embeddings/TabM_PLE/best_config.pkl": "961d2fe4720c9621dd88998eebb2be2e564f91a18a772cc912ed216d71fbb04e",
+    "Results/Revised/TabM_Embeddings/TabM_PLE/tabm_ple_seed_100.pt": "c8648a321ccd0476ff291c57bb3d08ae8984fbf59663a34622042ba5dcf3d2e8",
+    "Results/Revised/TabM_Embeddings/TabM_PLE/tabm_ple_seed_123.pt": "c63441f369a1c9de710455d00404b509fd3c45da22fef7ec5dc551c66c39fb78",
+    "Results/Revised/TabM_Embeddings/TabM_PLE/tabm_ple_seed_2026.pt": "2d67a160db85f8a2ef4ff77dca73df56f46c67c44816bd43fc5f99f4d7904d18",
+    "Results/Revised/TabM_Embeddings/TabM_PLE/tabm_ple_seed_42.pt": "f1133e51c62ed290b832daf05fcb8d1e9332b7ea07ef6657e197a6ebefde86ad",
+    "Results/Revised/TabM_Embeddings/TabM_PLE/tabm_ple_seed_7.pt": "324c02816ca31f5c61e1fde4013da3e15f1a9efdcc2f56f7a4ecd4aa436778ee",
+    "Results/Revised/TabM_Embeddings/TabM_Periodic/best_config.pkl": "7367060af2882879e18dc616d26d402f7c2975af809825c293418af06df461b8",
+    "Results/Revised/TabM_Imbalance/SMOTE_control/best_config.pkl": "06be66bd83d26dcb7b85df425c9dd99a598df6665721d42760cbb48847d2bcf9",
+    "Results/Revised/TabM_Imbalance/V3/best_config.pkl": "e50473649c6c44b5f1ad908a907ea85be343905d8b616906cb4a6bb98aa30a1f",
+    "Results/Revised/TabM_Imbalance/V4/best_config.pkl": "1e50e2011cbd44f05d32e77ec2e2a1604460891d3f437d69d6c1d7d1c3e8693f",
+    "Results/Revised/TabM_Imbalance/V5/best_config.pkl": "b6b96a67cb13369cca718e4ab13d21a5db025ebcbeb11d08fc86448ae211eaa3",
+    "Results/Revised/TabM_Imbalance/V6/best_config.pkl": "c7bbb4c6c0635709121107d04f228d3b9c806470304c7d9c1a02a133504e5807",
+    "Results/Revised/TabM_V1_V2/V1/best_config.pkl": "68173133f8ab38264590eb398faf7cbca6a631cf6071b9db6e7c30d28245ae51",
+    "Results/Revised/TabM_V1_V2/V2/best_config.pkl": "5d024b35fab345ad2c46e6ad6831f8e122c065811b5ade9e04cfd24a78d25318",
+    "Results/Revised/TabM_V2_Full/Calibration_CV/completed.pkl": "56b50c9b657bccf028a2acdc8ea5306715de94952889aec0ab31e6c22a08df00",
+    "Results/Revised/TabM_V2_Full/Calibration_CV/global_summary.csv": "d70904f682e2b4c4e0e87fca0bd72e174dae2fd1e353d6bb70352b0c439110e2",
+    "Results/Revised/TabM_V2_Full/Calibration_CV/metrics_by_seed.csv": "136b83179440d3ed32340f2d713f56ba498b2331976e4718c2fb3ad7d122a386",
+    "Results/Revised/TabM_V2_Full/best_config.pkl": "3610fff6f3047940955805aa875bcaa928b3e402a4f2a59eef65fa930e66f7ec",
+    "Results/Revised/TabM_V2_Full/comparison_summary.csv": "c651e684cc75e9e7af42c65bf3e84e6638c28573c5bb8237dd7b711ec19ca4dc",
+    "Results/Revised/TabM_V2_Full/completed.pkl": "93b91da1fbdac6dff2de0c0186aa2f54377d45d9835695cb230180c9baf7b62e"
+  }
+}

@@ -1,0 +1,3 @@
+partition,lignes,fraudes,taux_fraudes_pct,debut_DT,fin_DT
+train,413378,14538,3.516878014795175,86400,10437996
+validation externe,88581,3042,3.434145019812375,10438003,13151840

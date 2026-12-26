@@ -1,0 +1,374 @@
+
+--- 02_mlp_ieee_cis.ipynb | cellule 2 ---
+MLP_weighted | dossier : D:\5IIR\Projet capstone\Results\IEEE_CIS\MLP_weighted
+Fold 1: train=103346 (2615 fraudes), éval=103344 (3634 fraudes)
+Fold 2: train=206690 (6249 fraudes), éval=103344 (4227 fraudes)
+Fold 3: train=310034 (10476 fraudes), éval=103344 (4062 fraudes)
+Forward/backward GPU : OK
+[I 2026-12-18 14:37:12,736] A new study created in RDB with name: MLP_weighted_ieee_v1
+MLP_weighted essai 0 {'loss': 'weighted', 'lr': 0.00105021, 'wd': 0.000679658, 'n_blocks': 3, 'width': 128, 'dropout': 0.256138757, 'pos_weight': 15.865436}
+MLP_weighted essai 0 | fold 1/3
+MLP_weighted | époque 1/50 | AP=0.369178 | 2.8s
+MLP_weighted | époque 5/50 | AP=0.404214 | 9.1s
+MLP_weighted | époque 10/50 | AP=0.398469 | 16.6s
+MLP_weighted | époque 15/50 | AP=0.389812 | 24.1s
+MLP_weighted | époque 20/50 | AP=0.377484 | 31.6s
+MLP_weighted | époque 25/50 | AP=0.381610 | 39.1s
+MLP_weighted | époque 30/50 | AP=0.358111 | 46.6s
+MLP_weighted | époque 35/50 | AP=0.366491 | 53.9s
+MLP_weighted | époque 40/50 | AP=0.344129 | 61.1s
+MLP_weighted | époque 45/50 | AP=0.354401 | 68.5s
+MLP_weighted | époque 50/50 | AP=0.328020 | 75.9s
+Fold 1 AP max=0.406623 | 75.9s
+MLP_weighted essai 0 | fold 2/3
+MLP_weighted | époque 1/50 | AP=0.457091 | 2.7s
+MLP_weighted | époque 5/50 | AP=0.474939 | 13.3s
+MLP_weighted | époque 10/50 | AP=0.489298 | 26.8s
+MLP_weighted | époque 15/50 | AP=0.477629 | 40.4s
+MLP_weighted | époque 20/50 | AP=0.475835 | 54.0s
+MLP_weighted | époque 25/50 | AP=0.477105 | 67.6s
+MLP_weighted | époque 30/50 | AP=0.475976 | 81.0s
+MLP_weighted | époque 35/50 | AP=0.472656 | 94.3s
+MLP_weighted | époque 40/50 | AP=0.440414 | 108.0s
+MLP_weighted | époque 45/50 | AP=0.452215 | 121.7s
+MLP_weighted | époque 50/50 | AP=0.456959 | 135.4s
+Fold 2 AP max=0.490515 | 135.4s
+MLP_weighted essai 0 | fold 3/3
+MLP_weighted | époque 1/50 | AP=0.401863 | 3.9s
+MLP_weighted | époque 5/50 | AP=0.439517 | 19.5s
+MLP_weighted | époque 10/50 | AP=0.415170 | 38.8s
+MLP_weighted | époque 15/50 | AP=0.427038 | 58.4s
+MLP_weighted | époque 20/50 | AP=0.417037 | 77.3s
+MLP_weighted | époque 25/50 | AP=0.425521 | 96.3s
+MLP_weighted | époque 30/50 | AP=0.429452 | 115.4s
+MLP_weighted | époque 35/50 | AP=0.432714 | 134.3s
+MLP_weighted | époque 40/50 | AP=0.435936 | 153.4s
+MLP_weighted | époque 45/50 | AP=0.420372 | 172.3s
+MLP_weighted | époque 50/50 | AP=0.425104 | 191.5s
+Fold 3 AP max=0.439517 | 191.5s
+[I 2026-12-18 14:44:11,763] Trial 0 finished with value: 0.44031475957336785 and parameters: {'lr': 0.00105021, 'wd': 0.000679658, 'n_blocks': 3, 'width': 128, 'dropout': 0.256138757, 'pos_weight': 15.865436}. Best is trial 0 with value: 0.44031475957336785.
+MLP_weighted: 1/20 essais réussis
+MLP_weighted essai 1 {'loss': 'weighted', 'lr': 0.00043284502212938834, 'wd': 0.006351221010640704, 'n_blocks': 3, 'width': 64, 'dropout': 0.017425083650459836, 'pos_weight': 396.7605077052986}
+MLP_weighted essai 1 | fold 1/3
+MLP_weighted | époque 1/50 | AP=0.216239 | 1.4s
+MLP_weighted | époque 5/50 | AP=0.352845 | 7.1s
+MLP_weighted | époque 10/50 | AP=0.337423 | 14.3s
+MLP_weighted | époque 15/50 | AP=0.336037 | 21.5s
+MLP_weighted | époque 20/50 | AP=0.324020 | 28.7s
+MLP_weighted | époque 25/50 | AP=0.329199 | 35.8s
+MLP_weighted | époque 30/50 | AP=0.309329 | 43.1s
+MLP_weighted | époque 35/50 | AP=0.304157 | 50.2s
+MLP_weighted | époque 40/50 | AP=0.310343 | 57.7s
+MLP_weighted | époque 45/50 | AP=0.303837 | 64.8s
+MLP_weighted | époque 50/50 | AP=0.306372 | 71.8s
+Fold 1 AP max=0.358242 | 71.8s
+MLP_weighted essai 1 | fold 2/3
+MLP_weighted | époque 1/50 | AP=0.372764 | 2.5s
+MLP_weighted | époque 5/50 | AP=0.428070 | 12.6s
+MLP_weighted | époque 10/50 | AP=0.430133 | 25.6s
+MLP_weighted | époque 15/50 | AP=0.429025 | 38.2s
+MLP_weighted | époque 20/50 | AP=0.435092 | 51.3s
+MLP_weighted | époque 25/50 | AP=0.434270 | 64.1s
+MLP_weighted | époque 30/50 | AP=0.439294 | 77.2s
+MLP_weighted | époque 35/50 | AP=0.439363 | 90.3s
+MLP_weighted | époque 40/50 | AP=0.427663 | 103.5s
+MLP_weighted | époque 45/50 | AP=0.432436 | 116.8s
+MLP_weighted | époque 50/50 | AP=0.447243 | 129.6s
+Fold 2 AP max=0.452847 | 129.6s
+MLP_weighted essai 1 | fold 3/3
+MLP_weighted | époque 1/50 | AP=0.348216 | 3.7s
+MLP_weighted | époque 5/50 | AP=0.406107 | 18.6s
+MLP_weighted | époque 10/50 | AP=0.382485 | 37.1s
+MLP_weighted | époque 15/50 | AP=0.412860 | 55.6s
+MLP_weighted | époque 20/50 | AP=0.407419 | 74.9s
+MLP_weighted | époque 25/50 | AP=0.400670 | 93.6s
+MLP_weighted | époque 30/50 | AP=0.406512 | 112.3s
+MLP_weighted | époque 35/50 | AP=0.409807 | 131.1s
+MLP_weighted | époque 40/50 | AP=0.401191 | 149.8s
+MLP_weighted | époque 45/50 | AP=0.378384 | 168.2s
+MLP_weighted | époque 50/50 | AP=0.391409 | 187.4s
+Fold 3 AP max=0.419420 | 187.4s
+[I 2026-12-18 14:50:42,352] Trial 1 finished with value: 0.3989599330425087 and parameters: {'lr': 0.00043284502212938834, 'wd': 0.006351221010640704, 'n_blocks': 3, 'width': 64, 'dropout': 0.017425083650459836, 'pos_weight': 396.7605077052986}. Best is trial 0 with value: 0.44031475957336785.
+MLP_weighted: 2/20 essais réussis
+MLP_weighted essai 2 {'loss': 'weighted', 'lr': 0.0010502105436744284, 'wd': 0.0006796578090758161, 'n_blocks': 1, 'width': 64, 'dropout': 0.05454749016213018, 'pos_weight': 3.5498788321965016}
+MLP_weighted essai 2 | fold 1/3
+MLP_weighted | époque 1/50 | AP=0.334314 | 1.1s
+MLP_weighted | époque 5/50 | AP=0.399267 | 5.5s
+MLP_weighted | époque 10/50 | AP=0.389249 | 10.9s
+MLP_weighted | époque 15/50 | AP=0.373134 | 16.3s
+MLP_weighted | époque 20/50 | AP=0.372871 | 21.8s
+MLP_weighted | époque 25/50 | AP=0.376088 | 27.2s
+MLP_weighted | époque 30/50 | AP=0.357642 | 32.5s
+MLP_weighted | époque 35/50 | AP=0.371558 | 38.2s
+MLP_weighted | époque 40/50 | AP=0.372489 | 43.6s
+MLP_weighted | époque 45/50 | AP=0.360477 | 49.1s
+MLP_weighted | époque 50/50 | AP=0.345571 | 54.5s
+Fold 1 AP max=0.400990 | 54.6s
+MLP_weighted essai 2 | fold 2/3
+MLP_weighted | époque 1/50 | AP=0.438152 | 2.0s
+MLP_weighted | époque 5/50 | AP=0.473390 | 9.8s
+MLP_weighted | époque 10/50 | AP=0.487244 | 19.4s
+MLP_weighted | époque 15/50 | AP=0.489130 | 29.1s
+MLP_weighted | époque 20/50 | AP=0.485601 | 38.7s
+MLP_weighted | époque 25/50 | AP=0.482767 | 48.2s
+MLP_weighted | époque 30/50 | AP=0.488652 | 57.9s
+MLP_weighted | époque 35/50 | AP=0.475378 | 67.8s
+MLP_weighted | époque 40/50 | AP=0.472952 | 77.4s
+MLP_weighted | époque 45/50 | AP=0.482992 | 87.1s
+MLP_weighted | époque 50/50 | AP=0.479934 | 96.8s
+Fold 2 AP max=0.500743 | 96.8s
+MLP_weighted essai 2 | fold 3/3
+MLP_weighted | époque 1/50 | AP=0.398759 | 2.8s
+MLP_weighted | époque 5/50 | AP=0.439293 | 13.6s
+MLP_weighted | époque 10/50 | AP=0.427338 | 27.4s
+MLP_weighted | époque 15/50 | AP=0.431639 | 41.1s
+MLP_weighted | époque 20/50 | AP=0.425428 | 54.9s
+MLP_weighted | époque 25/50 | AP=0.421701 | 68.6s
+MLP_weighted | époque 30/50 | AP=0.431407 | 82.2s
+MLP_weighted | époque 35/50 | AP=0.433677 | 95.8s
+MLP_weighted | époque 40/50 | AP=0.430760 | 109.8s
+MLP_weighted | époque 45/50 | AP=0.421965 | 123.6s
+MLP_weighted | époque 50/50 | AP=0.437692 | 137.5s
+Fold 3 AP max=0.450901 | 137.5s
+[I 2026-12-18 14:55:33,222] Trial 2 finished with value: 0.4450218779536757 and parameters: {'lr': 0.0010502105436744284, 'wd': 0.0006796578090758161, 'n_blocks': 1, 'width': 64, 'dropout': 0.05454749016213018, 'pos_weight': 3.5498788321965016}. Best is trial 2 with value: 0.4450218779536757.
+MLP_weighted: 3/20 essais réussis
+MLP_weighted essai 3 {'loss': 'weighted', 'lr': 0.0003287747413991121, 'wd': 0.0001256104370001356, 'n_blocks': 2, 'width': 128, 'dropout': 0.08764339456056544, 'pos_weight': 12.562773503807023}
+MLP_weighted essai 3 | fold 1/3
+MLP_weighted | époque 1/50 | AP=0.320490 | 1.3s
+MLP_weighted | époque 5/50 | AP=0.385884 | 6.1s
+MLP_weighted | époque 10/50 | AP=0.398346 | 12.2s
+MLP_weighted | époque 15/50 | AP=0.385014 | 18.3s
+MLP_weighted | époque 20/50 | AP=0.380244 | 24.5s
+MLP_weighted | époque 25/50 | AP=0.387959 | 31.0s
+MLP_weighted | époque 30/50 | AP=0.373583 | 37.2s
+MLP_weighted | époque 35/50 | AP=0.376978 | 43.5s
+MLP_weighted | époque 40/50 | AP=0.347378 | 49.8s
+MLP_weighted | époque 45/50 | AP=0.346063 | 55.8s
+MLP_weighted | époque 50/50 | AP=0.347988 | 62.0s
+Fold 1 AP max=0.401186 | 62.0s
+MLP_weighted essai 3 | fold 2/3
+MLP_weighted | époque 1/50 | AP=0.430515 | 2.3s
+MLP_weighted | époque 5/50 | AP=0.469765 | 11.7s
+MLP_weighted | époque 10/50 | AP=0.484187 | 23.0s
+MLP_weighted | époque 15/50 | AP=0.486499 | 34.4s
+MLP_weighted | époque 20/50 | AP=0.476011 | 45.7s
+MLP_weighted | époque 25/50 | AP=0.480594 | 57.0s
+MLP_weighted | époque 30/50 | AP=0.480461 | 68.4s
+MLP_weighted | époque 35/50 | AP=0.456299 | 79.8s
+MLP_weighted | époque 40/50 | AP=0.466254 | 91.2s
+MLP_weighted | époque 45/50 | AP=0.468087 | 102.6s
+MLP_weighted | époque 50/50 | AP=0.470327 | 114.0s
+Fold 2 AP max=0.492066 | 114.0s
+MLP_weighted essai 3 | fold 3/3
+MLP_weighted | époque 1/50 | AP=0.389438 | 3.3s
+MLP_weighted | époque 5/50 | AP=0.430958 | 16.6s
+MLP_weighted | époque 10/50 | AP=0.422208 | 33.2s
+MLP_weighted | époque 15/50 | AP=0.424252 | 49.8s
+MLP_weighted | époque 20/50 | AP=0.421214 | 66.2s
+MLP_weighted | époque 25/50 | AP=0.427019 | 82.8s
+MLP_weighted | époque 30/50 | AP=0.434296 | 99.2s
+MLP_weighted | époque 35/50 | AP=0.423937 | 116.0s
+MLP_weighted | époque 40/50 | AP=0.418021 | 132.3s
+MLP_weighted | époque 45/50 | AP=0.417138 | 148.8s
+MLP_weighted | époque 50/50 | AP=0.431918 | 165.1s
+Fold 3 AP max=0.436226 | 165.1s
+[I 2026-12-18 15:01:16,201] Trial 3 finished with value: 0.4383726440469206 and parameters: {'lr': 0.0003287747413991121, 'wd': 0.0001256104370001356, 'n_blocks': 2, 'width': 128, 'dropout': 0.08764339456056544, 'pos_weight': 12.562773503807023}. Best is trial 2 with value: 0.4450218779536757.
+MLP_weighted: 4/20 essais réussis
+MLP_weighted essai 4 {'loss': 'weighted', 'lr': 0.0005954553793888993, 'wd': 0.0013826232179369874, 'n_blocks': 1, 'width': 128, 'dropout': 0.1822634555704315, 'pos_weight': 3.2476735706274473}
+MLP_weighted essai 4 | fold 1/3
+MLP_weighted | époque 1/50 | AP=0.311162 | 1.1s
+MLP_weighted | époque 5/50 | AP=0.392422 | 5.5s
+MLP_weighted | époque 10/50 | AP=0.400570 | 10.6s
+MLP_weighted | époque 15/50 | AP=0.388166 | 16.0s
+MLP_weighted | époque 20/50 | AP=0.384627 | 21.4s
+MLP_weighted | époque 25/50 | AP=0.385264 | 26.8s
+MLP_weighted | époque 30/50 | AP=0.376569 | 32.4s
+MLP_weighted | époque 35/50 | AP=0.376806 | 37.9s
+MLP_weighted | époque 40/50 | AP=0.365384 | 43.2s
+MLP_weighted | époque 45/50 | AP=0.367841 | 48.7s
+MLP_weighted | époque 50/50 | AP=0.364127 | 53.9s
+Fold 1 AP max=0.405204 | 53.9s
+MLP_weighted essai 4 | fold 2/3
+MLP_weighted | époque 1/50 | AP=0.428691 | 1.9s
+MLP_weighted | époque 5/50 | AP=0.472981 | 9.6s
+MLP_weighted | époque 10/50 | AP=0.491767 | 19.8s
+MLP_weighted | époque 15/50 | AP=0.496068 | 29.5s
+MLP_weighted | époque 20/50 | AP=0.492495 | 39.1s
+MLP_weighted | époque 25/50 | AP=0.497394 | 48.5s
+MLP_weighted | époque 30/50 | AP=0.496101 | 58.0s
+MLP_weighted | époque 35/50 | AP=0.493801 | 67.5s
+MLP_weighted | époque 40/50 | AP=0.486114 | 77.2s
+MLP_weighted | époque 45/50 | AP=0.490454 | 86.9s
+MLP_weighted | époque 50/50 | AP=0.489792 | 96.4s
+Fold 2 AP max=0.500649 | 96.4s
+MLP_weighted essai 4 | fold 3/3
+MLP_weighted | époque 1/50 | AP=0.390846 | 2.7s
+MLP_weighted | époque 5/50 | AP=0.437056 | 13.7s
+MLP_weighted | époque 10/50 | AP=0.433439 | 27.3s
+MLP_weighted | époque 15/50 | AP=0.438054 | 41.2s
+MLP_weighted | époque 20/50 | AP=0.437970 | 55.2s
+MLP_weighted | époque 25/50 | AP=0.435551 | 69.2s
+MLP_weighted | époque 30/50 | AP=0.442001 | 83.3s
+MLP_weighted | époque 35/50 | AP=0.439253 | 97.3s
+MLP_weighted | époque 40/50 | AP=0.427915 | 111.1s
+MLP_weighted | époque 45/50 | AP=0.427269 | 125.0s
+MLP_weighted | époque 50/50 | AP=0.438536 | 139.2s
+Fold 3 AP max=0.447524 | 139.2s
+[I 2026-12-18 15:06:07,718] Trial 4 finished with value: 0.4471715930201324 and parameters: {'lr': 0.0005954553793888993, 'wd': 0.0013826232179369874, 'n_blocks': 1, 'width': 128, 'dropout': 0.1822634555704315, 'pos_weight': 3.2476735706274473}. Best is trial 4 with value: 0.4471715930201324.
+MLP_weighted: 5/20 essais réussis
+MLP_weighted essai 5 {'loss': 'weighted', 'lr': 0.00012897950480855554, 'wd': 0.006245139574743076, 'n_blocks': 3, 'width': 64, 'dropout': 0.20526990795364705, 'pos_weight': 20.914981329035598}
+MLP_weighted essai 5 | fold 1/3
+MLP_weighted | époque 1/50 | AP=0.228784 | 1.3s
+MLP_weighted | époque 5/50 | AP=0.348930 | 7.3s
+MLP_weighted | époque 10/50 | AP=0.378626 | 14.3s
+MLP_weighted | époque 15/50 | AP=0.391230 | 21.7s
+MLP_weighted | époque 20/50 | AP=0.395870 | 28.8s
+MLP_weighted | époque 25/50 | AP=0.396692 | 36.5s
+MLP_weighted | époque 30/50 | AP=0.393533 | 43.6s
+MLP_weighted | époque 35/50 | AP=0.392412 | 50.9s
+MLP_weighted | époque 40/50 | AP=0.388719 | 58.0s
+MLP_weighted | époque 45/50 | AP=0.383288 | 64.9s
+MLP_weighted | époque 50/50 | AP=0.386546 | 71.8s
+Fold 1 AP max=0.398832 | 71.8s
+MLP_weighted essai 5 | fold 2/3
+MLP_weighted | époque 1/50 | AP=0.341673 | 2.7s
+MLP_weighted | époque 5/50 | AP=0.440255 | 13.0s
+MLP_weighted | époque 10/50 | AP=0.451034 | 25.7s
+MLP_weighted | époque 15/50 | AP=0.461239 | 38.7s
+MLP_weighted | époque 20/50 | AP=0.462772 | 52.1s
+MLP_weighted | époque 25/50 | AP=0.475566 | 65.0s
+MLP_weighted | époque 30/50 | AP=0.478195 | 77.9s
+MLP_weighted | époque 35/50 | AP=0.477580 | 90.8s
+MLP_weighted | époque 40/50 | AP=0.479061 | 104.0s
+MLP_weighted | époque 45/50 | AP=0.480549 | 117.0s
+MLP_weighted | époque 50/50 | AP=0.490023 | 130.1s
+Fold 2 AP max=0.490023 | 130.1s
+MLP_weighted essai 5 | fold 3/3
+MLP_weighted | époque 1/50 | AP=0.330042 | 3.8s
+MLP_weighted | époque 5/50 | AP=0.405458 | 18.9s
+MLP_weighted | époque 10/50 | AP=0.421822 | 37.9s
+MLP_weighted | époque 15/50 | AP=0.420135 | 56.5s
+MLP_weighted | époque 20/50 | AP=0.426946 | 75.0s
+MLP_weighted | époque 25/50 | AP=0.419644 | 93.7s
+MLP_weighted | époque 30/50 | AP=0.420347 | 112.7s
+MLP_weighted | époque 35/50 | AP=0.412726 | 131.2s
+MLP_weighted | époque 40/50 | AP=0.417017 | 150.0s
+MLP_weighted | époque 45/50 | AP=0.404677 | 168.8s
+MLP_weighted | époque 50/50 | AP=0.418601 | 187.7s
+Fold 3 AP max=0.426946 | 187.7s
+[I 2026-12-18 15:12:39,026] Trial 5 finished with value: 0.4317236412597781 and parameters: {'lr': 0.00012897950480855554, 'wd': 0.006245139574743076, 'n_blocks': 3, 'width': 64, 'dropout': 0.20526990795364705, 'pos_weight': 20.914981329035598}. Best is trial 4 with value: 0.4471715930201324.
+MLP_weighted: 6/20 essais réussis
+MLP_weighted essai 6 {'loss': 'weighted', 'lr': 0.000161190447276092, 'wd': 9.565499215943819e-05, 'n_blocks': 1, 'width': 64, 'dropout': 0.09351332282682329, 'pos_weight': 36.32486956676604}
+MLP_weighted essai 6 | fold 1/3
+MLP_weighted | époque 1/50 | AP=0.227587 | 1.1s
+MLP_weighted | époque 5/50 | AP=0.321451 | 5.5s
+MLP_weighted | époque 10/50 | AP=0.361901 | 11.0s
+MLP_weighted | époque 15/50 | AP=0.379622 | 16.4s
+MLP_weighted | époque 20/50 | AP=0.381110 | 21.7s
+MLP_weighted | époque 25/50 | AP=0.383764 | 26.9s
+MLP_weighted | époque 30/50 | AP=0.389890 | 32.4s
+MLP_weighted | époque 35/50 | AP=0.392407 | 38.1s
+MLP_weighted | époque 40/50 | AP=0.390763 | 43.4s
+MLP_weighted | époque 45/50 | AP=0.391756 | 48.9s
+MLP_weighted | époque 50/50 | AP=0.392322 | 54.3s
+Fold 1 AP max=0.397114 | 54.3s
+MLP_weighted essai 6 | fold 2/3
+MLP_weighted | époque 1/50 | AP=0.341878 | 1.9s
+MLP_weighted | époque 5/50 | AP=0.422296 | 10.0s
+MLP_weighted | époque 10/50 | AP=0.432424 | 19.6s
+MLP_weighted | époque 15/50 | AP=0.437711 | 29.5s
+MLP_weighted | époque 20/50 | AP=0.447560 | 39.2s
+MLP_weighted | époque 25/50 | AP=0.450968 | 48.7s
+MLP_weighted | époque 30/50 | AP=0.455382 | 58.4s
+MLP_weighted | époque 35/50 | AP=0.452754 | 69.0s
+MLP_weighted | époque 40/50 | AP=0.455408 | 78.6s
+MLP_weighted | époque 45/50 | AP=0.456898 | 88.1s
+MLP_weighted | époque 50/50 | AP=0.460608 | 97.9s
+Fold 2 AP max=0.464528 | 97.9s
+MLP_weighted essai 6 | fold 3/3
+MLP_weighted | époque 1/50 | AP=0.309022 | 2.7s
+MLP_weighted | époque 5/50 | AP=0.392968 | 13.9s
+MLP_weighted | époque 10/50 | AP=0.410959 | 29.4s
+MLP_weighted | époque 15/50 | AP=0.412827 | 45.1s
+MLP_weighted | époque 20/50 | AP=0.421885 | 63.2s
+MLP_weighted | époque 25/50 | AP=0.420464 | 77.9s
+MLP_weighted | époque 30/50 | AP=0.419274 | 91.8s
+MLP_weighted | époque 35/50 | AP=0.421682 | 105.8s
+MLP_weighted | époque 40/50 | AP=0.419114 | 119.6s
+MLP_weighted | époque 45/50 | AP=0.409674 | 133.4s
+MLP_weighted | époque 50/50 | AP=0.423673 | 147.2s
+Fold 3 AP max=0.425493 | 147.2s
+[I 2026-12-18 15:17:40,859] Trial 6 finished with value: 0.4267623884728655 and parameters: {'lr': 0.000161190447276092, 'wd': 9.565499215943819e-05, 'n_blocks': 1, 'width': 64, 'dropout': 0.09351332282682329, 'pos_weight': 36.32486956676604}. Best is trial 4 with value: 0.4471715930201324.
+MLP_weighted: 7/20 essais réussis
+MLP_weighted essai 7 {'loss': 'weighted', 'lr': 0.0008488762161408717, 'wd': 5.4880470007660465e-06, 'n_blocks': 3, 'width': 128, 'dropout': 0.17936999364332554, 'pos_weight': 582.9384542994736}
+MLP_weighted essai 7 | fold 1/3
+MLP_weighted | époque 1/50 | AP=0.262757 | 1.3s
+MLP_weighted | époque 5/50 | AP=0.329254 | 7.2s
+MLP_weighted | époque 10/50 | AP=0.270071 | 14.2s
+MLP_weighted | époque 15/50 | AP=0.333445 | 21.2s
+MLP_weighted | époque 20/50 | AP=0.320099 | 28.0s
+MLP_weighted | époque 25/50 | AP=0.323821 | 35.0s
+MLP_weighted | époque 30/50 | AP=0.319019 | 41.8s
+MLP_weighted | époque 35/50 | AP=0.346562 | 49.1s
+MLP_weighted | époque 40/50 | AP=0.314662 | 56.0s
+MLP_weighted | époque 45/50 | AP=0.326254 | 63.0s
+MLP_weighted | époque 50/50 | AP=0.325689 | 70.4s
+Fold 1 AP max=0.358990 | 70.4s
+MLP_weighted essai 7 | fold 2/3
+MLP_weighted | époque 1/50 | AP=0.410335 | 2.8s
+MLP_weighted | époque 5/50 | AP=0.440339 | 13.5s
+MLP_weighted | époque 10/50 | AP=0.437834 | 26.7s
+MLP_weighted | époque 15/50 | AP=0.437845 | 39.6s
+MLP_weighted | époque 20/50 | AP=0.450818 | 52.7s
+MLP_weighted | époque 25/50 | AP=0.445600 | 65.9s
+MLP_weighted | époque 30/50 | AP=0.459439 | 79.0s
+MLP_weighted | époque 35/50 | AP=0.436289 | 92.3s
+MLP_weighted | époque 40/50 | AP=0.436036 | 106.0s
+MLP_weighted | époque 45/50 | AP=0.441134 | 119.4s
+MLP_weighted | époque 50/50 | AP=0.444699 | 132.9s
+Fold 2 AP max=0.459439 | 132.9s
+MLP_weighted essai 7 | fold 3/3
+MLP_weighted | époque 1/50 | AP=0.364928 | 3.9s
+MLP_weighted | époque 5/50 | AP=0.394145 | 19.1s
+MLP_weighted | époque 10/50 | AP=0.408215 | 37.9s
+MLP_weighted | époque 15/50 | AP=0.409826 | 56.7s
+MLP_weighted | époque 20/50 | AP=0.405938 | 78.2s
+MLP_weighted | époque 25/50 | AP=0.399262 | 99.1s
+MLP_weighted | époque 30/50 | AP=0.413567 | 121.1s
+MLP_weighted | époque 35/50 | AP=0.406449 | 141.8s
+MLP_weighted | époque 40/50 | AP=0.428106 | 162.1s
+MLP_weighted | époque 45/50 | AP=0.408005 | 185.1s
+MLP_weighted | époque 50/50 | AP=0.404294 | 209.1s
+Fold 3 AP max=0.428106 | 209.1s
+[I 2026-12-18 15:24:35,642] Trial 7 finished with value: 0.40749400119277984 and parameters: {'lr': 0.0008488762161408717, 'wd': 5.4880470007660465e-06, 'n_blocks': 3, 'width': 128, 'dropout': 0.17936999364332554, 'pos_weight': 582.9384542994736}. Best is trial 4 with value: 0.4471715930201324.
+MLP_weighted: 8/20 essais réussis
+MLP_weighted essai 8 {'loss': 'weighted', 'lr': 0.00014136637008121868, 'wd': 6.0803901902966035e-06, 'n_blocks': 1, 'width': 128, 'dropout': 0.24862125274557878, 'pos_weight': 11.756010900231846}
+MLP_weighted essai 8 | fold 1/3
+MLP_weighted | époque 1/50 | AP=0.234491 | 1.2s
+MLP_weighted | époque 5/50 | AP=0.344686 | 5.9s
+MLP_weighted | époque 10/50 | AP=0.375016 | 11.6s
+MLP_weighted | époque 15/50 | AP=0.389535 | 17.2s
+MLP_weighted | époque 20/50 | AP=0.393079 | 22.8s
+MLP_weighted | époque 25/50 | AP=0.395099 | 28.4s
+MLP_weighted | époque 30/50 | AP=0.397228 | 34.0s
+MLP_weighted | époque 35/50 | AP=0.398973 | 39.5s
+MLP_weighted | époque 40/50 | AP=0.397146 | 45.3s
+MLP_weighted | époque 45/50 | AP=0.391258 | 50.9s
+MLP_weighted | époque 50/50 | AP=0.393867 | 56.4s
+Fold 1 AP max=0.399863 | 56.5s
+MLP_weighted essai 8 | fold 2/3
+MLP_weighted | époque 1/50 | AP=0.357274 | 2.0s
+MLP_weighted | époque 5/50 | AP=0.433958 | 9.9s
+MLP_weighted | époque 10/50 | AP=0.446596 | 19.9s
+MLP_weighted | époque 15/50 | AP=0.455909 | 29.7s
+MLP_weighted | époque 20/50 | AP=0.464225 | 39.6s
+MLP_weighted | époque 25/50 | AP=0.470414 | 50.4s
+MLP_weighted | époque 30/50 | AP=0.477553 | 60.8s
+MLP_weighted | époque 35/50 | AP=0.475501 | 70.9s
+MLP_weighted | époque 40/50 | AP=0.477279 | 80.6s
+MLP_weighted | époque 45/50 | AP=0.480830 | 90.5s
+MLP_weighted | époque 50/50 | AP=0.485720 | 100.4s
+Fold 2 AP max=0.489443 | 100.4s
+MLP_weighted essai 8 | fold 3/3
+MLP_weighted | époque 1/50 | AP=0.335914 | 2.9s
+MLP_weighted | époque 5/50 | AP=0.398922 | 14.4s

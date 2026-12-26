@@ -1,0 +1,26 @@
+NOTEBOOK 19 — Selection definitive, sans test
+Extraire les trois fichiers dans D:\5IIR\Projet capstone\IEEE_CIS_Nuit.
+Ne pas remplacer ni effacer les modules et les resultats precedents.
+Dans le terminal capstone_gpu :
+
+cd "D:\5IIR\Projet capstone"
+python -m nbconvert --to notebook --execute --inplace ".\IEEE_CIS_Nuit\19_final_model_selection.ipynb" --ExecutePreprocessor.timeout=-1 --ExecutePreprocessor.kernel_name=capstone_gpu
+
+Duree indicative : quelques secondes a quelques minutes. Le GPU n'est pas utilise.
+Les 31 candidats (18 ULB Revised, 13 IEEE-CIS) sont controles avec leurs
+configurations et leurs resultats de calibration. La selection est uniquement
+fondee sur le maximum d'AP CV temporelle dans chaque famille et chaque jeu.
+Les 8 gagnants, les 5 graines par gagnant et les fichiers necessaires sont figes.
+En cas d'egalite exacte : ordre lexical du nom. On conserve le protocole Revised.
+Les resultats sont enregistres dans Results\Final_Selection :
+  all_candidates.csv, selection.csv, selection_manifest.json,
+  selection_manifest.sha256.
+
+Pour afficher les resultats :
+Import-Csv ".\Results\Final_Selection\selection.csv" | Format-Table dataset,family,model,AP_CV,std_CV,seeds_completed -AutoSize
+
+Transmettre cette table et le SHA256 affiche dans le notebook avant que nous
+preparions l'evaluation finale. Ne pas ouvrir ni tester les fichiers de test.
+Le notebook n'effectue aucun entrainement ni prediction. Relancer est possible
+si les sources sont identiques; en cas de message d'incompatibilite,
+ne pas effacer le manifeste, envoyer le message d'erreur.
